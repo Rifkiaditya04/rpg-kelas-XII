@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-3-misi-11",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 3 Misi 11 (Reaksi Spesifik pada Gugus Fungsi) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C03",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C03-M11-Q01",
+      "chapter_id": "KIM12-C03",
+      "topic_id": "KIM12-C03-B",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Perhatikan dua persamaan reaksi berikut menggunakan substrat awal sama (1-bromopropana), tetapi pada kondisi pelarut dan suhu yang berbeda:\n(1) CH₃CH₂CH₂Br + NaOH(aq) → CH₃CH₂CH₂OH + NaBr\n(2) CH₃CH₂CH₂Br + KOH(dalam etanol, Δ) → CH₃CH=CH₂ + KBr + H₂O\nPasangan klasifikasi jenis reaksi (1) dan (2) beserta perubahan strukturnya yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) reaksi eliminasi karena atom Br terlepas bersama ion Na⁺; (2) reaksi adisi karena menghasilkan molekul alkena."
+        },
+        {
+          "id": "B",
+          "text": "(1) reaksi substitusi karena gugus –OH menggantikan atom –Br tanpa membentuk ikatan rangkap; (2) reaksi eliminasi karena penyingkiran unsur H dan Br membentuk ikatan rangkap C=C."
+        },
+        {
+          "id": "C",
+          "text": "(1) reaksi reduksi karena terbentuk gugus alkohol; (2) reaksi oksidasi karena rantai karbon melepaskan atom hidrogen."
+        },
+        {
+          "id": "D",
+          "text": "(1) reaksi adisi nukleofilik karena –OH ditambahkan ke rantai propil; (2) reaksi substitusi karena ion K⁺ menggantikan atom H."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada reaksi (1), atom –Br pada karbon jenuh digantikan oleh gugus –OH dari larutan berair NaOH sehingga menghasilkan alkohol (1-propanol) dengan tetap mempertahankan ikatan tunggal karbon—ini merupakan ciri khas reaksi substitusi nukleofilik. Sebaliknya, pada reaksi (2) dalam basa kuat berpelarut etanol disertai pemanasan (Δ), terjadi penyingkiran atom H dan Br dari dua atom karbon bertetangga membentuk ikatan rangkap C=C pada propena—ini merupakan reaksi eliminasi (dehidrohalogenasi) (Buku Siswa hlm. 123–126; BG hlm. 114, 124).",
+      "source": {
+        "student_book": {
+          "pages": "123-126",
+          "section": "Bab III, Subbab D: Reaksi Substitusi dan Reaksi Eliminasi"
+        },
+        "teacher_guide": {
+          "pages": "114, 124",
+          "section": "Panduan Bab III Subbab D: Pola Reaksi pada Alkil Halida"
+        }
+      },
+      "provenance": "Direct source framework menggunakan substrat 1-bromopropana dengan kondisi eksplisit NaOH(aq) vs KOH/etanol, Δ agar produk substitusi dan eliminasi terbedakan tegas secara kimia.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.04 (KIM12-C03-B): Mengidentifikasi dan membedakan jenis reaksi substitusi dan eliminasi pada senyawa organik",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 123-126",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 114, 124"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menekankan pentingnya kondisi reaksi (pelarut air vs etanol panas) agar tidak muncul ambiguitas apakah alkil halida mengalami substitusi atau eliminasi."
+      }
+    },
+    {
+      "id": "KIM12-C03-M11-Q02",
+      "chapter_id": "KIM12-C03",
+      "topic_id": "KIM12-C03-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch3/skema-reaksi-gugus-fungsi.svg",
+        "alt": "Skema I di panel kiri menampilkan eliminasi 2-bromo-2-metilbutana dengan pereaksi KOH/etanol, Δ menuju dua kandidat alkena: Kandidat Alkena I adalah CH₂=C(CH₃)–CH₂–CH₃ + KBr + H₂O dan Kandidat Alkena II adalah CH₃–C(CH₃)=CH–CH₃ + KBr + H₂O. Skema II di panel kanan menampilkan jalur reaksi 2-tahap dari 1-kloro-3-metilbutana.",
+        "caption": "Skema I eliminasi alkil halida (kiri) dan Skema II jalur reaksi 2-tahap (kanan)."
+      },
+      "question": "Perhatikan Skema I pada gambar mengenai reaksi eliminasi 2-bromo-2-metilbutana oleh basa kuat KOH dalam etanol panas (Δ). Berdasarkan aturan Zaitsev, manakah produk alkena utama dan penjelasan strukturalnya yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alkena I (2-metil-1-butena), karena atom H lebih mudah terlepas dari gugus –CH₃ ujung yang rintangannya paling kecil."
+        },
+        {
+          "id": "B",
+          "text": "Alkena I (3-metil-1-butena), karena ikatan rangkap selalu harus terbentuk di posisi C1 untuk menghasilkan penomoran terendah."
+        },
+        {
+          "id": "C",
+          "text": "Alkena II (2-metil-2-butena), karena aturan Zaitsev memprediksi produk utama berupa alkena yang karbon ikatan rangkap C=C-nya mengikat gugus alkil lebih banyak (3 alkil vs 2 alkil)."
+        },
+        {
+          "id": "D",
+          "text": "Alkena II (2-metil-3-butena), karena pelepasan Br⁻ memicu perpindahan gugus metil ke ujung kanan rantai."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Menurut aturan Zaitsev (BS hlm. 125–126, Gambar 3.3), reaksi eliminasi cenderung menghasilkan alkena yang lebih tersubstitusi (karbon ikatan rangkap C=C mengikat lebih banyak gugus alkil / melepaskan H dari karbon tetangga β yang lebih sedikit mengikat H). Pada Skema I, Kandidat Alkena I (CH₂=C(CH₃)–CH₂–CH₃, 2-metil-1-butena) hanya mengikat 2 gugus alkil pada ikatan rangkap (–CH₃ dan –C₂H₅ pada C2; 2 H pada C1), sedangkan Kandidat Alkena II (CH₃–C(CH₃)=CH–CH₃, 2-metil-2-butena) mengikat 3 gugus alkil pada ikatan rangkap (dua –CH₃ pada C2 dan satu –CH₃ pada C3). Karena lebih tersubstitusi, Alkena II (2-metil-2-butena) merupakan produk mayornya (Buku Siswa hlm. 125–126; BG hlm. 124).",
+      "source": {
+        "student_book": {
+          "pages": "125-126",
+          "section": "Bab III, Subbab D: Reaksi Eliminasi & Aturan Zaytsev (Gambar 3.3)"
+        },
+        "teacher_guide": {
+          "pages": "114, 124",
+          "section": "Panduan Bab III Subbab D: Eliminasi Alkil Halida dan Alkohol"
+        }
+      },
+      "provenance": "Source-based application memakai substrat asiklik 2-bromo-2-metilbutana yang bebas isomer geometri E/Z dan digambar orisinal pada Skema I SVG untuk menguji aplikasi aturan Zaitsev dan penamaan produk.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.04 (KIM12-C03-B): Memprediksi produk mayor reaksi eliminasi sesuai aturan Zaitsev",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 125-126 (Gambar 3.3)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 114, 124"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Substrat 2-bromo-2-metilbutana dipilih orisinal untuk menggantikan contoh sikloheksana/2-bromobutana buku teks agar jumlah substituen alkil (3 vs 2) tampak jelas tanpa gangguan isomer cis-trans."
+      }
+    },
+    {
+      "id": "KIM12-C03-M11-Q03",
+      "chapter_id": "KIM12-C03",
+      "topic_id": "KIM12-C03-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Dua isomer gugus fungsi berumus molekul C₄H₈O, yaitu butanal (CH₃CH₂CH₂CHO) dan 2-butanon (CH₃C(=O)CH₂CH₃), direaksikan secara terpisah dengan reduktor litium aluminium hidrida dalam eter kering diikuti hidrolisis asam (1. LiAlH₄, (C₂H₅)₂O; 2. H₂O, H⁺). Produk alkohol utama yang terbentuk dari butanal dan 2-butanon berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-butanol (alkohol primer) dan 2-butanol (alkohol sekunder)"
+        },
+        {
+          "id": "B",
+          "text": "2-butanol (alkohol sekunder) dan 1-butanol (alkohol primer)"
+        },
+        {
+          "id": "C",
+          "text": "asam butanoat dan 2-butanol (alkohol sekunder)"
+        },
+        {
+          "id": "D",
+          "text": "1-butanol (alkohol primer) dan 2-metil-2-propanol (alkohol tersier)"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Reaksi reduksi gugus karbonil (C=O) merupakan adisi atom hidrogen melintasi ikatan rangkap C=O. Pada butanal (aldehida, gugus –CHO berada di C ujung), reduksi oleh LiAlH₄ diikuti hidrolisis mengubah –CHO menjadi –CH₂OH sehingga menghasilkan 1-butanol (CH₃CH₂CH₂CH₂OH, alkohol primer). Pada 2-butanon (keton, gugus C=O berada di C tengah yang mengikat dua gugus alkil), reduksi mengubah C=O menjadi CH–OH sehingga menghasilkan 2-butanol (CH₃CH(OH)CH₂CH₃, alkohol sekunder), bukan alkohol tersier maupun asam karboksilat (Buku Siswa hlm. 127–129; BG hlm. 124).",
+      "source": {
+        "student_book": {
+          "pages": "127-129",
+          "section": "Bab III, Subbab D: Reaksi Adisi dan Reduksi Gugus Karbonil"
+        },
+        "teacher_guide": {
+          "pages": "114, 124",
+          "section": "Panduan Bab III Subbab D: Reaksi Adisi dan Reduksi"
+        }
+      },
+      "provenance": "Direct source framework; menguji reduksi berpasangan butanal vs 2-butanon (reagen LiAlH₄/eter sesuai contoh BS hlm. 129) untuk membedakan reduksi vs oksidasi serta kelas alkohol 1° vs 2°.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.04 (KIM12-C03-B): Memprediksi produk reaksi adisi/reduksi pada gugus fungsi aldehida dan keton",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 127-129",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 114, 124"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source (reaksi reduksi aldehida & keton BS hlm. 129); butanal dan 2-butanon dipakai secara orisinal untuk mengetes kekeliruan siswa menganggap reduksi keton menghasilkan alkohol tersier atau aldehida menjadi asam."
+      }
+    },
+    {
+      "id": "KIM12-C03-M11-Q04",
+      "chapter_id": "KIM12-C03",
+      "topic_id": "KIM12-C03-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch3/skema-reaksi-gugus-fungsi.svg",
+        "alt": "Skema II di panel kanan menampilkan jalur reaksi 2-tahap: Senyawa X berupa 1-kloro-3-metilbutana dengan rumus (CH₃)₂CH–CH₂–CH₂–Cl bereaksi pada Tahap 1 dengan KOH(aq) menghasilkan Senyawa Y. Selanjutnya Senyawa Y bercabang ke dua pereaksi oksidasi berbeda: dengan PCC dalam CH₂Cl₂ (anhidrat) menghasilkan Produk Z₁, sedangkan dengan KMnO₄/H⁺ (berair, berlebih) menghasilkan Produk Z₂. Skema I di panel kiri menampilkan eliminasi 2-bromo-2-metilbutana.",
+        "caption": "Skema I eliminasi alkil halida (kiri) dan Skema II transformasi 2-tahap PCC vs KMnO₄ (kanan)."
+      },
+      "question": "Perhatikan Skema II pada gambar mengenai jalur transformasi dari Senyawa X (1-kloro-3-metilbutana) menjadi Senyawa Y, lalu bercabang ke Produk Z₁ dan Produk Z₂ melalui kondisi oksidasi berbeda. Identitas sistematis senyawa Y, Z₁, dan Z₂ berturut-turut yang benar secara kimia adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y = 3-metil-1-butena; Z₁ = 3-metil-2-butanon; Z₂ = asam 3-metilbutanoat."
+        },
+        {
+          "id": "B",
+          "text": "Y = 3-metil-1-butanol; Z₁ = asam 3-metilbutanoat; Z₂ = 3-metilbutanal."
+        },
+        {
+          "id": "C",
+          "text": "Y = 3-metil-1-butanol; Z₁ = asam 3-metilbutanoat; Z₂ = asam 3-metilbutanoat."
+        },
+        {
+          "id": "D",
+          "text": "Y = 3-metil-1-butanol; Z₁ = 3-metilbutanal; Z₂ = asam 3-metilbutanoat."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tahap 1: 1-kloro-3-metilbutana ((CH₃)₂CH–CH₂–CH₂–Cl) bereaksi substitusi dengan KOH(aq) menggantikan –Cl oleh –OH sehingga menghasilkan alkohol primer Y = 3-metil-1-butanol ((CH₃)₂CH–CH₂–CH₂OH). Pada Tahap 2: (a) Reagen PCC (pyridinium chlorochromate) dalam pelarut anhidrat CH₂Cl₂ merupakan oksidator ringan dan selektif yang mengoksidasi alkohol primer berhenti pada tingkat aldehida, menghasilkan Z₁ = 3-metilbutanal ((CH₃)₂CH–CH₂–CHO)—bukan asam karboksilat. (b) Sebaliknya, oksidator kuat dalam media berair berlebih seperti KMnO₄/H⁺ mengoksidasi alkohol primer berlanjut hingga tingkat asam karboksilat, menghasilkan Z₂ = asam 3-metilbutanoat ((CH₃)₂CH–CH₂–COOH) (Buku Siswa hlm. 124, 128–129; mengikuti koreksi ilmiah Erratum E-04 atas kunci BG hlm. 134).",
+      "source": {
+        "student_book": {
+          "pages": "124, 128-129",
+          "section": "Bab III, Subbab D: Substitusi & Oksidasi Alkohol (PCC vs Oksidator Kuat)"
+        },
+        "teacher_guide": {
+          "pages": "114, 124, 134",
+          "section": "Panduan Bab III Subbab D (mengoreksi kunci keliru PCC pada BG hlm. 134 sesuai Erratum E-04)"
+        }
+      },
+      "provenance": "Source-based application dengan jalur 5-karbon orisinal 1-kloro-3-metilbutana; disusun khusus untuk menegakkan koreksi ilmiah Erratum E-04 bahwa oksidasi alkohol primer dengan PCC berhenti pada aldehida.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.04 (KIM12-C03-B): Menganalisis transformasi gugus fungsi bertahap dan selektivitas oksidator PCC terhadap oksidator kuat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 124, 128-129",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 114, 124, 134 (disertai koreksi ilmiah Erratum E-04)"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Rangkaian 1-kloro-3-metilbutana → Y → Z₁/Z₂ dirancang orisinal untuk menggantikan butir rusak BG hlm. 134 sekaligus menegaskan fakta kimia benar bahwa PCC menghasilkan aldehida, bukan asam karboksilat."
+      }
+    },
+    {
+      "id": "KIM12-C03-M11-Q05",
+      "chapter_id": "KIM12-C03",
+      "topic_id": "KIM12-C03-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Seorang peserta didik menganalisis data hasil pengujian terhadap tiga cairan organik berkarbon 4 (Botol P, Q, dan R) sebagai berikut:\n• Botol P: kertas lakmus biru tetap biru; dipanaskan dengan pereaksi Fehling membentuk endapan merah bata Cu₂O; larutan jingga K₂Cr₂O₇/H⁺ berubah menjadi hijau.\n• Botol Q: kertas lakmus biru tetap biru; dengan pereaksi Fehling tetap biru (tidak ada endapan); dengan K₂Cr₂O₇/H⁺ tetap jingga (tidak bereaksi).\n• Botol R: kertas lakmus biru tetap biru; dengan pereaksi Fehling tetap biru (tidak ada endapan); larutan jingga K₂Cr₂O₇/H⁺ berubah menjadi hijau.\nBerdasarkan data pengamatan tersebut, identitas senyawa dalam Botol P, Q, dan R berturut-turut yang paling konsisten adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = butanal (aldehida); Q = 2-butanon (keton); R = 2-butanol (alkohol sekunder)."
+        },
+        {
+          "id": "B",
+          "text": "P = 2-butanon (keton); Q = butanal (aldehida); R = asam butanoat (asam karboksilat)."
+        },
+        {
+          "id": "C",
+          "text": "P = butanal (aldehida); Q = 2-butanol (alkohol sekunder); R = 2-butanon (keton)."
+        },
+        {
+          "id": "D",
+          "text": "P = asam butanoat (asam karboksilat); Q = 2-butanon (keton); R = 2-metil-2-propanol (alkohol tersier)."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ketiga botol tidak memerahkan lakmus biru, menyingkirkan asam karboksilat (seperti asam butanoat) yang bersifat asam. Botol P positif terhadap pereaksi Fehling (membentuk endapan merah bata Cu₂O) sekaligus dapat teroksidasi lebih lanjut oleh K₂Cr₂O₇/H⁺, ciri khas gugus aldehida (butanal). Botol Q dan R sama-sama negatif terhadap Fehling (bukan aldehida), tetapi hanya Botol R yang mereduksi larutan jingga dikromat menjadi ion Cr³⁺ hijau karena alkohol sekunder (2-butanol) masih mempunyai atom H pada karbon pengikat –OH sehingga dapat teroksidasi menjadi keton. Sebaliknya, Botol Q tidak bereaksi terhadap Fehling maupun dikromat pada kondisi standar, sesuai sifat keton (2-butanon) (Buku Siswa hlm. 115 Gambar 3.1, hlm. 122–123 Aktivitas 3.6, hlm. 128–129; BG hlm. 130).",
+      "source": {
+        "student_book": {
+          "pages": "115, 122-123, 128-129",
+          "section": "Bab III, Subbab B & D: Uji Fehling (Gbr 3.1), Aktivitas 3.6, & Oksidasi Gugus Fungsi"
+        },
+        "teacher_guide": {
+          "pages": "114, 124, 130",
+          "section": "Panduan Bab III Subbab D: Interpretasi Hasil Uji Kereaktifan Gugus Fungsi"
+        }
+      },
+      "provenance": "Source-based application berupa analisis data hasil uji yang aman (tanpa instruksi praktik laboratorium berbahaya bagi siswa) mengacu pada sifat uji Fehling, lakmus, dan oksidasi alkohol pada BS hlm. 115, 122–123, 128–129.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.04 (KIM12-C03-B): Menganalisis data pengamatan uji kereaktifan untuk membedakan gugus fungsi aldehida, keton, dan alkohol",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 115 (Gbr 3.1), 122-123 (Aktivitas 3.6), 128-129",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 114, 124, 130"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Mengubah aktivitas identifikasi gugus fungsi menjadi tugas interpretasi tabel data aman terhadap set senyawa C₄ orisinal (butanal, 2-butanon, 2-butanol) sesuai batasan keselamatan Decision 009 & NB-06."
+      }
+    }
+  ]
+}

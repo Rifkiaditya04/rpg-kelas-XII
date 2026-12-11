@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_V1.1",
+  "dataset": "world-6-kimia-chapter-2-misi-9",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 2 Misi 9 (Potensial Elektrode Standar, Spontanitas, dan Aplikasi Elektrokimia) - Canonical Final v1.1",
+  "chapter_id": "KIM12-C02",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C02-M09-Q01",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-C",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "easy",
+      "question": "Diketahui dua data potensial reduksi standar pada suhu 25 °C:\n• Al³⁺(aq) + 3e⁻ → Al(s)   E° = −1,66 V\n• Ni²⁺(aq) + 2e⁻ → Ni(s)   E° = −0,25 V\nApabila kedua setengah sel dirangkai membentuk sel Volta spontan, persamaan reaksi sel total yang setara dan nilai potensial sel standar (E°sel) yang terbaca pada voltmeter adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = +2,57 V"
+        },
+        {
+          "id": "B",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = +1,41 V"
+        },
+        {
+          "id": "C",
+          "text": "3Ni(s) + 2Al³⁺(aq) → 3Ni²⁺(aq) + 2Al(s) dengan E°sel = −1,41 V"
+        },
+        {
+          "id": "D",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = −1,91 V"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada sel Volta spontan, setengah reaksi dengan E° reduksi lebih tinggi berlangsung sebagai reduksi di katode (Ni²⁺/Ni, E° = −0,25 V), sedangkan yang lebih rendah mengalami oksidasi di anode (Al/Al³⁺, E° = −1,66 V). Penyetaraan transfer 6 elektron menghasilkan reaksi total: 2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s). Karena potensial elektrode merupakan sifat intensif, nilai E° tidak dikalikan koefisien 2 maupun 3: E°sel = E°katode − E°anode = (−0,25) − (−1,66) = +1,41 V (opsi +2,57 V keliru mengalikan E° dengan koefisien stoikiometri) (Buku Siswa hlm. 92–95; BG miskonsepsi hlm. 95).",
+      "source": {
+        "student_book": {
+          "pages": "92-95",
+          "section": "Bab II, Subbab D: Potensial Elektrode Standar (Tabel 2.2)"
+        },
+        "teacher_guide": {
+          "pages": "69, 95-97",
+          "section": "Panduan Bab II Subbab 2.4 & Miskonsepsi Sifat Intensif E°"
+        }
+      },
+      "provenance": "Sel Al–Ni disusun mandiri memakai nilai E° Tabel 2.2 (BS hlm. 94) dengan koefisien 2 dan 3 guna menguji aturan bahwa E° tidak dikalikan koefisien.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 (KIM12-C02-C): Menghitung potensial sel standar E°sel dan menentukan arah reaksi sel Volta spontan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 92-95 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69, 95-97"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pasangan Al/Ni dengan faktor pengali 2 dan 3 dipilih orisinal dan menempatkan hasil perkalian koefisien (+2,57 V) sebagai pengecoh diagnostik sesuai catatan miskonsepsi BG hlm. 95."
+      }
+    },
+    {
+      "id": "KIM12-C02-M09-Q02",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-C",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Diketahui data potensial reduksi standar empat pasangan elektrode pada 25 °C:\n• Mg²⁺ + 2e⁻ → Mg   E° = −2,37 V\n• Fe²⁺ + 2e⁻ → Fe   E° = −0,44 V\n• Sn²⁺ + 2e⁻ → Sn   E° = −0,14 V\n• Ag⁺ + e⁻ → Ag   E° = +0,80 V\nBerdasarkan data tersebut, analisis manakah yang paling tepat mengenai kekuatan reduktor–oksidator serta kespontanan reaksi pendesakan logamnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kekuatan reduktor logam meningkat dari Mg < Fe < Sn < Ag, sehingga logam Ag paling mudah teroksidasi oleh ion Mg²⁺."
+        },
+        {
+          "id": "B",
+          "text": "Logam Sn dapat mereduksi ion Fe²⁺ secara spontan menjadi besi karena E°(Sn²⁺/Sn) lebih tinggi daripada E°(Fe²⁺/Fe)."
+        },
+        {
+          "id": "C",
+          "text": "Daya pereduksi (reduktor) logam meningkat menurut urutan Ag < Sn < Fe < Mg; logam Fe mampu mereduksi ion Sn²⁺ dan Ag⁺ secara spontan, tidak mampu mereduksi ion Mg²⁺, dan pengoksidasi (oksidator) terkuat adalah ion Ag⁺."
+        },
+        {
+          "id": "D",
+          "text": "Ion Mg²⁺ adalah oksidator terkuat karena memiliki nilai mutlak E° terbesar, sehingga paling mudah menangkap elektron membentuk Mg(s)."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Makin negatif nilai E° reduksi, makin mudah logamnya melepaskan elektron (teroksidasi) sehingga makin kuat sifat pereduksinya (reduktor: Ag < Sn < Fe < Mg). Sebaliknya, makin positif E° reduksi, makin mudah ionnya tereduksi sehingga ion Ag⁺ menjadi oksidator terkuat. Reaksi pendesakan berlangsung spontan bila logam ber-E° lebih negatif dicelupkan ke larutan ion logam ber-E° lebih positif: Fe (−0,44 V) dapat mereduksi Sn²⁺ (−0,14 V; E°sel = +0,30 V) dan Ag⁺ (+0,80 V; E°sel = +1,24 V), tetapi gagal mereduksi Mg²⁺ (−2,37 V; E°sel = −1,93 V < 0) (Buku Siswa hlm. 93–98).",
+      "source": {
+        "student_book": {
+          "pages": "93-98",
+          "section": "Bab II, Subbab D.2–3: Kereaktifan Logam dan Prediksi Reaksi Spontan"
+        },
+        "teacher_guide": {
+          "pages": "69, 94-97",
+          "section": "Panduan Bab II Subbab 2.4"
+        }
+      },
+      "provenance": "Analisis urutan kereaktifan empat logam Mg, Fe, Sn, Ag dan arah reaksi spontan disusun mandiri menggunakan data Tabel 2.2 Buku Siswa hlm. 94.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 (KIM12-C02-C): Membandingkan kereaktifan logam serta memprediksi reaksi spontan dari data potensial reduksi standar",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 93-98 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69, 94-97"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Empat pasangan Mg/Fe/Sn/Ag dirangkai orisinal agar menguji tiga aspek sekaligus: urutan reduktor logam, identitas oksidator ionik terkuat, dan uji kespontanan silang."
+      }
+    },
+    {
+      "id": "KIM12-C02-M09-Q03",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-C",
+      "skill": "evaluate",
+      "cognitive_level": "evaluate",
+      "difficulty": "hard",
+      "question": "Seorang teknisi mengusulkan untuk melapisi permukaan batang baja dengan logam kalsium murni, Ca(s), melalui elektrolisis larutan berair netral CaCl₂(aq) 1 M menggunakan katode baja (tanpa pengasaman berlebih dan dengan penyederhanaan pendekatan termodinamika yang mengabaikan overpotensial kinetik), sebagai pengganti pelapisan nikel dari larutan netral NiSO₄(aq) 1 M atau bismut dari larutan Bi(NO₃)₃(aq) 1 M. Diketahui data potensial reduksi standar pada 25 °C (Tabel 2.2):\n• Ca²⁺(aq) + 2e⁻ → Ca(s)   E° = −2,87 V\n• 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)   E° = −0,83 V\n• Ni²⁺(aq) + 2e⁻ → Ni(s)   E° = −0,25 V\n• Bi³⁺(aq) + 3e⁻ → Bi(s)   E° = +0,30 V\nEvaluasi manakah yang paling tepat mengenai kelayakan usulan pelapisan logam Ca dalam larutan berair dibandingkan dengan pelapisan Ni dan Bi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Usulan pelapisan Ca sangat layak karena nilai E° negatif besar (−2,87 V) menunjukkan gaya tarik elektron Ca²⁺ di katode paling kuat."
+        },
+        {
+          "id": "B",
+          "text": "Usulan pelapisan Ca dalam air gagal karena ion Ca²⁺ akan mengalami oksidasi menghasilkan gas oksigen di katode sebelum terdeposisi."
+        },
+        {
+          "id": "C",
+          "text": "Baik pelapisan Ca maupun Ni dalam larutan air sama-sama tidak layak karena keduanya memiliki E° reduksi negatif di bawah 0,00 V sehingga hanya logam Bi ber-E° positif yang dapat mengendap."
+        },
+        {
+          "id": "D",
+          "text": "Usulan pelapisan Ca dari larutan CaCl₂(aq) tidak layak karena E° reduksi Ca²⁺ (−2,87 V) jauh lebih negatif daripada reduksi air (−0,83 V) sehingga air jauh lebih mudah tereduksi menghasilkan gas H₂; sebaliknya, Ni²⁺ (−0,25 V) dan Bi³⁺ (+0,30 V) memiliki E° > −0,83 V sehingga masih layak direduksi menjadi logam dari larutannya."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Evaluasi ini memakai asumsi larutan berair netral (tidak diasamkan kuat) serta pendekatan termodinamika yang mengabaikan overpotensial hidrogen maupun faktor kinetik nyata di elektrode. Perlu dicatat bahwa potensial reduksi air bergantung pada pH: nilai E° = −0,83 V pada Tabel 2.2 merupakan nilai standar termodinamika pada kondisi basa [OH⁻] = 1 M (pH 14), sedangkan pada larutan netral bersuhu 25 °C (pH 7), potensial keseimbangan reduksi air bernilai sekitar −0,414 V (bukan −0,83 V secara universal untuk semua pH). Baik dibandingkan terhadap −0,414 V (pH 7) maupun acuan standar −0,83 V (pH 14), nilai E°(Ca²⁺/Ca) = −2,87 V jauh lebih negatif sehingga air jauh lebih mudah tereduksi di katode menghasilkan gas H₂ (Ca tidak dapat diendapkan dari larutan berair dan wajib memakai lelehan anhidrat). Sebaliknya, pada kondisi netral tanpa overpotensial, Ni²⁺ (−0,25 V) dan Bi³⁺ (+0,30 V) masih lebih positif daripada kedua batas air (−0,414 V maupun −0,83 V) sehingga secara termodinamika layak direduksi menjadi logam dari larutannya (Buku Siswa hlm. 94 & 98; pola evaluasi BG hlm. 106–108 Esai 3, tanpa Hukum Faraday).",
+      "source": {
+        "student_book": {
+          "pages": "94, 98, 100",
+          "section": "Bab II, Tabel 2.2 & Subbab E.1: Pelapisan Logam"
+        },
+        "teacher_guide": {
+          "pages": "69-70, 106-108",
+          "section": "Panduan Bab II Subbab 2.4–2.5 & Kriteria Keterendapan Kation"
+        }
+      },
+      "provenance": "Studi evaluasi kelayakan elektrolisis larutan CaCl₂ dibanding NiSO₄ dan Bi(NO₃)₃ disusun mandiri memakai data Tabel 2.2 BS hlm. 94 (mengganti pasangan Al/Na/Cu/Ag di BG hlm. 108).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 & TP 2.06 (KIM12-C02-C): Mengevaluasi kelayakan reduksi kation logam dalam larutan elektrolit berair berdasar kompetisi E° dengan air",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 94 (Tabel 2.2), 98, 100",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69-70, 106-108"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario evaluasi Ca vs Ni/Bi dirancang orisinal memakai data Tabel 2.2 (BS hlm. 94) dengan menyatakan secara eksplisit asumsi larutan netral, ketergantungan potensial reduksi air terhadap pH (−0,414 V pada pH 7 vs −0,83 V pada pH 14), dan pengabaian overpotensial kinetik tanpa menyentuh Hukum Faraday kuantitatif."
+      }
+    },
+    {
+      "id": "KIM12-C02-M09-Q04",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-C",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Untuk mencegah korosi, sebuah emblem besi konduktif akan dilapisi logam nikel melalui proses electroplating menggunakan larutan elektrolit NiSO₄(aq), batang logam nikel murni, dan catu daya DC. Bagaimanakah penyusunan rangkaian kutub yang tepat serta pengaruhnya terhadap konsentrasi ion Ni²⁺ di dalam bak elektrolit selama proses berjalan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emblem besi dihubungkan ke kutub negatif sebagai katode (Ni²⁺ + 2e⁻ → Ni), batang nikel murni ke kutub positif sebagai anode (Ni → Ni²⁺ + 2e⁻), sehingga konsentrasi ion Ni²⁺ dalam larutan relatif tetap."
+        },
+        {
+          "id": "B",
+          "text": "Emblem besi dihubungkan ke kutub positif sebagai anode agar menarik anion SO₄²⁻, sedangkan batang nikel murni dihubungkan ke kutub negatif sebagai katode."
+        },
+        {
+          "id": "C",
+          "text": "Emblem besi sebagai katode (−) dan batang nikel sebagai anode (+), namun konsentrasi Ni²⁺ terus menurun drastis hingga habis karena logam nikel pada anode tidak dapat teroksidasi."
+        },
+        {
+          "id": "D",
+          "text": "Emblem besi dihubungkan ke kutub positif sebagai katode dan batang nikel murni ke kutub negatif sebagai anode sesuai tanda kutub sel Volta."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pada sel elektrolisis pelapisan logam (electroplating), objek konduktif yang hendak dilapisi (emblem besi) harus menjadi tempat terjadinya reaksi reduksi ion logam (Ni²⁺(aq) + 2e⁻ → Ni(s)) sehingga dipasang pada kutub negatif (katode). Sementara itu, logam pelapis (batang nikel murni) dipasang pada kutub positif (anode) agar teroksidasi memasok kembali ion nikel ke larutan (Ni(s) → Ni²⁺(aq) + 2e⁻). Karena laju oksidasi Ni di anode seimbang dengan laju reduksi Ni²⁺ di katode, konsentrasi ion Ni²⁺ dalam bak elektrolit tetap konstan (Buku Siswa hlm. 100; prinsip Gambar 2.13).",
+      "source": {
+        "student_book": {
+          "pages": "100",
+          "section": "Bab II, Subbab E.1: Pelapisan Logam (Electroplating)"
+        },
+        "teacher_guide": {
+          "pages": "70, 92, 101-102",
+          "section": "Panduan Bab II Subbab 2.5"
+        }
+      },
+      "provenance": "Desain elektroplating nikel pada emblem besi disusun mandiri berdasarkan prinsip aplikasi sel elektrolisis Buku Siswa hlm. 100 tanpa menyalin contoh pemurnian tembaga dan tanpa perhitungan Hukum Faraday.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.06 (KIM12-C02-C): Menganalisis rancangan elektrode dan reaksi kimia pada proses pelapisan logam industri",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 100 (prinsip Gambar 2.13)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 70, 92, 101-102"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Konteks pelapisan nikel pada emblem besi dan analisis kestabilan [Ni²⁺] dibuat orisinal murni secara konseptual-reaksional tanpa melibatkan rumus W = eIt/F."
+      }
+    },
+    {
+      "id": "KIM12-C02-M09-Q05",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-C",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-baterai-li-ion.svg",
+        "alt": "Dua skema baterai Li-ion. Mode I (Pemakaian/Discharge): beban EV terhubung di atas; elektron dan ion Li+ bergerak dari elektrode Grafit (−) tempat LiC6 berubah menjadi C6 menuju elektrode Oksida (+) tempat CoO2 membentuk LiCoO2. Mode II (Pengisian Daya/Charge): charger DC memaksa elektron dan ion Li+ bergerak dari elektrode Oksida (+) kembali menuju elektrode Grafit (−) membentuk kembali LiC6.",
+        "caption": "Perbandingan aliran ion Li⁺ internal dan elektron e⁻ eksternal pada baterai Li-ion saat pemakaian (Mode I) dan pengisian daya (Mode II)."
+      },
+      "question": "Perhatikan skema kerja baterai litium-ion pada kendaraan listrik dengan reaksi reversibel:\nLiC₆ + CoO₂ ⇌ LiCoO₂ + C₆\nBerdasarkan kedua mode pada gambar, manakah analisis yang tepat mengenai sifat sel elektrokimia serta arah pergerakan ion Li⁺ dan elektron (e⁻) selama pemakaian (Mode I) versus pengisian daya (Mode II)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada Mode I baterai bekerja sebagai sel elektrolisis nonspontan, sedangkan pada Mode II energi kimia spontan diubah menjadi energi listrik untuk mengisi charger."
+        },
+        {
+          "id": "B",
+          "text": "Pada Mode I (pemakaian) sel bekerja spontan seperti sel Volta: di elektrode grafit (−) LiC₆ teroksidasi melepaskan e⁻ ke sirkuit luar dan ion Li⁺ bermigrasi melalui elektrolit menuju elektrode oksida (+); pada Mode II (pengisian), charger DC memicu reaksi balik nonspontan (sel elektrolisis) sehingga ion Li⁺ bermigrasi kembali dari oksida (+) ke grafit (−) berinterkalasi membentuk LiC₆."
+        },
+        {
+          "id": "C",
+          "text": "Pada Mode I maupun Mode II, ion Li⁺ dan elektron e⁻ bersama-sama melewati kabel eksternal kendaraan listrik agar elektrolit tetap bermuatan netral."
+        },
+        {
+          "id": "D",
+          "text": "Pada Mode II (pengisian daya), ion Li⁺ bermigrasi meninggalkan elektrode grafit (−) menuju elektrode oksida (+) sehingga kadar LiCoO₂ bertambah."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Identitas material kedua elektrode tetap selama siklus berlangsung (elektrode negatif selalu berbahan grafit C₆/LiC₆ dan elektrode positif selalu berbahan oksida kobalt LiCoO₂/CoO₂), tetapi peran fungsional anode dan katode bergantung pada arah reaksi: (1) Pada Mode I (pemakaian / discharge), baterai beroperasi spontan sebagai sel Volta (LiC₆ + CoO₂ → LiCoO₂ + C₆), sehingga elektrode grafit (−) berfungsi sebagai anode tempat oksidasi (LiC₆ → C₆ + Li⁺ + e⁻) dan elektrode oksida (+) berfungsi sebagai katode tempat reduksi/interkalasi (CoO₂ + Li⁺ + e⁻ → LiCoO₂), dengan e⁻ lewat sirkuit luar serta ion Li⁺ lewat elektrolit dari grafit (−) ke oksida (+). (2) Pada Mode II (pengisian daya / charge), charger DC memaksa reaksi berlangsung terbalik secara nonspontan sebagai sel elektrolisis, sehingga fungsi anode dan katode turut bertukar meskipun material elektrodenya tetap: elektrode oksida (+) kini bertindak sebagai anode tempat oksidasi (LiCoO₂ → CoO₂ + Li⁺ + e⁻), sedangkan elektrode grafit (−) bertindak sebagai katode tempat reduksi/interkalasi ulang (C₆ + Li⁺ + e⁻ → LiC₆), di mana e⁻ dan ion Li⁺ bergerak kembali dari oksida (+) ke grafit (−) (Buku Siswa hlm. 101–103, Gambar 2.15).",
+      "source": {
+        "student_book": {
+          "pages": "101-103",
+          "section": "Bab II, Subbab E.2: Mobil Listrik dan Baterai Litium-ion (Gambar 2.15)"
+        },
+        "teacher_guide": {
+          "pages": "70-71, 102-103",
+          "section": "Panduan Bab II Subbab 2.5"
+        }
+      },
+      "provenance": "Diagram SVG Mode I/II dan soal analisis interkalasi baterai Li-ion disusun mandiri mengacu konsep reaksi reversibel Buku Siswa hlm. 102–103 tanpa menyalin gambar iStock buku teks.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.06 (KIM12-C02-C): Menganalisis mekanisme kerja elektrokimia baterai Li-ion pada siklus pemakaian dan pengisian daya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 101-103 (Gambar 2.15)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 70-71, 102-103"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Penamaan elektrode grafit (−) vs oksida kobalt (+) dipertahankan tetap sesuai identitas fisik material sementara pembahasan menjabarkan secara eksplisit pertukaran fungsi anode dan katode antara Mode I (discharge) dan Mode II (charge)."
+      }
+    }
+  ]
+}

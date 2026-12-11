@@ -1,0 +1,957 @@
+{
+  "pool_id": "POOL-KIMIA-KIM12-C02",
+  "subject": "kimia",
+  "chapter": "KIM12-C02",
+  "track": "pilihan",
+  "curriculum": [
+    "Merdeka"
+  ],
+  "grade": 12,
+  "status": "active",
+  "content_version": 1,
+  "competencies": [
+    {
+      "competency_id": "KIM12-C02-A",
+      "name": "Daya Hantar Elektrolit dan Penyetaraan Reaksi Redoks",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C02-B",
+      "name": "Sel Volta, Sel Elektrolisis Kualitatif, dan Perbandingan Karakteristik Sel",
+      "question_count": 5
+    },
+    {
+      "competency_id": "KIM12-C02-C",
+      "name": "Potensial Elektrode Standar (E°), Spontanitas, dan Aplikasi Elektrokimia",
+      "question_count": 5
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "KIM12-C02-A-2101",
+      "phase3_id": "KIM12-C02-M07-Q01",
+      "primary_competency": "KIM12-C02-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/submikroskopik-elektrolit.svg",
+        "alt": "Tiga wadah larutan berair P, Q, dan R (molekul H2O tidak digambar). Wadah P berisi 4 kation (+) dan 4 anion (−) terpisah penuh tanpa molekul netral. Wadah Q berisi 1 kation (+), 1 anion (−), dan 4 molekul netral utuh. Wadah R hanya berisi 5 molekul netral utuh tanpa ion bebas.",
+        "caption": "Model submikroskopik partikel zat terlarut dalam larutan berair pada wadah P, Q, dan R."
+      },
+      "question": "Perhatikan model submikroskopik tiga larutan berair (P, Q, dan R) bersuhu 25 °C dengan jumlah molekul terlarut mula-mula yang sebanding pada gambar. Berdasarkan komposisi ion bebas terhadap molekul utuh dalam tiap wadah, manakah pasangan klasifikasi daya hantar listrik dan contoh zat terlarut yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = nonelektrolit (larutan urea); Q = elektrolit kuat (HCl); R = elektrolit lemah (CH₃COOH)."
+        },
+        {
+          "id": "B",
+          "text": "P = elektrolit kuat (larutan KCl, lampu menyala terang); Q = elektrolit lemah (larutan CH₃COOH, lampu redup); R = nonelektrolit (larutan sukrosa, lampu padam)."
+        },
+        {
+          "id": "C",
+          "text": "P = elektrolit lemah (larutan NH₃); Q = elektrolit kuat (larutan NaCl); R = nonelektrolit (larutan etanol)."
+        },
+        {
+          "id": "D",
+          "text": "P = elektrolit kuat (larutan KCl); Q = nonelektrolit (larutan CH₃COOH karena senyawa kovalen tidak menghasilkan ion dalam air); R = nonelektrolit (larutan urea)."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Daya hantar listrik larutan bergantung pada keberadaan dan konsentrasi ion-ion yang bergerak bebas. Pada wadah P, seluruh zat terlarut terdisosiasi sempurna menjadi kation dan anion bebas tanpa menyisakan molekul netral, ciri khas elektrolit kuat seperti garam ionik KCl(aq). Pada wadah Q, hanya sebagian kecil molekul terionisasi menjadi ion (+) dan (−) sementara mayoritas tetap berbentuk molekul utuh, ciri khas elektrolit lemah seperti asam kovalen polar CH₃COOH(aq). Pada wadah R, tidak ada ion bebas sama sekali (seluruhnya molekul netral), ciri khas nonelektrolit seperti sukrosa (Buku Siswa hlm. 68–72; BG miskonsepsi hlm. 73).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "68-72",
+          "section": "Bab II, Subbab A: Elektrolit (Gambar 2.4)"
+        },
+        "teacher_guide": {
+          "pages": "65, 73, 75-78",
+          "section": "Panduan Bab II Subbab 2.1 & Identifikasi Miskonsepsi"
+        }
+      },
+      "provenance": "Tiga model submikroskopik P, Q, R beserta SVG orisinal disusun mandiri untuk mengukur interpretasi derajat disosiasi partikel berdasarkan konsep Buku Siswa hlm. 68–72.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.01 (KIM12-C02-A): Mengidentifikasi larutan elektrolit kuat, elektrolit lemah, dan nonelektrolit dari representasi submikroskopik",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 68-72 (Gambar 2.4)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 65, 73, 75-78"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Diagram SVG wadah P-Q-R dan pilihan KCl/CH₃COOH/sukrosa dirancang orisinal menarget miskonsepsi BG hlm. 73 bahwa senyawa kovalen tidak pernah mengion di air."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-A-2102",
+      "phase3_id": "KIM12-C02-M07-Q02",
+      "primary_competency": "KIM12-C02-A",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Di laboratorium, gas klorin dapat dibuat dengan mereaksikan mangan(IV) oksida dengan larutan asam klorida pekat sesuai persamaan setara berikut:\nMnO₂(s) + 4HCl(aq) → MnCl₂(aq) + Cl₂(g) + 2H₂O(l)\nDiketahui bilangan oksidasi O = −2 dan H = +1. Identifikasi perubahan bilangan oksidasi serta peran oksidator dan reduktor yang tepat pada reaksi tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilangan oksidasi Mn naik dari +2 ke +4 sehingga MnO₂ bertindak sebagai reduktor, sedangkan HCl bertindak sebagai oksidator."
+        },
+        {
+          "id": "B",
+          "text": "MnO₂ mengalami oksidasi karena melepaskan atom oksigen membentuk MnCl₂, sedangkan Cl₂ bertindak sebagai reduktor awal."
+        },
+        {
+          "id": "C",
+          "text": "Bilangan oksidasi Mn turun dari +4 menjadi +2 (mengalami reduksi) sehingga MnO₂ bertindak sebagai oksidator, sedangkan Cl dalam HCl teroksidasi dari −1 menjadi 0 (dalam Cl₂) sehingga HCl berperan sebagai reduktor."
+        },
+        {
+          "id": "D",
+          "text": "Reaksi tersebut bukan reaksi redoks karena terbentuk garam MnCl₂ dan air menyerupai reaksi netralisasi asam-basa."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada MnO₂, total biloks O adalah 2 × (−2) = −4 sehingga biloks Mn = +4; pada produk MnCl₂ (Cl⁻ = −1), biloks Mn = +2. Karena mengalami penurunan biloks (+4 → +2), MnO₂ mengalami reduksi sehingga disebut oksidator (agen pengoksidasi). Sebaliknya, sebagian atom Cl pada HCl (biloks −1) mengalami kenaikan biloks menjadi 0 pada gas Cl₂ (mengalami oksidasi), sehingga HCl berperan sebagai reduktor (agen pereduksi) (Buku Siswa hlm. 72–75).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "72-75",
+          "section": "Bab II, Subbab B: Bilangan Oksidasi dan Reaksi Redoks"
+        },
+        "teacher_guide": {
+          "pages": "66, 79-83",
+          "section": "Panduan Pembelajaran Bab II Subbab 2.2"
+        }
+      },
+      "provenance": "Identifikasi biloks dan peran oksidator–reduktor pada reaksi MnO₂ + HCl disusun mandiri merujuk aturan biloks dan definisi Buku Siswa hlm. 72–75 (mematuhi pagar Erratum E-14).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Membedakan reaksi reduksi dan oksidasi beserta spesi oksidator dan reduktornya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 72-75",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 79-83"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Reaksi MnO₂ + 4HCl dirancang orisinal tanpa menyalin contoh CO₂/KMnO₄ atau Zn+CuSO₄ buku teks, serta menarget miskonsepsi BG hlm. 79 antara zat tereduksi dan oksidator."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-A-2103",
+      "phase3_id": "KIM12-C02-M07-Q03",
+      "primary_competency": "KIM12-C02-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_chemical_data"
+      },
+      "question": "Reaksi redoks ionik antara ion timah(II) dan ion iodat dalam suasana asam berlangsung menurut kerangka belum setara:\na Sn²⁺(aq) + b IO₃⁻(aq) + c H⁺(aq) → d Sn⁴⁺(aq) + e I⁻(aq) + f H₂O(l)\nDengan menerapkan metode setengah reaksi dalam suasana asam, nilai koefisien stoikiometri a, b, c, dan f serta jumlah elektron yang dipertukarkan setiap reduksi 1 mol IO₃⁻ berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 3, b = 1, c = 6, f = 3; melibatkan 6 mol elektron."
+        },
+        {
+          "id": "B",
+          "text": "a = 2, b = 1, c = 6, f = 3; melibatkan 4 mol elektron."
+        },
+        {
+          "id": "C",
+          "text": "a = 3, b = 2, c = 12, f = 6; melibatkan 3 mol elektron."
+        },
+        {
+          "id": "D",
+          "text": "a = 1, b = 1, c = 6, f = 3; melibatkan 2 mol elektron."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Setengah reaksi oksidasi: Sn²⁺(aq) → Sn⁴⁺(aq) + 2e⁻. Setengah reaksi reduksi dalam suasana asam: IO₃⁻(aq) + 6H⁺(aq) + 6e⁻ → I⁻(aq) + 3H₂O(l) (penyetaraan 3 atom O dengan 3H₂O, 6 atom H dengan 6H⁺, dan muatan +5 ke −1 dengan 6e⁻). Untuk menyamakan transfer 6 mol elektron, kalikan setengah reaksi oksidasi dengan 3 sehingga menjadi 3Sn²⁺(aq) + IO₃⁻(aq) + 6H⁺(aq) → 3Sn⁴⁺(aq) + I⁻(aq) + 3H₂O(l) (muatan kiri = 3(+2) − 1 + 6 = +11; muatan kanan = 3(+4) − 1 = +11). Jadi a = 3, b = 1, c = 6, f = 3 dengan 6 mol elektron per mol IO₃⁻ (Buku Siswa hlm. 74–75, 96–97).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "74-75, 96-97",
+          "section": "Bab II, Subbab B & D.3: Penyetaraan Reaksi Redoks Suasana Asam"
+        },
+        "teacher_guide": {
+          "pages": "66, 98-99",
+          "section": "Panduan Bab II Subbab 2.2 & Diagram Alur Penyetaraan Redoks"
+        }
+      },
+      "provenance": "Penyetaraan redoks ionik Sn²⁺/IO₃⁻ dalam suasana asam disusun mandiri dengan pagar Erratum E-03 (menjamin ketepatan label oksidasi, reduksi, dan kesetimbangan muatan).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Menerapkan metode setengah reaksi untuk menyetarakan persamaan redoks suasana asam",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 74-75, 96-97 (mengoreksi label oksidasi-reduksi BS hlm. 96-97)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 98-99"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pasangan Sn²⁺/IO₃⁻ dirancang orisinal untuk menggantikan pasangan Cr₂O₇²⁻/H₂S yang bermasalah salah cetak pada Buku Siswa hlm. 96–97."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-A-2104",
+      "phase3_id": "KIM12-C02-M07-Q04",
+      "primary_competency": "KIM12-C02-A",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Dalam larutan basa, ion permanganat dapat mengoksidasi ion sulfit menurut kerangka reaksi:\nMnO₄⁻(aq) + SO₃²⁻(aq) → MnO₂(s) + SO₄²⁻(aq)   (suasana basa)\nBerdasarkan prosedur penyeimbangan setengah reaksi dalam suasana basa (menetralkan kelebihan ion H⁺ menggunakan OH⁻ agar setara atom maupun muatannya), manakah persamaan reaksi total setara beserta analisis transfer elektronnya yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + 2H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 4OH⁻(aq), karena H₂O dari kedua setengah reaksi langsung dijumlahkan."
+        },
+        {
+          "id": "B",
+          "text": "MnO₄⁻(aq) + SO₃²⁻(aq) + H₂O(l) → MnO₂(s) + SO₄²⁻(aq) + 2OH⁻(aq), karena selisih bilangan oksidasi Mn dan S sama-sama bernilai 2."
+        },
+        {
+          "id": "C",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + 2OH⁻(aq) → 2MnO₂(s) + 3SO₄²⁻(aq) + H₂O(l), karena ion OH⁻ selalu ditempatkan di ruas pereaksi pada suasana basa."
+        },
+        {
+          "id": "D",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 2OH⁻(aq), karena reduksi 2 mol MnO₄⁻ menyerap 6 mol elektron yang tepat disuplai oleh oksidasi 3 mol SO₃²⁻."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pada suasana basa (BG hlm. 99–100): (1) Setengah reaksi reduksi Mn(+7 → +4) dalam asam ialah MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O; menetralkan 4H⁺ dengan 4OH⁻ di kedua ruas menghasilkan MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻. (2) Setengah reaksi oksidasi S(+4 → +6) ialah SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻; penambahan 2OH⁻ di kedua ruas memberi SO₃²⁻ + 2OH⁻ → SO₄²⁻ + H₂O + 2e⁻. Menyamakan 6 elektron (reduksi ×2, oksidasi ×3) lalu menyederhanakan H₂O dan OH⁻ menghasilkan: 2MnO₄⁻(aq) + 3SO₃²⁻(aq) + H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 2OH⁻(aq). Verifikasi muatan: ruas kiri = 2(−1) + 3(−2) = −8; ruas kanan = 3(−2) + 2(−1) = −8 (Buku Panduan Guru hlm. 99–100; perluasan terarah dari Buku Siswa hlm. 74–75).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 10,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "74-75",
+          "section": "Bab II, Subbab B: Metode Setengah Reaksi (Prinsip Dasar)"
+        },
+        "teacher_guide": {
+          "pages": "66, 99-100",
+          "section": "Diagram Alur Penyetaraan Redoks Suasana Basa"
+        }
+      },
+      "provenance": "Penyetaraan redoks suasana basa MnO₄⁻/SO₃²⁻ disusun mandiri berdasar diagram alur penyetaraan suasana basa Buku Panduan Guru hlm. 99–100 sesuai persetujuan alokasi M07.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Menganalisis kesetaraan atom, muatan, dan elektron reaksi redoks dalam suasana basa",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 74-75 (prinsip setengah reaksi; suasana asam)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 99-100 (prosedur netralisasi OH⁻ suasana basa)"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Suasana basa dimasukkan secara terarah sesuai persetujuan alokasi atas BG hlm. 99–100 dengan pilihan MnO₄⁻ + SO₃²⁻ orisinal (bukan ClO₄⁻ + NO₂⁻ di BG) untuk menguji verifikasi muatan total maupun penyederhanaan H₂O/OH⁻."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-B-2201",
+      "phase3_id": "KIM12-C02-M08-Q01",
+      "primary_competency": "KIM12-C02-B",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kiri (Sel I) menampilkan sel Volta Mg-Ag lengkap dengan voltmeter V di atas, elektrode Mg (−) di larutan MgSO4 dengan keterangan massa susut, elektrode Ag (+) di larutan AgNO3 dengan endapan Ag, jembatan garam KNO3, serta panah elektron dari Mg ke Ag.",
+        "caption": "Rangkaian Sel I (Sel Volta Mg–Ag) dan Sel II (Sel Elektrolisis CuSO₄ menggunakan elektrode grafit)."
+      },
+      "question": "Perhatikan rangkaian Sel I (Sel Volta Mg–Ag) pada sisi kiri gambar. Logam Mg mengalami penurunan massa menjadi Mg²⁺(aq), sedangkan ion Ag⁺(aq) tereduksi melapisi elektrode Ag(s). Penulisan notasi sel standar dan arah aliran elektron pada rangkaian luar Sel I yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s); elektron mengalir melalui kawat penghantar dari anode Mg(−) menuju katode Ag(+)."
+        },
+        {
+          "id": "B",
+          "text": "Ag(s) | Ag⁺(aq) || Mg²⁺(aq) | Mg(s); elektron mengalir dari katode Ag(+) menuju anode Mg(−)."
+        },
+        {
+          "id": "C",
+          "text": "Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s); elektron mengalir melalui larutan jembatan garam KNO₃ dari Mg ke Ag."
+        },
+        {
+          "id": "D",
+          "text": "Mg²⁺(aq) | Mg(s) || Ag(s) | Ag⁺(aq); reaksi reduksi berlangsung di elektrode Mg karena bermuatan negatif."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dalam penulisan notasi sel Volta standar, setengah sel oksidasi (anode) ditulis di sebelah kiri tanda jembatan garam (||) dan setengah sel reduksi (katode) di sebelah kanan, dengan tanda (|) sebagai batas fasa padat–larutan: Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s). Karena Mg teroksidasi melepaskan elektron (Mg → Mg²⁺ + 2e⁻), elektron mengalir melalui kawat luar (bukan melalui larutan atau jembatan garam) dari kutub negatif Mg menuju kutub positif Ag (Buku Siswa hlm. 78–83).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "78-83",
+          "section": "Bab II, Subbab C.1: Sel Volta dan Notasi Sel Standar"
+        },
+        "teacher_guide": {
+          "pages": "66-67, 85-89",
+          "section": "Panduan Bab II Subbab 2.3 (Sel Volta)"
+        }
+      },
+      "provenance": "Sel Mg–Ag dan diagram SVG dirancang mandiri menggunakan aturan notasi sel serta arah elektron Buku Siswa hlm. 80–81 tanpa menyalin sel Zn–Cu atau Ag–Cr buku teks.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menyusun notasi sel standar dan menentukan arah aliran elektron pada rancangan sel Volta",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 78-83",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66-67, 85-89"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Pasangan elektrode Mg–Ag dibuat orisinal dan menempatkan kesalahan umum elektron lewat jembatan garam (BG hlm. 85–86) sebagai distraktor C."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-B-2202",
+      "phase3_id": "KIM12-C02-M08-Q02",
+      "primary_competency": "KIM12-C02-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kiri (Sel I) memperlihatkan dua setengah sel Mg|MgSO4 dan Ag|AgNO3 yang dihubungkan tabung U jembatan garam KNO3 dengan arah migrasi anion NO3- menuju wadah Mg (anode) dan kation K+ menuju wadah Ag (katode).",
+        "caption": "Fungsi jembatan garam KNO₃ dan migrasi ion dalam menjaga kenetralan sel Volta Mg–Ag (Sel I)."
+      },
+      "question": "Masih mengacu pada rangkaian Sel I (Sel Volta Mg–Ag) pada gambar, bagaimanakah peran jembatan garam KNO₃ selama sel beroperasi dan apa yang terjadi jika jembatan garam tersebut diangkat dari kedua gelas kimia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tegangan voltmeter tetap terbaca konstan apabila kedua larutan masih berisi elektrolit, karena kawat logam atas sudah menutup rangkaian."
+        },
+        {
+          "id": "B",
+          "text": "Jembatan garam berfungsi menyalurkan elektron bebas dari AgNO₃ ke MgSO₄ agar kedua elektrode tetap netral."
+        },
+        {
+          "id": "C",
+          "text": "Saat sel bekerja, ion K⁺ bermigrasi menuju wadah anode MgSO₄ untuk berikatan dengan Mg²⁺, sementara NO₃⁻ menuju wadah katode AgNO₃."
+        },
+        {
+          "id": "D",
+          "text": "Jika jembatan garam diangkat, pembacaan tegangan turun menjadi nol karena penumpukan muatan positif Mg²⁺ di wadah anode dan berkurangnya Ag⁺ di wadah katode menghentikan aliran elektron; saat terpasang, NO₃⁻ masuk ke wadah anode dan K⁺ masuk ke wadah katode."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ketika Sel I beroperasi, oksidasi Mg menghasilkan kelebihan kation Mg²⁺ di wadah anode, sedangkan reduksi Ag⁺ meninggalkan kelebihan anion NO₃⁻ di wadah katode. Jembatan garam menutup rangkaian secara ionik dengan menyuplai anion penyeimbang (NO₃⁻) ke wadah anode dan kation (K⁺) ke wadah katode tanpa mencampurkan kedua larutan secara langsung. Jika jembatan garam diangkat, ketidakseimbangan muatan segera menghentikan aliran elektron dan tegangan voltmeter turun ke nol (Buku Siswa hlm. 81; BG hlm. 85–88).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "81",
+          "section": "Bab II, Subbab C.1: Peran Jembatan Garam"
+        },
+        "teacher_guide": {
+          "pages": "66, 85-88",
+          "section": "Panduan Bab II Subbab 2.3 & Kunci Aktivitas 3"
+        }
+      },
+      "provenance": "Analisis gangguan sirkuit ionik jembatan garam pada sel Mg–Ag disusun mandiri merujuk penjelasan netralitas muatan dan kunci pengamatan BG hlm. 88.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menganalisis fungsi komponen jembatan garam dalam menjaga kelangsungan reaksi sel Volta",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 81",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 85-88"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Skenario pencabutan jembatan garam pada sel orisinal Mg–Ag dengan KNO₃ menarget miskonsepsi bahwa elektron mengalir lewat jembatan garam atau larutan."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-B-2203",
+      "phase3_id": "KIM12-C02-M08-Q03",
+      "primary_competency": "KIM12-C02-B",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Manakah pernyataan perbandingan karakteristik antara sel Volta (sel Galvani) dan sel elektrolisis yang paling akurat secara kimia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada sel Volta oksidasi terjadi di anode, sedangkan pada sel elektrolisis oksidasi berpindah ke katode karena polaritas kutubnya berbalik."
+        },
+        {
+          "id": "B",
+          "text": "Pada kedua sel, oksidasi selalu terjadi di anode dan reduksi di katode; perbedaannya, pada sel Volta reaksi spontan mengubah energi kimia menjadi listrik (anode −, katode +), sedangkan pada sel elektrolisis sumber listrik luar memicu reaksi nonspontan (anode +, katode −) dan elektrodenya tidak harus berbahan logam sama."
+        },
+        {
+          "id": "C",
+          "text": "Sel elektrolisis wajib selalu menggunakan dua elektrode dari jenis logam yang sama persis dan wadah yang dipisahkan jembatan garam."
+        },
+        {
+          "id": "D",
+          "text": "Sel Volta memerlukan sumber arus searah (DC) agar reaksi redoks berjalan, sedangkan sel elektrolisis menghasilkan tegangan listrik secara spontan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Berdasarkan definisi elektrokimia, anode selalu merupakan elektrode tempat terjadinya oksidasi dan katode selalu tempat terjadinya reduksi pada kedua jenis sel. Perbedaannya terletak pada kespontanan, konversi energi, dan tanda muatan kutub: sel Volta bersifat spontan (kimia → listrik; anode = −, katode = +), sedangkan sel elektrolisis bersifat nonspontan digerakkan catu daya DC luar (listrik → kimia; anode = +, katode = −). Sel elektrolisis umumnya memakai elektrode inert (seperti Pt atau grafit) maupun dua elektrode berbeda (Buku Siswa hlm. 86–87; koreksi overgeneralisasi Tabel 2.1).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "84-87",
+          "section": "Bab II, Subbab C.3: Perbandingan Sel Volta dan Sel Elektrolisis"
+        },
+        "teacher_guide": {
+          "pages": "67-68, 90-93",
+          "section": "Panduan Bab II Subbab 2.3 & Miskonsepsi Tanda Kutub"
+        }
+      },
+      "provenance": "Pernyataan komparatif dua sel elektrokimia disusun mandiri dengan mematuhi pagar Erratum E-13 (menolak klaim elektrode elektrolisis wajib logam sama pada BS Tabel 2.1).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.04 (KIM12-C02-B): Membedakan karakteristik sel Galvani/Volta dan sel elektrolisis secara akurat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 84-87 (Tabel 2.1 dikoreksi dari overgeneralisasi elektrode logam sama)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67-68, 90-93"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Opsi C sengaja menguji kesadaran terhadap kesalahan umum/overgeneralisasi bahwa elektrolisis harus memakai dua logam sama, sedangkan B menekankan invarian oksidasi-anode/reduksi-katode."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-B-2204",
+      "phase3_id": "KIM12-C02-M08-Q04",
+      "primary_competency": "KIM12-C02-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kanan (Sel II) menampilkan satu gelas kimia berisi larutan CuSO4(aq) dan dua batang elektrode grafit inert terhubung sumber daya DC. Elektrode kiri terhubung ke kutub (+) bertuliskan Grafit (+) dikelilingi gelembung gas, sedangkan elektrode kanan terhubung ke kutub (−) bertuliskan Grafit (−) dilapisi endapan merah. Elektron mengalir keluar dari Grafit (+) melalui sumber DC menuju Grafit (−).",
+        "caption": "Rangkaian Sel II: Elektrolisis larutan CuSO₄(aq) menggunakan sepasang elektrode grafit (C) inert dengan catu daya DC."
+      },
+      "question": "Amati rangkaian Sel II (Elektrolisis larutan CuSO₄(aq) dengan elektrode grafit inert) pada sisi kanan gambar. Diketahui dalam larutan air, ion Cu²⁺ lebih mudah tereduksi dibandingkan molekul H₂O, sedangkan molekul H₂O lebih mudah teroksidasi dibandingkan anion SO₄²⁻. Pernyataan manakah yang tepat mengenai kutub, reaksi setengah sel, dan perubahan pada kedua elektrode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafit (−) berperan sebagai anode tempat ion Cu²⁺ mengalami reduksi menghasilkan endapan merah tembaga."
+        },
+        {
+          "id": "B",
+          "text": "Grafit (+) adalah anode tempat anion SO₄²⁻ mengalami oksidasi menghasilkan gelembung gas belerang dioksida."
+        },
+        {
+          "id": "C",
+          "text": "Grafit (−) adalah katode tempat berlangsungnya reduksi Cu²⁺(aq) + 2e⁻ → Cu(s) membentuk endapan tembaga, sedangkan Grafit (+) adalah anode tempat oksidasi air 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻ menghasilkan gelembung gas oksigen."
+        },
+        {
+          "id": "D",
+          "text": "Perangkat sumber DC di bagian atas berfungsi sebagai voltmeter yang mengukur tegangan spontan reaksi penguraian CuSO₄."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada sel elektrolisis (Sel II), kutub negatif sumber DC memasok elektron ke katode (−) Grafit kanan sehingga ion Cu²⁺ bermigrasi ke elektrode negatif dan tereduksi menjadi endapan logam tembaga: Cu²⁺(aq) + 2e⁻ → Cu(s). Sementara itu, pada elektrode positif Grafit kiri (anode +), elektrode karbon bersifat inert dan anion sulfat (SO₄²⁻) tidak teroksidasi dalam air, sehingga molekul H₂O yang teroksidasi menghasilkan gelembung gas oksigen dan larutan bersifat asam: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻ (Buku Siswa hlm. 84–87; diagram memakai catu daya DC sesuai koreksi Erratum E-13).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "84-87",
+          "section": "Bab II, Subbab C.2: Sel Elektrolisis"
+        },
+        "teacher_guide": {
+          "pages": "67, 90-92",
+          "section": "Panduan Bab II Subbab 2.3 (Elektrolisis Larutan CuSO₄ & Air)"
+        }
+      },
+      "provenance": "Skenario elektrolisis CuSO₄ berelektrode grafit inert disusun mandiri (memperluas contoh elektrode Cu BS hlm. 84 dan mematuhi koreksi simbol DC Erratum E-13 pada Gambar 2.10).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menentukan reaksi setengah sel di katode dan anode pada rancangan sel elektrolisis",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 84-87 (mengoreksi ikon voltmeter menjadi catu daya DC pada elektrolisis)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67, 90-92"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Penggunaan elektrode grafit inert pada CuSO₄(aq) menggantikan elektrode aktif Cu BS hlm. 84 secara orisinal agar melatih analisis reaksi oksidasi air tanpa menghitung Hukum Faraday."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-B-2205",
+      "phase3_id": "KIM12-C02-M08-Q05",
+      "primary_competency": "KIM12-C02-B",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Seorang ahli metalurgi ingin memproduksi logam magnesium murni, Mg(s), melalui proses elektrolisis menggunakan sepasang elektrode grafit inert. Ia membandingkan dua rancangan: (1) elektrolisis larutan berair MgCl₂(aq), dan (2) elektrolisis lelehan anhidrat MgCl₂(l). Diketahui data potensial reduksi standar:\n• Mg²⁺(aq) + 2e⁻ → Mg(s)   E° = −2,37 V\n• 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)   E° = −0,83 V\nAnalisis manakah yang paling tepat untuk menentukan rancangan yang berhasil menghasilkan logam Mg?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rancangan (2) berhasil menghasilkan Mg; pada rancangan (1), molekul H₂O memiliki E° reduksi jauh lebih positif (−0,83 V > −2,37 V) sehingga air yang tereduksi di katode menghasilkan gas H₂, bukan logam Mg."
+        },
+        {
+          "id": "B",
+          "text": "Rancangan (1) lebih efektif karena ion Mg²⁺ bermigrasi ke anode positif (+) dan langsung mengendap menjadi Mg(s) di atas air."
+        },
+        {
+          "id": "C",
+          "text": "Kedua rancangan sama-sama gagal karena ion Cl⁻ menghalangi reduksi Mg²⁺ baik dalam larutan maupun dalam keadaan lelehan."
+        },
+        {
+          "id": "D",
+          "text": "Rancangan (1) sudah tepat karena keberadaan air meningkatkan mobilitas ion Mg²⁺ sehingga hanya gas O₂ yang terbentuk di katode tanpa mengganggu endapan Mg."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Di dalam larutan berair MgCl₂(aq), terjadi kompetisi reduksi di katode (−) antara ion Mg²⁺ (E° = −2,37 V) dan molekul pelarut air (E° = −0,83 V). Karena E° reduksi air jauh lebih positif, molekul air lebih mudah menerima elektron sehingga di katode terbentuk gas hidrogen (2H₂O + 2e⁻ → H₂ + 2OH⁻), bukan logam Mg. Agar ion Mg²⁺ tereduksi langsung menjadi logam Mg, elektrolisis wajib menggunakan lelehan anhidrat MgCl₂(l) tanpa pelarut air (Buku Siswa hlm. 87 Ayo Berpikir Kritis & hlm. 94 Tabel 2.2).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 10,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "87, 94",
+          "section": "Bab II, Ayo Berpikir Kritis & Tabel 2.2"
+        },
+        "teacher_guide": {
+          "pages": "67, 91-92",
+          "section": "Panduan Bab II Subbab 2.3 (Elektrolisis Lelehan vs Larutan)"
+        }
+      },
+      "provenance": "Analisis perbandingan elektrolisis lelehan vs larutan garam MgCl₂ disusun mandiri mengadaptasi kerangka penalaran Ayo Berpikir Kritis Buku Siswa hlm. 87.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menganalisis kelayakan rancangan sel elektrolisis larutan versus lelehan untuk memperoleh logam aktif",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 87 (Ayo Berpikir Kritis), 94 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67, 91-92"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Sistem MgCl₂ dirancang orisinal menggantikan NaCl pada BS hlm. 87 tanpa melibatkan perhitungan kuantitatif Hukum Faraday."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-C-2301",
+      "phase3_id": "KIM12-C02-M09-Q01",
+      "primary_competency": "KIM12-C02-C",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_chemical_data"
+      },
+      "question": "Diketahui dua data potensial reduksi standar pada suhu 25 °C:\n• Al³⁺(aq) + 3e⁻ → Al(s)   E° = −1,66 V\n• Ni²⁺(aq) + 2e⁻ → Ni(s)   E° = −0,25 V\nApabila kedua setengah sel dirangkai membentuk sel Volta spontan, persamaan reaksi sel total yang setara dan nilai potensial sel standar (E°sel) yang terbaca pada voltmeter adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = +2,57 V"
+        },
+        {
+          "id": "B",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = +1,41 V"
+        },
+        {
+          "id": "C",
+          "text": "3Ni(s) + 2Al³⁺(aq) → 3Ni²⁺(aq) + 2Al(s) dengan E°sel = −1,41 V"
+        },
+        {
+          "id": "D",
+          "text": "2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s) dengan E°sel = −1,91 V"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada sel Volta spontan, setengah reaksi dengan E° reduksi lebih tinggi berlangsung sebagai reduksi di katode (Ni²⁺/Ni, E° = −0,25 V), sedangkan yang lebih rendah mengalami oksidasi di anode (Al/Al³⁺, E° = −1,66 V). Penyetaraan transfer 6 elektron menghasilkan reaksi total: 2Al(s) + 3Ni²⁺(aq) → 2Al³⁺(aq) + 3Ni(s). Karena potensial elektrode merupakan sifat intensif, nilai E° tidak dikalikan koefisien 2 maupun 3: E°sel = E°katode − E°anode = (−0,25) − (−1,66) = +1,41 V (opsi +2,57 V keliru mengalikan E° dengan koefisien stoikiometri) (Buku Siswa hlm. 92–95; BG miskonsepsi hlm. 95).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "92-95",
+          "section": "Bab II, Subbab D: Potensial Elektrode Standar (Tabel 2.2)"
+        },
+        "teacher_guide": {
+          "pages": "69, 95-97",
+          "section": "Panduan Bab II Subbab 2.4 & Miskonsepsi Sifat Intensif E°"
+        }
+      },
+      "provenance": "Sel Al–Ni disusun mandiri memakai nilai E° Tabel 2.2 (BS hlm. 94) dengan koefisien 2 dan 3 guna menguji aturan bahwa E° tidak dikalikan koefisien.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 (KIM12-C02-C): Menghitung potensial sel standar E°sel dan menentukan arah reaksi sel Volta spontan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 92-95 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69, 95-97"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pasangan Al/Ni dengan faktor pengali 2 dan 3 dipilih orisinal dan menempatkan hasil perkalian koefisien (+2,57 V) sebagai pengecoh diagnostik sesuai catatan miskonsepsi BG hlm. 95."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-C-2302",
+      "phase3_id": "KIM12-C02-M09-Q02",
+      "primary_competency": "KIM12-C02-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Diketahui data potensial reduksi standar empat pasangan elektrode pada 25 °C:\n• Mg²⁺ + 2e⁻ → Mg   E° = −2,37 V\n• Fe²⁺ + 2e⁻ → Fe   E° = −0,44 V\n• Sn²⁺ + 2e⁻ → Sn   E° = −0,14 V\n• Ag⁺ + e⁻ → Ag   E° = +0,80 V\nBerdasarkan data tersebut, analisis manakah yang paling tepat mengenai kekuatan reduktor–oksidator serta kespontanan reaksi pendesakan logamnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kekuatan reduktor logam meningkat dari Mg < Fe < Sn < Ag, sehingga logam Ag paling mudah teroksidasi oleh ion Mg²⁺."
+        },
+        {
+          "id": "B",
+          "text": "Logam Sn dapat mereduksi ion Fe²⁺ secara spontan menjadi besi karena E°(Sn²⁺/Sn) lebih tinggi daripada E°(Fe²⁺/Fe)."
+        },
+        {
+          "id": "C",
+          "text": "Daya pereduksi (reduktor) logam meningkat menurut urutan Ag < Sn < Fe < Mg; logam Fe mampu mereduksi ion Sn²⁺ dan Ag⁺ secara spontan, tidak mampu mereduksi ion Mg²⁺, dan pengoksidasi (oksidator) terkuat adalah ion Ag⁺."
+        },
+        {
+          "id": "D",
+          "text": "Ion Mg²⁺ adalah oksidator terkuat karena memiliki nilai mutlak E° terbesar, sehingga paling mudah menangkap elektron membentuk Mg(s)."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Makin negatif nilai E° reduksi, makin mudah logamnya melepaskan elektron (teroksidasi) sehingga makin kuat sifat pereduksinya (reduktor: Ag < Sn < Fe < Mg). Sebaliknya, makin positif E° reduksi, makin mudah ionnya tereduksi sehingga ion Ag⁺ menjadi oksidator terkuat. Reaksi pendesakan berlangsung spontan bila logam ber-E° lebih negatif dicelupkan ke larutan ion logam ber-E° lebih positif: Fe (−0,44 V) dapat mereduksi Sn²⁺ (−0,14 V; E°sel = +0,30 V) dan Ag⁺ (+0,80 V; E°sel = +1,24 V), tetapi gagal mereduksi Mg²⁺ (−2,37 V; E°sel = −1,93 V < 0) (Buku Siswa hlm. 93–98).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "93-98",
+          "section": "Bab II, Subbab D.2–3: Kereaktifan Logam dan Prediksi Reaksi Spontan"
+        },
+        "teacher_guide": {
+          "pages": "69, 94-97",
+          "section": "Panduan Bab II Subbab 2.4"
+        }
+      },
+      "provenance": "Analisis urutan kereaktifan empat logam Mg, Fe, Sn, Ag dan arah reaksi spontan disusun mandiri menggunakan data Tabel 2.2 Buku Siswa hlm. 94.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 (KIM12-C02-C): Membandingkan kereaktifan logam serta memprediksi reaksi spontan dari data potensial reduksi standar",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 93-98 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69, 94-97"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Empat pasangan Mg/Fe/Sn/Ag dirangkai orisinal agar menguji tiga aspek sekaligus: urutan reduktor logam, identitas oksidator ionik terkuat, dan uji kespontanan silang."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-C-2303",
+      "phase3_id": "KIM12-C02-M09-Q03",
+      "primary_competency": "KIM12-C02-C",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "evaluate",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Seorang teknisi mengusulkan untuk melapisi permukaan batang baja dengan logam kalsium murni, Ca(s), melalui elektrolisis larutan berair netral CaCl₂(aq) 1 M menggunakan katode baja (tanpa pengasaman berlebih dan dengan penyederhanaan pendekatan termodinamika yang mengabaikan overpotensial kinetik), sebagai pengganti pelapisan nikel dari larutan netral NiSO₄(aq) 1 M atau bismut dari larutan Bi(NO₃)₃(aq) 1 M. Diketahui data potensial reduksi standar pada 25 °C (Tabel 2.2):\n• Ca²⁺(aq) + 2e⁻ → Ca(s)   E° = −2,87 V\n• 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)   E° = −0,83 V\n• Ni²⁺(aq) + 2e⁻ → Ni(s)   E° = −0,25 V\n• Bi³⁺(aq) + 3e⁻ → Bi(s)   E° = +0,30 V\nEvaluasi manakah yang paling tepat mengenai kelayakan usulan pelapisan logam Ca dalam larutan berair dibandingkan dengan pelapisan Ni dan Bi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Usulan pelapisan Ca sangat layak karena nilai E° negatif besar (−2,87 V) menunjukkan gaya tarik elektron Ca²⁺ di katode paling kuat."
+        },
+        {
+          "id": "B",
+          "text": "Usulan pelapisan Ca dalam air gagal karena ion Ca²⁺ akan mengalami oksidasi menghasilkan gas oksigen di katode sebelum terdeposisi."
+        },
+        {
+          "id": "C",
+          "text": "Baik pelapisan Ca maupun Ni dalam larutan air sama-sama tidak layak karena keduanya memiliki E° reduksi negatif di bawah 0,00 V sehingga hanya logam Bi ber-E° positif yang dapat mengendap."
+        },
+        {
+          "id": "D",
+          "text": "Usulan pelapisan Ca dari larutan CaCl₂(aq) tidak layak karena E° reduksi Ca²⁺ (−2,87 V) jauh lebih negatif daripada reduksi air (−0,83 V) sehingga air jauh lebih mudah tereduksi menghasilkan gas H₂; sebaliknya, Ni²⁺ (−0,25 V) dan Bi³⁺ (+0,30 V) memiliki E° > −0,83 V sehingga masih layak direduksi menjadi logam dari larutannya."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Evaluasi ini memakai asumsi larutan berair netral (tidak diasamkan kuat) serta pendekatan termodinamika yang mengabaikan overpotensial hidrogen maupun faktor kinetik nyata di elektrode. Perlu dicatat bahwa potensial reduksi air bergantung pada pH: nilai E° = −0,83 V pada Tabel 2.2 merupakan nilai standar termodinamika pada kondisi basa [OH⁻] = 1 M (pH 14), sedangkan pada larutan netral bersuhu 25 °C (pH 7), potensial keseimbangan reduksi air bernilai sekitar −0,414 V (bukan −0,83 V secara universal untuk semua pH). Baik dibandingkan terhadap −0,414 V (pH 7) maupun acuan standar −0,83 V (pH 14), nilai E°(Ca²⁺/Ca) = −2,87 V jauh lebih negatif sehingga air jauh lebih mudah tereduksi di katode menghasilkan gas H₂ (Ca tidak dapat diendapkan dari larutan berair dan wajib memakai lelehan anhidrat). Sebaliknya, pada kondisi netral tanpa overpotensial, Ni²⁺ (−0,25 V) dan Bi³⁺ (+0,30 V) masih lebih positif daripada kedua batas air (−0,414 V maupun −0,83 V) sehingga secara termodinamika layak direduksi menjadi logam dari larutannya (Buku Siswa hlm. 94 & 98; pola evaluasi BG hlm. 106–108 Esai 3, tanpa Hukum Faraday).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 10,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "94, 98, 100",
+          "section": "Bab II, Tabel 2.2 & Subbab E.1: Pelapisan Logam"
+        },
+        "teacher_guide": {
+          "pages": "69-70, 106-108",
+          "section": "Panduan Bab II Subbab 2.4–2.5 & Kriteria Keterendapan Kation"
+        }
+      },
+      "provenance": "Studi evaluasi kelayakan elektrolisis larutan CaCl₂ dibanding NiSO₄ dan Bi(NO₃)₃ disusun mandiri memakai data Tabel 2.2 BS hlm. 94 (mengganti pasangan Al/Na/Cu/Ag di BG hlm. 108).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.05 & TP 2.06 (KIM12-C02-C): Mengevaluasi kelayakan reduksi kation logam dalam larutan elektrolit berair berdasar kompetisi E° dengan air",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 94 (Tabel 2.2), 98, 100",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 69-70, 106-108"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario evaluasi Ca vs Ni/Bi dirancang orisinal memakai data Tabel 2.2 (BS hlm. 94) dengan menyatakan secara eksplisit asumsi larutan netral, ketergantungan potensial reduksi air terhadap pH (−0,414 V pada pH 7 vs −0,83 V pada pH 14), dan pengabaian overpotensial kinetik tanpa menyentuh Hukum Faraday kuantitatif."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-C-2304",
+      "phase3_id": "KIM12-C02-M09-Q04",
+      "primary_competency": "KIM12-C02-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Untuk mencegah korosi, sebuah emblem besi konduktif akan dilapisi logam nikel melalui proses electroplating menggunakan larutan elektrolit NiSO₄(aq), batang logam nikel murni, dan catu daya DC. Bagaimanakah penyusunan rangkaian kutub yang tepat serta pengaruhnya terhadap konsentrasi ion Ni²⁺ di dalam bak elektrolit selama proses berjalan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emblem besi dihubungkan ke kutub negatif sebagai katode (Ni²⁺ + 2e⁻ → Ni), batang nikel murni ke kutub positif sebagai anode (Ni → Ni²⁺ + 2e⁻), sehingga konsentrasi ion Ni²⁺ dalam larutan relatif tetap."
+        },
+        {
+          "id": "B",
+          "text": "Emblem besi dihubungkan ke kutub positif sebagai anode agar menarik anion SO₄²⁻, sedangkan batang nikel murni dihubungkan ke kutub negatif sebagai katode."
+        },
+        {
+          "id": "C",
+          "text": "Emblem besi sebagai katode (−) dan batang nikel sebagai anode (+), namun konsentrasi Ni²⁺ terus menurun drastis hingga habis karena logam nikel pada anode tidak dapat teroksidasi."
+        },
+        {
+          "id": "D",
+          "text": "Emblem besi dihubungkan ke kutub positif sebagai katode dan batang nikel murni ke kutub negatif sebagai anode sesuai tanda kutub sel Volta."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pada sel elektrolisis pelapisan logam (electroplating), objek konduktif yang hendak dilapisi (emblem besi) harus menjadi tempat terjadinya reaksi reduksi ion logam (Ni²⁺(aq) + 2e⁻ → Ni(s)) sehingga dipasang pada kutub negatif (katode). Sementara itu, logam pelapis (batang nikel murni) dipasang pada kutub positif (anode) agar teroksidasi memasok kembali ion nikel ke larutan (Ni(s) → Ni²⁺(aq) + 2e⁻). Karena laju oksidasi Ni di anode seimbang dengan laju reduksi Ni²⁺ di katode, konsentrasi ion Ni²⁺ dalam bak elektrolit tetap konstan (Buku Siswa hlm. 100; prinsip Gambar 2.13).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "100",
+          "section": "Bab II, Subbab E.1: Pelapisan Logam (Electroplating)"
+        },
+        "teacher_guide": {
+          "pages": "70, 92, 101-102",
+          "section": "Panduan Bab II Subbab 2.5"
+        }
+      },
+      "provenance": "Desain elektroplating nikel pada emblem besi disusun mandiri berdasarkan prinsip aplikasi sel elektrolisis Buku Siswa hlm. 100 tanpa menyalin contoh pemurnian tembaga dan tanpa perhitungan Hukum Faraday.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.06 (KIM12-C02-C): Menganalisis rancangan elektrode dan reaksi kimia pada proses pelapisan logam industri",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 100 (prinsip Gambar 2.13)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 70, 92, 101-102"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Konteks pelapisan nikel pada emblem besi dan analisis kestabilan [Ni²⁺] dibuat orisinal murni secara konseptual-reaksional tanpa melibatkan rumus W = eIt/F."
+      }
+    },
+    {
+      "question_id": "KIM12-C02-C-2305",
+      "phase3_id": "KIM12-C02-M09-Q05",
+      "primary_competency": "KIM12-C02-C",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-baterai-li-ion.svg",
+        "alt": "Dua skema baterai Li-ion. Mode I (Pemakaian/Discharge): beban EV terhubung di atas; elektron dan ion Li+ bergerak dari elektrode Grafit (−) tempat LiC6 berubah menjadi C6 menuju elektrode Oksida (+) tempat CoO2 membentuk LiCoO2. Mode II (Pengisian Daya/Charge): charger DC memaksa elektron dan ion Li+ bergerak dari elektrode Oksida (+) kembali menuju elektrode Grafit (−) membentuk kembali LiC6.",
+        "caption": "Perbandingan aliran ion Li⁺ internal dan elektron e⁻ eksternal pada baterai Li-ion saat pemakaian (Mode I) dan pengisian daya (Mode II)."
+      },
+      "question": "Perhatikan skema kerja baterai litium-ion pada kendaraan listrik dengan reaksi reversibel:\nLiC₆ + CoO₂ ⇌ LiCoO₂ + C₆\nBerdasarkan kedua mode pada gambar, manakah analisis yang tepat mengenai sifat sel elektrokimia serta arah pergerakan ion Li⁺ dan elektron (e⁻) selama pemakaian (Mode I) versus pengisian daya (Mode II)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada Mode I baterai bekerja sebagai sel elektrolisis nonspontan, sedangkan pada Mode II energi kimia spontan diubah menjadi energi listrik untuk mengisi charger."
+        },
+        {
+          "id": "B",
+          "text": "Pada Mode I (pemakaian) sel bekerja spontan seperti sel Volta: di elektrode grafit (−) LiC₆ teroksidasi melepaskan e⁻ ke sirkuit luar dan ion Li⁺ bermigrasi melalui elektrolit menuju elektrode oksida (+); pada Mode II (pengisian), charger DC memicu reaksi balik nonspontan (sel elektrolisis) sehingga ion Li⁺ bermigrasi kembali dari oksida (+) ke grafit (−) berinterkalasi membentuk LiC₆."
+        },
+        {
+          "id": "C",
+          "text": "Pada Mode I maupun Mode II, ion Li⁺ dan elektron e⁻ bersama-sama melewati kabel eksternal kendaraan listrik agar elektrolit tetap bermuatan netral."
+        },
+        {
+          "id": "D",
+          "text": "Pada Mode II (pengisian daya), ion Li⁺ bermigrasi meninggalkan elektrode grafit (−) menuju elektrode oksida (+) sehingga kadar LiCoO₂ bertambah."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Identitas material kedua elektrode tetap selama siklus berlangsung (elektrode negatif selalu berbahan grafit C₆/LiC₆ dan elektrode positif selalu berbahan oksida kobalt LiCoO₂/CoO₂), tetapi peran fungsional anode dan katode bergantung pada arah reaksi: (1) Pada Mode I (pemakaian / discharge), baterai beroperasi spontan sebagai sel Volta (LiC₆ + CoO₂ → LiCoO₂ + C₆), sehingga elektrode grafit (−) berfungsi sebagai anode tempat oksidasi (LiC₆ → C₆ + Li⁺ + e⁻) dan elektrode oksida (+) berfungsi sebagai katode tempat reduksi/interkalasi (CoO₂ + Li⁺ + e⁻ → LiCoO₂), dengan e⁻ lewat sirkuit luar serta ion Li⁺ lewat elektrolit dari grafit (−) ke oksida (+). (2) Pada Mode II (pengisian daya / charge), charger DC memaksa reaksi berlangsung terbalik secara nonspontan sebagai sel elektrolisis, sehingga fungsi anode dan katode turut bertukar meskipun material elektrodenya tetap: elektrode oksida (+) kini bertindak sebagai anode tempat oksidasi (LiCoO₂ → CoO₂ + Li⁺ + e⁻), sedangkan elektrode grafit (−) bertindak sebagai katode tempat reduksi/interkalasi ulang (C₆ + Li⁺ + e⁻ → LiC₆), di mana e⁻ dan ion Li⁺ bergerak kembali dari oksida (+) ke grafit (−) (Buku Siswa hlm. 101–103, Gambar 2.15).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 10,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "101-103",
+          "section": "Bab II, Subbab E.2: Mobil Listrik dan Baterai Litium-ion (Gambar 2.15)"
+        },
+        "teacher_guide": {
+          "pages": "70-71, 102-103",
+          "section": "Panduan Bab II Subbab 2.5"
+        }
+      },
+      "provenance": "Diagram SVG Mode I/II dan soal analisis interkalasi baterai Li-ion disusun mandiri mengacu konsep reaksi reversibel Buku Siswa hlm. 102–103 tanpa menyalin gambar iStock buku teks.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.06 (KIM12-C02-C): Menganalisis mekanisme kerja elektrokimia baterai Li-ion pada siklus pemakaian dan pengisian daya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 101-103 (Gambar 2.15)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 70-71, 102-103"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Penamaan elektrode grafit (−) vs oksida kobalt (+) dipertahankan tetap sesuai identitas fisik material sementara pembahasan menjabarkan secara eksplisit pertukaran fungsi anode dan katode antara Mode I (discharge) dan Mode II (charge)."
+      }
+    }
+  ]
+}

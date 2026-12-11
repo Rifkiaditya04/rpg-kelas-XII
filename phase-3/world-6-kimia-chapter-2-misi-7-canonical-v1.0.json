@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-2-misi-7",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 2 Misi 7 (Daya Hantar Elektrolit dan Penyetaraan Reaksi Redoks) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C02",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C02-M07-Q01",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-A",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/submikroskopik-elektrolit.svg",
+        "alt": "Tiga wadah larutan berair P, Q, dan R (molekul H2O tidak digambar). Wadah P berisi 4 kation (+) dan 4 anion (−) terpisah penuh tanpa molekul netral. Wadah Q berisi 1 kation (+), 1 anion (−), dan 4 molekul netral utuh. Wadah R hanya berisi 5 molekul netral utuh tanpa ion bebas.",
+        "caption": "Model submikroskopik partikel zat terlarut dalam larutan berair pada wadah P, Q, dan R."
+      },
+      "question": "Perhatikan model submikroskopik tiga larutan berair (P, Q, dan R) bersuhu 25 °C dengan jumlah molekul terlarut mula-mula yang sebanding pada gambar. Berdasarkan komposisi ion bebas terhadap molekul utuh dalam tiap wadah, manakah pasangan klasifikasi daya hantar listrik dan contoh zat terlarut yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = nonelektrolit (larutan urea); Q = elektrolit kuat (HCl); R = elektrolit lemah (CH₃COOH)."
+        },
+        {
+          "id": "B",
+          "text": "P = elektrolit kuat (larutan KCl, lampu menyala terang); Q = elektrolit lemah (larutan CH₃COOH, lampu redup); R = nonelektrolit (larutan sukrosa, lampu padam)."
+        },
+        {
+          "id": "C",
+          "text": "P = elektrolit lemah (larutan NH₃); Q = elektrolit kuat (larutan NaCl); R = nonelektrolit (larutan etanol)."
+        },
+        {
+          "id": "D",
+          "text": "P = elektrolit kuat (larutan KCl); Q = nonelektrolit (larutan CH₃COOH karena senyawa kovalen tidak menghasilkan ion dalam air); R = nonelektrolit (larutan urea)."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Daya hantar listrik larutan bergantung pada keberadaan dan konsentrasi ion-ion yang bergerak bebas. Pada wadah P, seluruh zat terlarut terdisosiasi sempurna menjadi kation dan anion bebas tanpa menyisakan molekul netral, ciri khas elektrolit kuat seperti garam ionik KCl(aq). Pada wadah Q, hanya sebagian kecil molekul terionisasi menjadi ion (+) dan (−) sementara mayoritas tetap berbentuk molekul utuh, ciri khas elektrolit lemah seperti asam kovalen polar CH₃COOH(aq). Pada wadah R, tidak ada ion bebas sama sekali (seluruhnya molekul netral), ciri khas nonelektrolit seperti sukrosa (Buku Siswa hlm. 68–72; BG miskonsepsi hlm. 73).",
+      "source": {
+        "student_book": {
+          "pages": "68-72",
+          "section": "Bab II, Subbab A: Elektrolit (Gambar 2.4)"
+        },
+        "teacher_guide": {
+          "pages": "65, 73, 75-78",
+          "section": "Panduan Bab II Subbab 2.1 & Identifikasi Miskonsepsi"
+        }
+      },
+      "provenance": "Tiga model submikroskopik P, Q, R beserta SVG orisinal disusun mandiri untuk mengukur interpretasi derajat disosiasi partikel berdasarkan konsep Buku Siswa hlm. 68–72.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.01 (KIM12-C02-A): Mengidentifikasi larutan elektrolit kuat, elektrolit lemah, dan nonelektrolit dari representasi submikroskopik",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 68-72 (Gambar 2.4)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 65, 73, 75-78"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Diagram SVG wadah P-Q-R dan pilihan KCl/CH₃COOH/sukrosa dirancang orisinal menarget miskonsepsi BG hlm. 73 bahwa senyawa kovalen tidak pernah mengion di air."
+      }
+    },
+    {
+      "id": "KIM12-C02-M07-Q02",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-A",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Di laboratorium, gas klorin dapat dibuat dengan mereaksikan mangan(IV) oksida dengan larutan asam klorida pekat sesuai persamaan setara berikut:\nMnO₂(s) + 4HCl(aq) → MnCl₂(aq) + Cl₂(g) + 2H₂O(l)\nDiketahui bilangan oksidasi O = −2 dan H = +1. Identifikasi perubahan bilangan oksidasi serta peran oksidator dan reduktor yang tepat pada reaksi tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilangan oksidasi Mn naik dari +2 ke +4 sehingga MnO₂ bertindak sebagai reduktor, sedangkan HCl bertindak sebagai oksidator."
+        },
+        {
+          "id": "B",
+          "text": "MnO₂ mengalami oksidasi karena melepaskan atom oksigen membentuk MnCl₂, sedangkan Cl₂ bertindak sebagai reduktor awal."
+        },
+        {
+          "id": "C",
+          "text": "Bilangan oksidasi Mn turun dari +4 menjadi +2 (mengalami reduksi) sehingga MnO₂ bertindak sebagai oksidator, sedangkan Cl dalam HCl teroksidasi dari −1 menjadi 0 (dalam Cl₂) sehingga HCl berperan sebagai reduktor."
+        },
+        {
+          "id": "D",
+          "text": "Reaksi tersebut bukan reaksi redoks karena terbentuk garam MnCl₂ dan air menyerupai reaksi netralisasi asam-basa."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada MnO₂, total biloks O adalah 2 × (−2) = −4 sehingga biloks Mn = +4; pada produk MnCl₂ (Cl⁻ = −1), biloks Mn = +2. Karena mengalami penurunan biloks (+4 → +2), MnO₂ mengalami reduksi sehingga disebut oksidator (agen pengoksidasi). Sebaliknya, sebagian atom Cl pada HCl (biloks −1) mengalami kenaikan biloks menjadi 0 pada gas Cl₂ (mengalami oksidasi), sehingga HCl berperan sebagai reduktor (agen pereduksi) (Buku Siswa hlm. 72–75).",
+      "source": {
+        "student_book": {
+          "pages": "72-75",
+          "section": "Bab II, Subbab B: Bilangan Oksidasi dan Reaksi Redoks"
+        },
+        "teacher_guide": {
+          "pages": "66, 79-83",
+          "section": "Panduan Pembelajaran Bab II Subbab 2.2"
+        }
+      },
+      "provenance": "Identifikasi biloks dan peran oksidator–reduktor pada reaksi MnO₂ + HCl disusun mandiri merujuk aturan biloks dan definisi Buku Siswa hlm. 72–75 (mematuhi pagar Erratum E-14).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Membedakan reaksi reduksi dan oksidasi beserta spesi oksidator dan reduktornya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 72-75",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 79-83"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Reaksi MnO₂ + 4HCl dirancang orisinal tanpa menyalin contoh CO₂/KMnO₄ atau Zn+CuSO₄ buku teks, serta menarget miskonsepsi BG hlm. 79 antara zat tereduksi dan oksidator."
+      }
+    },
+    {
+      "id": "KIM12-C02-M07-Q03",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Reaksi redoks ionik antara ion timah(II) dan ion iodat dalam suasana asam berlangsung menurut kerangka belum setara:\na Sn²⁺(aq) + b IO₃⁻(aq) + c H⁺(aq) → d Sn⁴⁺(aq) + e I⁻(aq) + f H₂O(l)\nDengan menerapkan metode setengah reaksi dalam suasana asam, nilai koefisien stoikiometri a, b, c, dan f serta jumlah elektron yang dipertukarkan setiap reduksi 1 mol IO₃⁻ berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "a = 3, b = 1, c = 6, f = 3; melibatkan 6 mol elektron."
+        },
+        {
+          "id": "B",
+          "text": "a = 2, b = 1, c = 6, f = 3; melibatkan 4 mol elektron."
+        },
+        {
+          "id": "C",
+          "text": "a = 3, b = 2, c = 12, f = 6; melibatkan 3 mol elektron."
+        },
+        {
+          "id": "D",
+          "text": "a = 1, b = 1, c = 6, f = 3; melibatkan 2 mol elektron."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Setengah reaksi oksidasi: Sn²⁺(aq) → Sn⁴⁺(aq) + 2e⁻. Setengah reaksi reduksi dalam suasana asam: IO₃⁻(aq) + 6H⁺(aq) + 6e⁻ → I⁻(aq) + 3H₂O(l) (penyetaraan 3 atom O dengan 3H₂O, 6 atom H dengan 6H⁺, dan muatan +5 ke −1 dengan 6e⁻). Untuk menyamakan transfer 6 mol elektron, kalikan setengah reaksi oksidasi dengan 3 sehingga menjadi 3Sn²⁺(aq) + IO₃⁻(aq) + 6H⁺(aq) → 3Sn⁴⁺(aq) + I⁻(aq) + 3H₂O(l) (muatan kiri = 3(+2) − 1 + 6 = +11; muatan kanan = 3(+4) − 1 = +11). Jadi a = 3, b = 1, c = 6, f = 3 dengan 6 mol elektron per mol IO₃⁻ (Buku Siswa hlm. 74–75, 96–97).",
+      "source": {
+        "student_book": {
+          "pages": "74-75, 96-97",
+          "section": "Bab II, Subbab B & D.3: Penyetaraan Reaksi Redoks Suasana Asam"
+        },
+        "teacher_guide": {
+          "pages": "66, 98-99",
+          "section": "Panduan Bab II Subbab 2.2 & Diagram Alur Penyetaraan Redoks"
+        }
+      },
+      "provenance": "Penyetaraan redoks ionik Sn²⁺/IO₃⁻ dalam suasana asam disusun mandiri dengan pagar Erratum E-03 (menjamin ketepatan label oksidasi, reduksi, dan kesetimbangan muatan).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Menerapkan metode setengah reaksi untuk menyetarakan persamaan redoks suasana asam",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 74-75, 96-97 (mengoreksi label oksidasi-reduksi BS hlm. 96-97)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 98-99"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pasangan Sn²⁺/IO₃⁻ dirancang orisinal untuk menggantikan pasangan Cr₂O₇²⁻/H₂S yang bermasalah salah cetak pada Buku Siswa hlm. 96–97."
+      }
+    },
+    {
+      "id": "KIM12-C02-M07-Q04",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-A",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "question": "Dalam larutan basa, ion permanganat dapat mengoksidasi ion sulfit menurut kerangka reaksi:\nMnO₄⁻(aq) + SO₃²⁻(aq) → MnO₂(s) + SO₄²⁻(aq)   (suasana basa)\nBerdasarkan prosedur penyeimbangan setengah reaksi dalam suasana basa (menetralkan kelebihan ion H⁺ menggunakan OH⁻ agar setara atom maupun muatannya), manakah persamaan reaksi total setara beserta analisis transfer elektronnya yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + 2H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 4OH⁻(aq), karena H₂O dari kedua setengah reaksi langsung dijumlahkan."
+        },
+        {
+          "id": "B",
+          "text": "MnO₄⁻(aq) + SO₃²⁻(aq) + H₂O(l) → MnO₂(s) + SO₄²⁻(aq) + 2OH⁻(aq), karena selisih bilangan oksidasi Mn dan S sama-sama bernilai 2."
+        },
+        {
+          "id": "C",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + 2OH⁻(aq) → 2MnO₂(s) + 3SO₄²⁻(aq) + H₂O(l), karena ion OH⁻ selalu ditempatkan di ruas pereaksi pada suasana basa."
+        },
+        {
+          "id": "D",
+          "text": "2MnO₄⁻(aq) + 3SO₃²⁻(aq) + H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 2OH⁻(aq), karena reduksi 2 mol MnO₄⁻ menyerap 6 mol elektron yang tepat disuplai oleh oksidasi 3 mol SO₃²⁻."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pada suasana basa (BG hlm. 99–100): (1) Setengah reaksi reduksi Mn(+7 → +4) dalam asam ialah MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O; menetralkan 4H⁺ dengan 4OH⁻ di kedua ruas menghasilkan MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻. (2) Setengah reaksi oksidasi S(+4 → +6) ialah SO₃²⁻ + H₂O → SO₄²⁻ + 2H⁺ + 2e⁻; penambahan 2OH⁻ di kedua ruas memberi SO₃²⁻ + 2OH⁻ → SO₄²⁻ + H₂O + 2e⁻. Menyamakan 6 elektron (reduksi ×2, oksidasi ×3) lalu menyederhanakan H₂O dan OH⁻ menghasilkan: 2MnO₄⁻(aq) + 3SO₃²⁻(aq) + H₂O(l) → 2MnO₂(s) + 3SO₄²⁻(aq) + 2OH⁻(aq). Verifikasi muatan: ruas kiri = 2(−1) + 3(−2) = −8; ruas kanan = 3(−2) + 2(−1) = −8 (Buku Panduan Guru hlm. 99–100; perluasan terarah dari Buku Siswa hlm. 74–75).",
+      "source": {
+        "student_book": {
+          "pages": "74-75",
+          "section": "Bab II, Subbab B: Metode Setengah Reaksi (Prinsip Dasar)"
+        },
+        "teacher_guide": {
+          "pages": "66, 99-100",
+          "section": "Diagram Alur Penyetaraan Redoks Suasana Basa"
+        }
+      },
+      "provenance": "Penyetaraan redoks suasana basa MnO₄⁻/SO₃²⁻ disusun mandiri berdasar diagram alur penyetaraan suasana basa Buku Panduan Guru hlm. 99–100 sesuai persetujuan alokasi M07.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.02 (KIM12-C02-A): Menganalisis kesetaraan atom, muatan, dan elektron reaksi redoks dalam suasana basa",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 74-75 (prinsip setengah reaksi; suasana asam)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 99-100 (prosedur netralisasi OH⁻ suasana basa)"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Suasana basa dimasukkan secara terarah sesuai persetujuan alokasi atas BG hlm. 99–100 dengan pilihan MnO₄⁻ + SO₃²⁻ orisinal (bukan ClO₄⁻ + NO₂⁻ di BG) untuk menguji verifikasi muatan total maupun penyederhanaan H₂O/OH⁻."
+      }
+    }
+  ]
+}

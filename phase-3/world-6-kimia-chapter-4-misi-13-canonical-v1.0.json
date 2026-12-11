@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-4-misi-13",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 4 Misi 13 (Monomer-Unit Ulang, Polimerisasi Adisi vs Kondensasi, dan Klasifikasi Polimer) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C04",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C04-M13-Q01",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-A",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/monomer-unit-ulang-polimer.svg",
+        "alt": "Panel A menunjukkan fragmen rantai jenuh Polimer X (PTFE / Teflon): ⋯–C(F₂)–C(F₂)–C(F₂)–C(F₂)–⋯ dengan tiap atom karbon mengikat dua atom fluor (F) dan kotak putus-putus menandai unit ulang 2-karbon [–CF₂–CF₂–]ₙ yang terbentuk tanpa molekul samping kecil. Panel B menunjukkan reaksi kondensasi monomer bifungsional HO–C(=O)–R–C(=O)–OH dan H₂N–R′–NH₂ menghasilkan poliamida dengan pelepasan H₂O.",
+        "caption": "Fragmen polimer adisi Polimer X (kiri) dan skema polimerisasi kondensasi Polimer Y (kanan)."
+      },
+      "question": "Perhatikan Panel A pada gambar yang menampilkan fragmen rantai Polimer X (PTFE/Teflon™) dengan kotak bertanda Unit Ulang [ ... ]ₙ. Berdasarkan struktur rantai tersebut, pasangan struktur unit ulang, rumus monomer pembentuk, serta perbedaan ikatan antara monomer dan unit ulang yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unit ulang –[–CH₂–CH₂–]ₙ– dari monomer etena (CH₂=CH₂); monomer berikatan tunggal sedangkan unit ulang berikatan rangkap."
+        },
+        {
+          "id": "B",
+          "text": "Unit ulang –[–CF₂–CF₂–]ₙ– dari monomer tetrafluoroetena (CF₂=CF₂); monomer memiliki ikatan rangkap C=C tak jenuh yang terbuka menjadi ikatan tunggal C–C jenuh dalam unit ulang."
+        },
+        {
+          "id": "C",
+          "text": "Unit ulang –[–CF₂–CH₂–]ₙ– dari monomer 1,1-difluoroetena (CF₂=CH₂); tidak ada perubahan jenis ikatan antara monomer dan unit ulang."
+        },
+        {
+          "id": "D",
+          "text": "Unit ulang –[–CF–CF–]ₙ– dari monomer F–C≡C–F; ikatan rangkap tiga berubah menjadi ikatan rangkap dua pada unit ulang."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada Panel A, setiap atom karbon dalam rantai utama Polimer X (PTFE, politetrafluoroetena) berikatan tunggal satu sama lain dan mengikat dua atom fluor (F), bukan atom hidrogen (H), sehingga unit ulang dua-karbonnya adalah –[–CF₂–CF₂–]ₙ–. Monomer pembentuknya adalah senyawa alkena tak jenuh tetrafluoroetena (CF₂=CF₂). Selama polimerisasi adisi, ikatan rangkap C=C pada monomer terbuka menjadi ikatan tunggal C–C yang menyambungkan unit ulang membentuk rantai jenuh tanpa melepaskan molekul kecil (Buku Siswa hlm. 148–152, 154 Gbr 4.6; mematuhi koreksi struktur PTFE Erratum E-05 atas Gambar 4.14(b) hlm. 162 dan miskonsepsi BG hlm. 144).",
+      "source": {
+        "student_book": {
+          "pages": "148-152, 154, 162",
+          "section": "Bab IV, Subbab A–B: Monomer, Unit Ulang, & Polimer PTFE (Gbr 4.3, 4.6; koreksi Gbr 4.14b)"
+        },
+        "teacher_guide": {
+          "pages": "136-138, 144-147",
+          "section": "Panduan Bab IV Subbab A: Perbedaan Monomer dan Unit Ulang"
+        }
+      },
+      "provenance": "Direct source framework; visual SVG PTFE menggambar seluruh substituen fluor (F) secara konsisten untuk menegakkan pagar Erratum E-05 atas kekeliruan Gambar 4.14(b) BS hlm. 162.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.01 & TP 4.02 (KIM12-C04-A): Mengidentifikasi monomer, unit ulang, dan perubahan ikatan C=C ke C–C pada polimer",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 148-152, 154 (Gbr 4.6; menolak kesalahan atom H pada Gbr 4.14b hlm. 162)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 136-138, 144-147"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Panel A SVG dibangun orisinal untuk menguji perbedaan monomer tak jenuh (CF₂=CF₂) vs unit ulang jenuh (–CF₂–CF₂–) sekaligus mencegah terulangnya kesalahan Gambar 4.14(b)."
+      }
+    },
+    {
+      "id": "KIM12-C04-M13-Q02",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Polistirena dibentuk melalui polimerisasi adisi monomer stirena (C₆H₅–CH=CH₂) menghasilkan rantai dengan unit ulang –[–CH₂–CH(C₆H₅)–]ₙ–. Suatu sampel polistirena memiliki massa molekul relatif rata-rata (Mr polimer) sebesar 156.000 (diketahui Ar C = 12, H = 1). Nilai derajat polimerisasi rata-rata (n) sampel tersebut serta perbandingan sifat monomer terhadap polimernya yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "n = 1.300; sifat fisis stirena cair identik dengan sifat polistirena padat karena rumus empiris keduanya sama."
+        },
+        {
+          "id": "B",
+          "text": "n = 1.500; massa satu rantai polistirena jauh lebih kecil daripada massa 1.500 molekul stirena karena atom H terlepas saat adisi."
+        },
+        {
+          "id": "C",
+          "text": "n = 1.500; monomer stirena berupa cairan volatil sedangkan polistirena berupa padatan karena perbedaan ukuran molekul dan gaya antarmolekul yang sangat besar."
+        },
+        {
+          "id": "D",
+          "text": "n = 3.000; stirena tidak mempunyai ikatan rangkap C=C sedangkan polistirena tersusun atas ikatan rangkap konjugasi memanjang."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rumus unit ulang polistirena adalah –CH₂–CH(C₆H₅)– atau C₈H₈, sama dengan rumus molekul monomernya (stirena, C₈H₈) karena reaksi adisi tidak melepaskan atom/molekul kecil. Massa rumus satu unit ulang = (8 × 12) + (8 × 1) = 96 + 8 = 104. Derajat polimerisasi rata-rata n = Mr polimer / Mr unit ulang = 156.000 / 104 = 1.500 unit ulang. Walaupun rumus unit ulangnya sebanding C₈H₈, polimer berantai panjang (1.500 unit) memiliki gaya tarik antarmolekul total jauh lebih kuat dibanding molekul kecil stirena, sehingga berwujud padat sementara stirena berwujud cair volatil (Buku Siswa hlm. 147–151, 158; BG hlm. 144 miskonsepsi sifat monomer vs polimer).",
+      "source": {
+        "student_book": {
+          "pages": "147-151, 158",
+          "section": "Bab IV, Subbab A & E.1: Derajat Polimerisasi n & Polistirena (Gbr 4.10)"
+        },
+        "teacher_guide": {
+          "pages": "136-137, 144-146",
+          "section": "Panduan Bab IV Subbab A: Miskonsepsi Sifat Monomer vs Polimer"
+        }
+      },
+      "provenance": "Source-based application menggabungkan perhitungan derajat polimerisasi n polistirena (angka bulat exact 156.000 / 104 = 1.500) dan miskonsepsi BG hlm. 144 mengenai sifat monomer cair vs polimer padat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.01 & TP 4.02 (KIM12-C04-A): Menentukan derajat polimerisasi (n) serta menjelaskan perbedaan sifat monomer terhadap polimernya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 147-151, 158 (Gbr 4.10)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 136-137, 144-146"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Perhitungan n = 1.500 pada polistirena (Mr unit ulang C₈H₈ = 104) disusun orisinal dengan data Ar eksplisit sekaligus menepis anggapan keliru bahwa polimer mewarisi wujud/sifat identik monomernya."
+      }
+    },
+    {
+      "id": "KIM12-C04-M13-Q03",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-A",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/monomer-unit-ulang-polimer.svg",
+        "alt": "Panel B menunjukkan reaksi kondensasi monomer bifungsional HO–C(=O)–R–C(=O)–[OH] dan [H]–NH–R′–NH₂ yang melepaskan molekul H₂O dari gugus –OH dan –H untuk membentuk ikatan amida –C(=O)–NH– pada Polimer Y (poliamida). Panel A menunjukkan polimer adisi Polimer X.",
+        "caption": "Fragmen polimer adisi Polimer X (kiri) dan skema polimerisasi kondensasi Polimer Y (kanan)."
+      },
+      "question": "Perhatikan Panel B pada gambar mengenai sintesis Polimer Y (poliamida) dari dua monomer bifungsional. Jika reaksi dibandingkan dengan proses pembentukan Polimer X (Panel A), analisis yang paling tepat mengenai perbedaan jenis reaksi dan neraca massa rantai polimer hasilnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimer Y terbentuk lewat polimerisasi adisi tiga tahap (inisiasi–propagasi–terminasi), sehingga massa rantai Polimer Y tepat sama dengan total massa semua monomer awal."
+        },
+        {
+          "id": "B",
+          "text": "Polimer Y terbentuk lewat polimerisasi kondensasi antarmononer tak jenuh C=C, sedangkan Polimer X membutuhkan dua gugus fungsi aktif –COOH dan –NH₂."
+        },
+        {
+          "id": "C",
+          "text": "Pada pembentukan Polimer Y, atom yang dilepaskan berasal dari pemecahan rantai karbon utama –R– menjadi gas metana, bukan dari gugus fungsi terminal."
+        },
+        {
+          "id": "D",
+          "text": "Polimer Y terbentuk lewat polimerisasi kondensasi disertai pelepasan molekul kecil H₂O saat gugus –COOH dan –NH₂ membentuk ikatan amida (–C(=O)–NH–), sehingga massa rantai Polimer Y yang terisolasi lebih kecil daripada jumlah massa monomer bereaksi—berbeda dengan Polimer X (adisi) yang mengonservasi seluruh atom monomer dalam rantai."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pada Panel B, masing-masing monomer memiliki dua gugus fungsi aktif (asam dikarboksilat –COOH dan diamina –NH₂). Penggabungan gugus –COOH dengan –NH₂ membentuk ikatan amida (–C(=O)–NH–) disertai pelepasan molekul kecil H₂O dari gugus –OH dan –H; mekanisme bertahap inilah ciri khas polimerisasi kondensasi. Akibat pelepasan H₂O sebagai hasil samping, massa rantai polimer murni yang terbentuk selalu lebih kecil daripada massa total monomer yang ikut bereaksi. Sebaliknya, polimerisasi adisi (seperti Polimer X pada Panel A yang berlangsung melalui inisiasi, propagasi, dan terminasi pada ikatan rangkap C=C) memasukkan seluruh atom monomer ke dalam rantai tanpa produk samping (Buku Siswa hlm. 151–153; BG hlm. 147–149 miskonsepsi kondensasi).",
+      "source": {
+        "student_book": {
+          "pages": "151-153",
+          "section": "Bab IV, Subbab B: Polimerisasi Adisi vs Kondensasi (Gbr 4.4–4.5)"
+        },
+        "teacher_guide": {
+          "pages": "138, 147-150",
+          "section": "Panduan Bab IV Subbab B: Perbandingan Adisi vs Kondensasi & Miskonsepsi"
+        }
+      },
+      "provenance": "Source-based application berdasar skema Panel B SVG dan tabel perbandingan adisi vs kondensasi (BG hlm. 149), menarget miskonsepsi BG hlm. 147 tentang kehilangan massa molekul kecil saat kondensasi.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.03 (KIM12-C04-A): Menganalisis dan membedakan ciri mekanisme serta neraca massa polimerisasi adisi vs kondensasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 151-153 (Gbr 4.4–4.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 138, 147-150"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Skema poliamida umum Panel B dirancang orisinal tanpa menyalin diagram PET BS hlm. 153 atau Nilon BG hlm. 148, menyoroti keluarnya [OH]+[H] → H₂O sebagai penjelas selisih massa rantai."
+      }
+    },
+    {
+      "id": "KIM12-C04-M13-Q04",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Sebuah poliester alifatik sintetik ramah lingkungan memiliki struktur unit ulang sebagai berikut:\n–[–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ–\nBerdasarkan gugus fungsi penghubung di dalam unit ulang tersebut, jenis reaksi sintesis beserta pasangan monomer penyusun yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimerisasi kondensasi antara 1,4-butanadiol [HO–(CH₂)₄–OH] dan asam butanadioat [HOOC–(CH₂)₂–COOH] dengan produk samping H₂O."
+        },
+        {
+          "id": "B",
+          "text": "Polimerisasi adisi dari monomer tunggal siklooktena dengan pembukaan ikatan rangkap tanpa hasil samping."
+        },
+        {
+          "id": "C",
+          "text": "Polimerisasi kondensasi antara 1,2-etanadiol [HO–(CH₂)₂–OH] dan asam heksanadioat [HOOC–(CH₂)₄–COOH] dengan produk samping H₂O."
+        },
+        {
+          "id": "D",
+          "text": "Polimerisasi adisi antara 1-butena dan propena karena tidak ada atom nitrogen dalam rantai."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Di dalam unit ulang –[–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ– tampak gugus fungsi ester (–O–C(=O)–) yang terbentuk melalui reaksi kondensasi antara gugus hidroksil alkohol (–OH) dan gugus karboksil (–COOH) disertai pelepasan H₂O. Dengan memutus ikatan ester pada –O– | –C(=O)– lalu mengembalikan –H ke atom oksigen diol dan –OH ke karbon karbonil, diperoleh dua monomer penyusunnya: bagian –O–(CH₂)₄–O– berasal dari 1,4-butanadiol [HO–(CH₂)₄–OH], sedangkan bagian –C(=O)–(CH₂)₂–C(=O)– berasal dari asam butanadioat [HOOC–(CH₂)₂–COOH] yang seluruhnya berjumlah 4 atom C (2 C pada kedua ujung C=O + 2 C pada (CH₂)₂). Opsi C tertukar panjang rantai alkilnya (2 C pada diol dan 6 C pada diasam) (Buku Siswa hlm. 152–153; integrasi Bab III hlm. 130).",
+      "source": {
+        "student_book": {
+          "pages": "152-153",
+          "section": "Bab IV, Subbab B.2: Polimerisasi Kondensasi (Pembentukan Poliester)"
+        },
+        "teacher_guide": {
+          "pages": "138, 148-150",
+          "section": "Panduan Bab IV Subbab B: Penentuan Monomer Polimer Kondensasi"
+        }
+      },
+      "provenance": "Source-based application menggunakan poliester alifatik orisinal poli(butilena suksinat) yang bebas dari penyalinan PET (BS hlm. 153) maupun glisin (BS hlm. 188) untuk menguji pemutusan ikatan ester secara akurat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.03 (KIM12-C04-A): Menentukan pasangan monomer bifungsional dan hasil samping dari struktur unit ulang polimer kondensasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 152-153",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 138, 148-150"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Poli(butilena suksinat) [–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ dirancang orisinal sebagai konteks baru yang mengaitkan gugus ester Bab III dengan polimerisasi kondensasi Bab IV."
+      }
+    },
+    {
+      "id": "KIM12-C04-M13-Q05",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-A",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Polimer dapat digolongkan menurut atom penyusun rantai utama, asal sumbernya, serta keseragaman monomernya. Manakah pernyataan penggolongan polimer yang paling tepat berikut ini?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua polimer tersusun atas kerangka rantai utama atom karbon sehingga tidak dikenal istilah polimer anorganik."
+        },
+        {
+          "id": "B",
+          "text": "Polisiloksan (silikon) yang memiliki kerangka ulang –Si–O–Si– termasuk polimer anorganik; selulosa termasuk polimer alam; sedangkan karet stirena-butadiena (SBR) yang tersusun dari dua monomer berbeda termasuk kopolimer."
+        },
+        {
+          "id": "C",
+          "text": "Polietilena merupakan contoh polimer semisintetik karena diproses dari pati tumbuhan, sedangkan selulosa asetat merupakan polimer alam murni tanpa modifikasi."
+        },
+        {
+          "id": "D",
+          "text": "Homopolimer hanya dapat dibentuk melalui reaksi kondensasi, sedangkan kopolimer hanya dapat dibentuk melalui reaksi adisi radikal bebas."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Berdasarkan atom penyusun rantai utamanya (BS hlm. 154–155, Gambar 4.7), terdapat polimer anorganik yang kerangka utamanya tidak tersusun dari atom karbon, misalnya polisiloksan (silikon, rantai utama –Si–O–Si–). Menurut sumbernya (BG hlm. 151), selulosa merupakan polimer alam murni, selulosa asetat merupakan polimer semisintetik (modifikasi kimia polimer alam), sedangkan polietilena berasal dari etena petrokimia (sintetik). Menurut jenis monomernya, karet sintetik SBR disintesis dari dua jenis monomer berbeda (stirena dan 1,3-butadiena) sehingga diklasifikasikan sebagai kopolimer (Buku Siswa hlm. 154–155, 160; BG hlm. 139, 151–152).",
+      "source": {
+        "student_book": {
+          "pages": "154-155, 160",
+          "section": "Bab IV, Subbab C: Jenis-jenis Polimer (Polisiloksan Gbr 4.7) & E (SBR)"
+        },
+        "teacher_guide": {
+          "pages": "139, 151-152",
+          "section": "Panduan Bab IV Subbab C: Klasifikasi Polimer (Alam, Sintetik, Semisintetik, Kopolimer)"
+        }
+      },
+      "provenance": "Direct source atas klasifikasi multi-kriteria Subbab C BS (hlm. 154–155) dan BG hlm. 151 agar siswa memahami keberadaan polimer anorganik maupun semisintetik di samping homopolimer/kopolimer.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 (KIM12-C04-A): Mengklasifikasikan polimer berdasarkan atom penyusun, sumber asal, dan keragaman monomer",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 154-155 (Gbr 4.7), 160",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139, 151-152"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menyatukan tiga dimensi klasifikasi Bab IV Subbab C yang kerap menyisakan miskonsepsi (BG hlm. 151: mengira semua polimer organik dan buatan manusia)."
+      }
+    }
+  ]
+}

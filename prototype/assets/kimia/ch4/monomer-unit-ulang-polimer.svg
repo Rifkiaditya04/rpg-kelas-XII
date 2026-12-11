@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="100%" height="100%" style="background:#090d16; border-radius:12px; font-family:system-ui, -apple-system, sans-serif;">
+  <defs>
+    <marker id="poly-arrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+      <path d="M 1 1 L 5 3 L 1 5 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="cond-arrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+      <path d="M 1 1 L 5 3 L 1 5 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <!-- Main Title -->
+  <text x="320" y="24" fill="#f8fafc" font-size="13.5" font-weight="bold" text-anchor="middle">STRUKTUR MONOMER, UNIT ULANG, &amp; POLIMERISASI (SUBBAB A &amp; B)</text>
+
+  <!-- Vertical Divider -->
+  <line x1="306" y1="38" x2="306" y2="336" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- ================= PANEL A: FRAGMEN PTFE / POLIMER X (M13-Q01) ================= -->
+  <g transform="translate(12, 42)">
+    <rect x="0" y="0" width="282" height="292" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="141" y="22" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">PANEL A — Fragmen Polimer X (M13-Q01)</text>
+    <text x="141" y="38" fill="#94a3b8" font-size="10" text-anchor="middle">Lapisan antilengket (PTFE / Teflon™) dari adisi</text>
+
+    <!-- Dashed bracket highlighting 1 repeating unit (2 carbons) -->
+    <rect x="78" y="64" width="90" height="120" rx="8" fill="#38bdf8" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.65" stroke-dasharray="4 3"/>
+    <text x="123" y="57" fill="#38bdf8" font-size="10.5" font-weight="bold" text-anchor="middle">Unit Ulang [ ... ]ₙ</text>
+
+    <!-- Chain fragment: ... - C(F2) - C(F2) - C(F2) - C(F2) - ... -->
+    <text x="20" y="128" fill="#94a3b8" font-size="14" font-weight="bold" text-anchor="middle">⋯</text>
+    <line x1="29" y1="124" x2="46" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- C1 -->
+    <text x="56" y="128" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+    <line x1="56" y1="112" x2="56" y2="90" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="56" y="84" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+    <line x1="56" y1="134" x2="56" y2="156" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="56" y="170" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+
+    <line x1="65" y1="124" x2="90" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- C2 (inside repeating box) -->
+    <text x="100" y="128" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+    <line x1="100" y1="112" x2="100" y2="90" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="100" y="84" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+    <line x1="100" y1="134" x2="100" y2="156" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="100" y="170" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+
+    <line x1="109" y1="124" x2="137" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- C3 (inside repeating box) -->
+    <text x="146" y="128" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+    <line x1="146" y1="112" x2="146" y2="90" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="146" y="84" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+    <line x1="146" y1="134" x2="146" y2="156" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="146" y="170" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+
+    <line x1="155" y1="124" x2="181" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- C4 -->
+    <text x="190" y="128" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+    <line x1="190" y1="112" x2="190" y2="90" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="190" y="84" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+    <line x1="190" y1="134" x2="190" y2="156" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="190" y="170" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+
+    <line x1="199" y1="124" x2="225" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+
+    <!-- C5 -->
+    <text x="234" y="128" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+    <line x1="234" y1="112" x2="234" y2="90" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="234" y="84" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+    <line x1="234" y1="134" x2="234" y2="156" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="234" y="170" fill="#fbbf24" font-size="12.5" font-weight="bold" text-anchor="middle">F</text>
+
+    <line x1="243" y1="124" x2="258" y2="124" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="267" y="128" fill="#94a3b8" font-size="14" font-weight="bold" text-anchor="middle">⋯</text>
+
+    <!-- Bottom info card -->
+    <rect x="14" y="204" width="254" height="72" rx="7" fill="#1e293b" fill-opacity="0.7"/>
+    <text x="141" y="224" fill="#e2e8f0" font-size="11" font-weight="bold" text-anchor="middle">Rantai jenuh C–C berikatan tunggal,</text>
+    <text x="141" y="241" fill="#e2e8f0" font-size="11" font-weight="bold" text-anchor="middle">tiap atom C mengikat 2 atom fluor (F).</text>
+    <text x="141" y="261" fill="#94a3b8" font-size="10" text-anchor="middle">Terbentuk tanpa molekul samping kecil.</text>
+  </g>
+
+  <!-- ================= PANEL B: POLIMERISASI KONDENSASI Y (M13-Q03) ================= -->
+  <g transform="translate(318, 42)">
+    <rect x="0" y="0" width="310" height="292" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="155" y="22" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">PANEL B — Polimerisasi Polimer Y (M13-Q03)</text>
+    <text x="155" y="38" fill="#94a3b8" font-size="10" text-anchor="middle">Penggabungan monomer dengan dua gugus aktif</text>
+
+    <!-- Monomer 1 + Monomer 2 box -->
+    <rect x="12" y="52" width="286" height="78" rx="8" fill="#1e293b" fill-opacity="0.65" stroke="#334155"/>
+    <text x="155" y="69" fill="#cbd5e1" font-size="10.5" font-weight="bold" text-anchor="middle">Monomer Bifungsional Awal:</text>
+    <text x="155" y="92" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">HO–C(=O)–R–C(=O)–[OH]  +  [H]–NH–R′–NH₂</text>
+    <!-- Highlight escaping OH + H -->
+    <rect x="126" y="102" width="124" height="20" rx="5" fill="#f43f5e" fill-opacity="0.18" stroke="#fb7185" stroke-dasharray="3 2"/>
+    <text x="188" y="116" fill="#fda4af" font-size="10" font-weight="bold" text-anchor="middle">[OH] + [H] dilepas → H₂O</text>
+
+    <!-- Reaction arrow -->
+    <line x1="155" y1="134" x2="155" y2="164" stroke="#34d399" stroke-width="2.2" marker-end="url(#cond-arrow)"/>
+    <text x="166" y="153" fill="#34d399" font-size="10.5" font-weight="bold">Kondensasi (kalor/katalis)</text>
+
+    <!-- Polymer Y product -->
+    <rect x="12" y="170" width="286" height="106" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#34d399" stroke-opacity="0.65"/>
+    <text x="155" y="191" fill="#34d399" font-size="11.5" font-weight="bold" text-anchor="middle">Produk Polimer Y (Poliamida) + Hasil Samping:</text>
+    <text x="155" y="218" fill="#f8fafc" font-size="11.5" font-weight="bold" text-anchor="middle">–[–C(=O)–R–C(=O)–NH–R′–NH–]ₙ–  +  H₂O</text>
+    <line x1="94" y1="227" x2="216" y2="227" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="155" y="244" fill="#fbbf24" font-size="10.5" font-weight="bold" text-anchor="middle">Ikatan amida penghubung baru: –C(=O)–NH–</text>
+    <text x="155" y="263" fill="#94a3b8" font-size="10" text-anchor="middle">Sebagian atom monomer keluar sebagai molekul kecil H₂O</text>
+  </g>
+</svg>

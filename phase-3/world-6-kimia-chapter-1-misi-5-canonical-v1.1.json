@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_V1.1",
+  "dataset": "world-6-kimia-chapter-1-misi-5",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 1 Misi 5 (Sifat Koligatif Larutan dan Diagram Fasa) - Canonical Final v1.1",
+  "chapter_id": "KIM12-C01",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C01-M05-Q01",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-E",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Empat wadah berisi larutan berair pada tekanan 1 atm dibandingkan titik didihnya sebagai berikut:\n(1) Larutan urea 0,20 m\n(2) Larutan glukosa 0,30 m\n(3) Larutan NaCl 0,20 m (elektrolit kuat biner)\n(4) Larutan MgCl₂ 0,15 m (elektrolit kuat terner)\nDengan mengasumsikan disosiasi sempurna pada larutan elektrolit, larutan manakah yang memiliki titik didih paling tinggi dan penurunan tekanan uap paling besar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Larutan glukosa 0,30 m karena memiliki molalitas zat terlarut murni paling besar."
+        },
+        {
+          "id": "B",
+          "text": "Larutan NaCl 0,20 m karena tersusun dari kation Na⁺ dan Cl⁻ dengan konsentrasi m awal terbesar di antara elektrolit."
+        },
+        {
+          "id": "C",
+          "text": "Larutan MgCl₂ 0,15 m karena menghasilkan konsentrasi partikel efektif m · i terbesar (0,45 m)."
+        },
+        {
+          "id": "D",
+          "text": "Larutan urea 0,20 m dan NaCl 0,20 m memiliki titik didih identik karena molalitasnya sama."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sifat koligatif bergantung pada jumlah total partikel zat terlarut per satuan massa pelarut (m · i). Untuk nonelektrolit (i = 1): urea = 0,20 × 1 = 0,20 m dan glukosa = 0,30 × 1 = 0,30 m. Untuk elektrolit kuat (α ≈ 1): NaCl (Na⁺ + Cl⁻, i = 2) = 0,20 × 2 = 0,40 m, sedangkan MgCl₂ (Mg²⁺ + 2Cl⁻, i = 3) = 0,15 × 3 = 0,45 m. Karena MgCl₂ menghasilkan molalitas partikel efektif tertinggi (0,45 m), larutan ini mengalami ΔTb dan ΔP paling besar (Buku Siswa hlm. 38–49).",
+      "source": {
+        "student_book": {
+          "pages": "38-49",
+          "section": "Bab I, Subbab D: Sifat Koligatif Larutan Elektrolit dan Nonelektrolit"
+        },
+        "teacher_guide": {
+          "pages": "29-31, 49-51",
+          "section": "Panduan Pembelajaran Bab I, Subbab D"
+        }
+      },
+      "provenance": "Perbandingan empat larutan berbeda valensi disusun mandiri untuk menguji pemahaman koligatif berbasis jumlah partikel efektif.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Membandingkan sifat koligatif larutan nonelektrolit dan elektrolit berdasarkan jumlah partikel",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 38-49",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29-31, 49-51"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Kombinasi molalitas dan jumlah ion (0,15 m × 3 = 0,45 vs 0,20 m × 2 = 0,40) disusun orisinal guna membongkar miskonsepsi bahwa molalitas terbesar selalu memberi koligatif terbesar."
+      }
+    },
+    {
+      "id": "KIM12-C01-M05-Q02",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-E",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Sebanyak 6,0 g urea (CO(NH₂)₂, Mr = 60 g/mol, nonelektrolit) dilarutkan sempurna ke dalam 250 g air murni pada tekanan 1 atm. Diketahui titik beku air murni = 0,0 °C, tetapan penurunan titik beku air Kf = 1,86 °C·kg/mol, dan tetapan kenaikan titik didih air Kb = 0,52 °C·kg/mol. Berapakah titik beku larutan urea tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−0,744 °C"
+        },
+        {
+          "id": "B",
+          "text": "+0,744 °C"
+        },
+        {
+          "id": "C",
+          "text": "−0,208 °C"
+        },
+        {
+          "id": "D",
+          "text": "−0,186 °C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mol urea = 6,0 g / 60 g/mol = 0,10 mol. Massa pelarut air = 250 g = 0,25 kg, sehingga molalitas m = 0,10 mol / 0,25 kg = 0,40 mol/kg. Karena urea nonelektrolit (i = 1), penurunan titik beku ΔTf = m · Kf = 0,40 × 1,86 = 0,744 °C. Titik beku larutan berada di bawah titik beku air murni: Tf = Tf° − ΔTf = 0,0 − 0,744 = −0,744 °C. (Opsi +0,744 °C merupakan kekeliruan mengabaikan tanda penurunan; −0,208 °C tertukar memakai Kb) (Buku Siswa hlm. 45–47; pagar koreksi errata BS 52 / BG 51).",
+      "source": {
+        "student_book": {
+          "pages": "45-47",
+          "section": "Bab I, Subbab D.2: Penurunan Titik Beku Larutan"
+        },
+        "teacher_guide": {
+          "pages": "30, 50-51",
+          "section": "Panduan Bab I D.2 (dengan koreksi tanda negatif Tf)"
+        }
+      },
+      "provenance": "Perhitungan titik beku larutan urea dalam 250 g air disusun mandiri dengan pagar kontrol errata BS hlm. 52 dan BG hlm. 51.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menghitung titik beku larutan menggunakan massa pelarut dan tetapan Kf secara tepat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 45-47 (mengoreksi pertukaran Kf/Kb hlm. 52)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 30, 50-51 (mengoreksi tanda positif Tf)"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Massa zat dan pelarut (6,0 g dalam 250 g air) disusun orisinal dengan pencantuman massa pelarut murni secara eksplisit dan distraktor berbasis errata."
+      }
+    },
+    {
+      "id": "KIM12-C01-M05-Q03",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-E",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Untuk menyiapkan 500 mL larutan infus glukosa (C₆H₁₂O₆, Mr = 180 g/mol, nonelektrolit) agar bersifat isotonik dengan cairan darah yang memiliki tekanan osmotik π = 7,38 atm pada suhu 27 °C (300 K; R = 0,082 L·atm·mol⁻¹·K⁻¹), massa glukosa yang harus dilarutkan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "54,0 g"
+        },
+        {
+          "id": "B",
+          "text": "13,5 g"
+        },
+        {
+          "id": "C",
+          "text": "18,0 g"
+        },
+        {
+          "id": "D",
+          "text": "27,0 g"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Menggunakan persamaan tekanan osmotik larutan nonelektrolit π = M · R · T, diperoleh kemolaran larutan glukosa yang dibutuhkan: M = π / (R · T) = 7,38 / (0,082 × 300) = 7,38 / 24,6 = 0,30 M. Dalam volume 500 mL = 0,50 L, mol glukosa = 0,30 mol/L × 0,50 L = 0,15 mol. Massa glukosa yang harus dilarutkan = 0,15 mol × 180 g/mol = 27,0 g (Buku Siswa hlm. 50–51).",
+      "source": {
+        "student_book": {
+          "pages": "50-51",
+          "section": "Bab I, Subbab D.4: Tekanan Osmosis Larutan"
+        },
+        "teacher_guide": {
+          "pages": "31, 51",
+          "section": "Panduan Pembelajaran Bab I, Subbab D.4"
+        }
+      },
+      "provenance": "Skenario penyiapan cairan infus isotonik glukosa disusun mandiri mengacu aplikasi tekanan osmotik Buku Siswa hlm. 50–51.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menerapkan persamaan tekanan osmotik untuk menentukan massa zat terlarut larutan isotonik",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 50-51",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 31, 51"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Nilai π = 7,38 atm dan T = 300 K dipilih orisinal agar hasil bagi R·T memberi molaritas eksak 0,30 M tanpa pembulatan."
+      }
+    },
+    {
+      "id": "KIM12-C01-M05-Q04",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-E",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/diagram-fasa-koligatif.svg",
+        "alt": "Diagram fasa P-T air murni (kurva biru utuh) dan larutan nonelektrolit (kurva kuning putus-putus) yang menunjukkan titik tripel T0 (air) dan T1 (larutan) di bawahnya. Pada garis tekanan konstan P = 1 atm, kurva padat-cair dan cair-gas terpotong secara berurutan dari suhu terendah ke tertinggi pada titik K (batas padat-cair larutan), L (batas padat-cair air murni), M (batas cair-gas air murni), dan N (batas cair-gas larutan).",
+        "caption": "Diagram fasa P–T air murni dan larutan nonelektrolit dengan titik potong K, L, M, N pada P = 1 atm."
+      },
+      "question": "Perhatikan diagram fasa P–T pelarut murni (air) dan larutan nonelektrolit pada gambar. Pada tekanan tetap 1 atm, garis batas kesetimbangan fasa terpotong di titik K, L, M, dan N. Pernyataan analisis manakah yang paling tepat mengenai besaran sifat koligatif dan penyebab pergeseran kurva pada diagram tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segmen L–M menyatakan kenaikan titik didih larutan, sedangkan pergeseran kurva cair–gas ke bawah terjadi karena zat terlarut mempercepat laju penguapan pelarut."
+        },
+        {
+          "id": "B",
+          "text": "Segmen K–L menyatakan penurunan titik beku (ΔTf), segmen M–N menyatakan kenaikan titik didih (ΔTb), dan kurva kesetimbangan cair–gas larutan bergeser ke bawah karena partikel zat terlarut menurunkan tekanan uap jenuh pelarut."
+        },
+        {
+          "id": "C",
+          "text": "Segmen K–L menyatakan kenaikan titik beku (ΔTf), sedangkan titik N menunjukkan titik beku larutan karena berada pada fasa gas."
+        },
+        {
+          "id": "D",
+          "text": "Titik tripel larutan (T₁) bergeser lebih tinggi di atas T₀ akibat berkurangnya tekanan uap larutan dibandingkan air murni."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada tekanan konstan 1 atm, titik L adalah titik beku air murni (0 °C) dan K adalah titik beku larutan (< 0 °C), sehingga selisih suhu K–L merupakan penurunan titik beku (ΔTf). Titik M adalah titik didih air murni (100 °C) dan N adalah titik didih larutan (> 100 °C), sehingga selisih M–N merupakan kenaikan titik didih (ΔTb). Keberadaan partikel zat terlarut nonvolatil di permukaan menurunkan kecenderungan molekul air menguap sehingga tekanan uap larutan lebih rendah pada setiap suhu; akibatnya kurva batas cair–gas larutan bergeser ke bawah dan memperluas daerah fasa cair (Buku Siswa hlm. 42, 49–50).",
+      "source": {
+        "student_book": {
+          "pages": "42, 49-50",
+          "section": "Bab I, Subbab D.1 & D.3: Penurunan Tekanan Uap dan Diagram Fasa"
+        },
+        "teacher_guide": {
+          "pages": "30-31",
+          "section": "Panduan Pembelajaran Bab I, Subbab D"
+        }
+      },
+      "provenance": "Diagram fasa P–T bertitik K, L, M, N dan analisis spasial pergeseran fasa disusun mandiri merujuk konsep Gambar 1.16 Buku Siswa hlm. 50.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menafsirkan diagram fasa P–T untuk menjelaskan ΔTf, ΔTb, dan ΔP secara terpadu",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 42, 49-50 (Gambar 1.16)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 30-31"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Pelabelan netral K–L–M–N pada diagram P–T dibuat orisinal agar peserta didik membaca makna fisik wilayah fasa alih-alih menghafal huruf teks buku."
+      }
+    }
+  ]
+}

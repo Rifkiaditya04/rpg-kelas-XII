@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "revision_batch_id": "world-6-kimia-chapter-1-misi-3-v1.1",
+  "base_batch": "world-6-kimia-chapter-1-misi-3-canonical-v1.0.json",
+  "status": "APPROVED",
+  "purpose": "Revision overlay v1.1 for Kimia Bab 1 Misi 3 - Verifikasi Bloom, Errata Bab I, dan Penyelarasan Standar Lintas Mapel",
+  "revisions": [
+    {
+      "question_id": "KIM12-C01-M03-Q01",
+      "before_question": "Sebanyak 100 mL larutan BaCl₂ 0,15 M direaksikan dengan 100 mL larutan Na₂SO₄ 0,10 M hingga seluruh reaksi pengendapan selesai membentuk endapan putih barium sulfat (BaSO₄, Mr = 233 g/mol) menurut persamaan setara:\nBaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)\nMassa endapan BaSO₄ yang dihasilkan dan konsentrasi ion Ba²⁺ yang tersisa dalam larutan adalah...",
+      "after_question": "Sebanyak 100 mL larutan BaCl₂ 0,15 M direaksikan dengan 100 mL larutan Na₂SO₄ 0,10 M hingga seluruh reaksi pengendapan selesai membentuk endapan putih barium sulfat (BaSO₄, Mr = 233 g/mol) menurut persamaan setara:\nBaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)\nMassa endapan BaSO₄ yang dihasilkan dan konsentrasi ion Ba²⁺ yang tersisa dalam larutan adalah...",
+      "answer": "B",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "3,50 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,050 M"
+        },
+        {
+          "id": "B",
+          "text": "2,33 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,025 M"
+        },
+        {
+          "id": "C",
+          "text": "2,33 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,050 M"
+        },
+        {
+          "id": "D",
+          "text": "1,17 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,025 M"
+        }
+      ],
+      "explanation": "Mol awal BaCl₂ = 100 mL × 0,15 M = 15 mmol dan mol awal Na₂SO₄ = 100 mL × 0,10 M = 10 mmol. Karena koefisien reaksi BaCl₂ : Na₂SO₄ = 1 : 1, maka Na₂SO₄ menjadi pereaksi pembatas (10 mmol habis bereaksi). Mol BaSO₄(s) yang terbentuk = 10 mmol = 0,010 mol, sehingga massanya = 0,010 mol × 233 g/mol = 2,33 g. Sisa Ba²⁺ dalam larutan adalah 15 − 10 = 5 mmol dalam volume campuran 200 mL, sehingga [Ba²⁺] sisa = 5 mmol / 200 mL = 0,025 M (Buku Siswa hlm. 27–30).",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "source": {
+        "student_book": {
+          "pages": "27-30",
+          "section": "Bab I, Subbab C.4: Stoikiometri Larutan (Reaksi Pengendapan)"
+        },
+        "teacher_guide": {
+          "pages": "28, 46-47",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.4"
+        }
+      },
+      "provenance": "Soal stoikiometri pengendapan BaSO₄ disusun mandiri menggunakan pasangan reagen yang benar-benar menghasilkan endapan sukar larut (menghindari errata CaCl₂(s)).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.06 (KIM12-C01-C): Menentukan besaran massa produk endapan dan konsentrasi ion sisa pada stoikiometri larutan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 27-30 (tanpa mengadopsi reaksi keliru CaCl₂ hlm. 30)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 46-47"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Sistem BaCl₂ + Na₂SO₄ → BaSO₄(s) dipilih orisinal karena valid secara kimiawi dan menguji pembagian mol sisa dengan volume total campuran."
+      },
+      "bloom_verification": {
+        "prior_level": "C3",
+        "verified_level": "C3",
+        "justification": "Dipertahankan C3 + pagar Erratum E-01 (BS 30 / BG 47): menggunakan reaksi pengendapan BaSO₄(s) yang valid secara kelarutan dengan pereaksi pembatas."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-M03-Q02",
+      "before_question": "Untuk menentukan kadar suatu larutan asam sulfat (H₂SO₄), diambil 20,0 mL sampel H₂SO₄ lalu dititrasi menggunakan larutan standar NaOH 0,20 M. Titik akhir titrasi yang mendekati titik ekivalen tercapai tepat ketika volume NaOH yang terpakai sebanyak 30,0 mL. Berapakah kemolaran larutan H₂SO₄ tersebut?",
+      "after_question": "Untuk menentukan kadar suatu larutan asam sulfat (H₂SO₄), diambil 20,0 mL sampel H₂SO₄ lalu dititrasi menggunakan larutan standar NaOH 0,20 M. Titik akhir titrasi yang mendekati titik ekivalen tercapai tepat ketika volume NaOH yang terpakai sebanyak 30,0 mL. Berapakah kemolaran larutan H₂SO₄ tersebut?",
+      "answer": "A",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "0,15 M"
+        },
+        {
+          "id": "B",
+          "text": "0,30 M"
+        },
+        {
+          "id": "C",
+          "text": "0,60 M"
+        },
+        {
+          "id": "D",
+          "text": "0,13 M"
+        }
+      ],
+      "explanation": "Persamaan reaksi netralisasi setara: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l). Pada titik ekivalen, jumlah mol H⁺ sama dengan jumlah mol OH⁻ (2 · M_asam · V_asam = 1 · M_basa · V_basa). Mol OH⁻ = 0,20 M × 30,0 mL = 6,0 mmol, sehingga mol H₂SO₄ = 1/2 × 6,0 mmol = 3,0 mmol. Oleh karena itu, M(H₂SO₄) = 3,0 mmol / 20,0 mL = 0,15 M (Buku Siswa hlm. 29–34).",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "easy",
+      "source": {
+        "student_book": {
+          "pages": "29-34",
+          "section": "Bab I, Subbab C.4–C.5: Netralisasi dan Titrasi Asam Basa"
+        },
+        "teacher_guide": {
+          "pages": "28, 46-48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.4–C.5"
+        }
+      },
+      "provenance": "Perhitungan kadar asam diprotik pada titrasi netralisasi disusun mandiri merujuk konsep ekivalensi mol ion H⁺ dan OH⁻ Buku Siswa hlm. 29–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.06 (KIM12-C01-C): Menghitung konsentrasi larutan analit dari data volume titrasi netralisasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 29-34",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 46-48"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Diprotik H₂SO₄ dipilih orisinal untuk menguji apakah peserta didik memperhitungkan valensi 2 pada rasio stoikiometri."
+      },
+      "bloom_verification": {
+        "prior_level": "C3",
+        "verified_level": "C3",
+        "justification": "Dipertahankan C3: menerapkan perbandingan koefisien reaksi netralisasi asam diprotik pada titik ekivalen titrasi."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-M03-Q03",
+      "before_question": "Perhatikan grafik kurva titrasi 25,0 mL larutan asam monoprotik HA 0,10 M dengan larutan NaOH 0,10 M hingga volume 40 mL. Berdasarkan bentuk kurva serta koordinat titik setengah ekivalen (12,5 mL; pH = 5,00) dan titik ekivalen (25,0 mL; pH = 8,85), kesimpulan manakah yang paling tepat?",
+      "after_question": "Perhatikan grafik kurva titrasi 25,0 mL larutan asam monoprotik HA 0,10 M dengan larutan NaOH 0,10 M hingga volume 40 mL. Berdasarkan bentuk kurva serta koordinat titik setengah ekivalen (12,5 mL; pH = 5,00) dan titik ekivalen (25,0 mL; pH = 8,85), kesimpulan manakah yang paling tepat?",
+      "answer": "C",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "HA adalah asam kuat dengan Ka = 1,0 × 10⁻³, sedangkan pH ekivalen di atas 7 terjadi karena NaOH masih tersisa pada 25,0 mL."
+        },
+        {
+          "id": "B",
+          "text": "HA adalah asam lemah dengan Ka = 1,0 × 10⁻⁸, dan pada volume 12,5 mL seluruh asam telah habis menjadi garam."
+        },
+        {
+          "id": "C",
+          "text": "HA adalah asam lemah dengan Ka = 1,0 × 10⁻⁵ (karena pada titik setengah ekivalen [HA] = [A⁻] sehingga pH = pKa = 5,00), dan pH ekivalen 8,85 disebabkan hidrolisis anion A⁻."
+        },
+        {
+          "id": "D",
+          "text": "HA adalah basa lemah yang menghasilkan pH basa di titik ekivalen akibat kelebihan ion H⁺."
+        }
+      ],
+      "explanation": "Pada volume awal 0 mL, asam 0,10 M memiliki pH = 3,00 (> 1,0) yang membuktikan HA terionisasi sebagian (asam lemah). Pada penambahan 12,5 mL NaOH (tepat setengah volume ekivalen 25,0 mL), jumlah mol HA tersisa sama dengan mol basa konjugasinya A⁻, sehingga [H⁺] = Ka · ([HA]/[A⁻]) = Ka, maka pKa = pH = 5,00 atau Ka = 1,0 × 10⁻⁵. Pada titik ekivalen 25,0 mL, seluruh HA dan NaOH habis membentuk garam NaA yang anionnya (A⁻) terhidrolisis menghasilkan OH⁻ sehingga pH = 8,85 (> 7) (Buku Siswa hlm. 31–34).",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/kurva-titrasi-asam-lemah.svg",
+        "alt": "Kurva titrasi 25,0 mL asam HA 0,10 M oleh larutan NaOH 0,10 M dari volume 0 hingga 40 mL. Kurva berawal di pH 3,00, melewati daerah penyangga yang datar dengan titik 12,5 mL ber-pH 5,00, melonjak tajam melewati pH 7 hingga titik ekivalen pada volume NaOH 25,0 mL dengan pH 8,85, lalu mendatar pada pH sekitar 12,4 di volume 40 mL.",
+        "caption": "Kurva perubahan pH selama titrasi 25,0 mL asam HA 0,10 M oleh NaOH 0,10 M."
+      },
+      "source": {
+        "student_book": {
+          "pages": "31-34",
+          "section": "Bab I, Subbab C.5: Titrasi Asam Basa (Kurva Titrasi)"
+        },
+        "teacher_guide": {
+          "pages": "28, 48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.5"
+        }
+      },
+      "provenance": "Grafik SVG dan skenario inferensi kurva titrasi disusun mandiri berdasar konsep daerah penyangga dan hidrolisis ekivalen Buku Siswa hlm. 31–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.08 (KIM12-C01-C): Menganalisis kurva titrasi asam lemah oleh basa kuat untuk menyimpulkan sifat dan Ka analit",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 31-34 (Gambar 1.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 48"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Kurva titrasi 0–40 mL dan koordinat pH dimodelkan mandiri secara matematis agar menampilkan daerah sebelum, tepat, dan sesudah ekivalen (mengatasi celah BS hlm. 64)."
+      },
+      "bloom_verification": {
+        "prior_level": "C4",
+        "verified_level": "C4",
+        "justification": "Dipertahankan C4: menginterpretasikan kurva titrasi kontinu (daerah awal, setengah ekivalen, ekivalen, dan basa berlebih) untuk menyimpulkan sifat asam dan nilai Ka."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-M03-Q04",
+      "before_question": "Dengan merujuk kurva titrasi HA 0,10 M oleh NaOH 0,10 M tersebut dan data trayek pH empat indikator berikut:\n• Metil jingga: pH 3,1–4,4\n• Metil merah: pH 4,4–6,2\n• Bromotimol biru: pH 6,0–7,6\n• Fenolftalein: pH 8,2–10,0\nEvaluasi pemilihan indikator mana yang paling tepat untuk menentukan titik akhir titrasi ini beserta konsekuensi kesalahan jika memilih Metil jingga?",
+      "after_question": "Dengan merujuk kurva titrasi HA 0,10 M oleh NaOH 0,10 M tersebut dan data trayek pH empat indikator berikut:\n• Metil jingga: pH 3,1–4,4\n• Metil merah: pH 4,4–6,2\n• Bromotimol biru: pH 6,0–7,6\n• Fenolftalein: pH 8,2–10,0\nEvaluasi pemilihan indikator mana yang paling tepat untuk menentukan titik akhir titrasi ini beserta konsekuensi kesalahan jika memilih Metil jingga?",
+      "answer": "D",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Bromotimol biru paling tepat karena selalu berubah warna tepat di titik netral pH 7,0; Metil jingga akan menunda perubahan warna melebihi 25,0 mL."
+        },
+        {
+          "id": "B",
+          "text": "Metil merah paling tepat karena berada di tengah rentang pH keseluruhan 0–14; Metil jingga memberikan hasil yang sama persis dengan ekivalen."
+        },
+        {
+          "id": "C",
+          "text": "Fenolftalein paling tepat karena pH 8,85 terletak di luar kurva lonjakan curam sehingga perubahan warna tertunda jauh setelah 35 mL."
+        },
+        {
+          "id": "D",
+          "text": "Fenolftalein paling tepat karena trayek pH-nya (8,2–10,0) tepat mencakup titik ekivalen 8,85 pada bagian curam kurva; jika memakai Metil jingga, warna berubah jauh lebih dini di daerah penyangga (V < 12,5 mL)."
+        }
+      ],
+      "explanation": "Indikator yang akurat harus memiliki trayek perubahan warna yang terletak di bagian curam kurva sekitar titik ekivalen agar selisih volume antara titik akhir dan titik ekivalen (25,0 mL) minimal. Karena titik ekivalen berada pada pH 8,85 di bagian vertikal kurva (sekitar pH 7–11), Fenolftalein (trayek 8,2–10,0) memberikan perubahan warna tajam tepat saat ekivalen. Sebaliknya, trayek Metil jingga (3,1–4,4) berada di daerah penyangga awal sebelum 12,5 mL sehingga titrasi akan berhenti jauh sebelum titik ekivalen tercapai (kesalahan negatif volume sangat besar) (Buku Siswa hlm. 31–34).",
+      "skill": "evaluate",
+      "cognitive_level": "evaluate",
+      "difficulty": "hard",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/kurva-titrasi-asam-lemah.svg",
+        "alt": "Kurva titrasi 25,0 mL asam HA 0,10 M oleh NaOH 0,10 M dengan bagian landai daerah penyangga pada pH sekitar 4 hingga 5,6 (volume 5–20 mL) serta bagian lonjakan curam antara pH 7 hingga 11 yang memuat titik ekivalen pada volume 25,0 mL dan pH 8,85.",
+        "caption": "Kurva titrasi HA oleh NaOH untuk evaluasi pemilihan indikator asam-basa."
+      },
+      "source": {
+        "student_book": {
+          "pages": "31-34",
+          "section": "Bab I, Subbab C.5: Indikator dan Kurva Titrasi Asam Basa"
+        },
+        "teacher_guide": {
+          "pages": "28, 48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.5"
+        }
+      },
+      "provenance": "Evaluasi pemilihan indikator berbasis kurva titrasi lemah-kuat dan analisis arah galat disusun mandiri merujuk trayek indikator Buku Siswa hlm. 32–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.08 (KIM12-C01-C): Mengevaluasi kesesuaian indikator dan risiko galat titrasi berdasarkan kurva pH-volume",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 31-34 (Gambar 1.7 & 1.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 48"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Integrasi data trayek pH empat indikator dengan kurva titrasi HA–NaOH disusun orisinal untuk mengukur evaluasi prosedural C5 secara objektif."
+      },
+      "bloom_verification": {
+        "prior_level": "C4",
+        "verified_level": "C5",
+        "justification": "Kalibrasi ke C5: peserta didik menilai kesesuaian empat kandidat indikator terhadap kurva titrasi sekaligus mengevaluasi arah dan penyebab galat eksperimen bila indikator keliru dipilih."
+      }
+    }
+  ]
+}

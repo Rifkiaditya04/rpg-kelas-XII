@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-4-misi-14",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 4 Misi 14 (Arsitektur Rantai, Sifat Termal, Plastik Komersial, dan Dampak Lingkungan) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C04",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C04-M14-Q01",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/arsitektur-rantai-polimer.svg",
+        "alt": "Tiga panel perbandingan arsitektur rantai: Polimer I (Linier, contoh HDPE polietilena) menunjukkan 5 rantai lurus tersusun rapat dengan gaya antarmolekul kuat; Polimer II (Bercabang, contoh LDPE polietilena) menunjukkan rantai dengan cabang samping yang membuat jarak antarrantai renggang dan gaya antarmolekul lebih lemah; Polimer III (Ikatan Silang, contoh Bakelit/Melamin) menunjukkan rantai dihubungkan ikatan kovalen silang 3D kaku dan tidak meleleh.",
+        "caption": "Perbandingan arsitektur rantai Polimer I (linier), Polimer II (bercabang), dan Polimer III (ikatan silang)."
+      },
+      "question": "Perhatikan diagram arsitektur rantai Polimer I (HDPE), Polimer II (LDPE), dan Polimer III (Bakelit) pada gambar. Meskipun HDPE dan LDPE tersusun dari monomer sama (etena, membentuk polietilena), HDPE memiliki massa jenis, kekakuan, dan titik leleh lebih tinggi dibandingkan LDPE. Penjelasan struktural yang paling tepat untuk perbedaan sifat tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "LDPE merupakan polimer polipropilena sehingga massa atom penyusunnya lebih ringan daripada HDPE yang berasal dari stirena."
+        },
+        {
+          "id": "B",
+          "text": "Rantai Polimer I pada HDPE memiliki ikatan kovalen silang antarrantai persis seperti Polimer III, sedangkan LDPE tidak memiliki ikatan kovalen sama sekali."
+        },
+        {
+          "id": "C",
+          "text": "Percabangan pada LDPE justru memperkuat daya tarik London antar-rantai sehingga LDPE menjadi jauh lebih lentur dan bertitik leleh rendah."
+        },
+        {
+          "id": "D",
+          "text": "Rantai linier tanpa cabang panjang pada HDPE (Polimer I) memungkinkan rantai-rantai polietilena tersusun lebih rapat sehingga gaya tarik antarmolekul lebih kuat dibandingkan rantai bercabang Polimer II (LDPE) yang susunannya renggang."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Baik HDPE maupun LDPE sama-sama merupakan polimer polietilena (bermonomer etena, bukan polipropilena—mematuhi koreksi Erratum E-06 atas salah tulis BG hlm. 152). Perbedaan sifatnya bersumber dari arsitektur rantai: Polimer I (HDPE) berantai lurus/linier sehingga dapat tersusun rapat (kerapatan/kristalinitas tinggi) dan menghasilkan gaya dispersi London total antarrantai yang jauh lebih kuat daripada Polimer II (LDPE) yang memiliki cabang samping penghalang kerapatan. Sementara itu, ikatan kovalen silang antarrantai hanya dimiliki Polimer III (termoset), bukan HDPE (Buku Siswa hlm. 155–156 Gbr 4.9 & Ayo Berpikir Kritis; BG hlm. 151, 154).",
+      "source": {
+        "student_book": {
+          "pages": "155-156",
+          "section": "Bab IV, Subbab D: Hubungan Struktur dan Sifat Polimer (Gbr 4.9 & Ayo Berpikir Kritis)"
+        },
+        "teacher_guide": {
+          "pages": "139, 151-154",
+          "section": "Panduan Bab IV Subbab C–D (memperbaiki salah sebut polipropilena menjadi polietilena sesuai Erratum E-06)"
+        }
+      },
+      "provenance": "Direct source framework memakai SVG perbandingan 3 arsitektur rantai untuk menarget miskonsepsi BG hlm. 151 (percabangan meningkatkan sifat mekanik) serta menegakkan koreksi Erratum E-06.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.02 & TP 4.04 (KIM12-C04-B): Menganalisis pengaruh arsitektur rantai linier, bercabang, dan ikatan silang terhadap sifat fisik polietilena",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 155-156 (Gbr 4.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139, 151-154 (koreksi Erratum E-06 atas BG hlm. 152)"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Tiga panel SVG membedakan tegas gaya antarmolekul nonkovalen HDPE/LDPE dari ikatan kovalen silang termoset, dengan penegasan monomer etena = polietilena."
+      }
+    },
+    {
+      "id": "KIM12-C04-M14-Q02",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-B",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Pabrik komponen listrik memilih resin termoset (seperti bakelit/melamin) untuk rumah sakelar bertegangan tinggi, sedangkan pabrik botol menggunakan polietilena atau PET sebagai polimer termoplastik. Alasan kimia paling tepat di balik pemilihan perilaku termal kedua golongan polimer tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimer termoplastik dapat melunak dan dicetak ulang ketika dipanaskan karena rantai-rantainya hanya terikat gaya antarmolekul lemah, sedangkan polimer termoset memiliki jaringan ikatan kovalen silang 3D yang kuat sehingga bentuknya tetap kaku (tidak meleleh, justru terurai bila dipanaskan berlebih) dan sulit didaur ulang lewat peleburan."
+        },
+        {
+          "id": "B",
+          "text": "Polimer termoset lebih mudah dilelehkan pada suhu rendah karena memiliki percabangan panjang seperti LDPE, sedangkan termoplastik mengeras permanen saat dipanaskan."
+        },
+        {
+          "id": "C",
+          "text": "Termoplastik maupun termoset sama-sama tersusun dari rantai elastomer elastis yang kembali ke bentuk awal tanpa membutuhkan gaya antarmolekul."
+        },
+        {
+          "id": "D",
+          "text": "Polimer termoset tidak memiliki ikatan kovalen di sepanjang rantai utamanya sehingga tahan terhadap arus listrik maupun panas tinggi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Polimer termoplastik (misalnya PE, PP, PS, PVC, PET) tersusun atas rantai linier atau bercabang yang hanya ditarik satu sama lain oleh gaya antarmolekul nonkovalen (London/dipol); pemanasan mengatasi gaya lemah ini sehingga plastik melunak dan dapat dicetak ulang (didaur ulang mekanis). Sebaliknya, polimer termoset (seperti bakelit, melamin, resin epoksi) memiliki ikatan kovalen silang yang menghubungkan antarrantai membentuk jaringan 3D kaku: pemanasan tidak melelehkannya menjadi cairan yang bisa dicetak ulang, melainkan akan menguraikan/menghanguskannya pada suhu sangat tinggi (Buku Siswa hlm. 155–157; BG hlm. 151, 154).",
+      "source": {
+        "student_book": {
+          "pages": "155-157",
+          "section": "Bab IV, Subbab D–E: Polimer Termoplastik, Termoset, dan Elastomer"
+        },
+        "teacher_guide": {
+          "pages": "139-140, 151-154",
+          "section": "Panduan Bab IV Subbab C–D: Sifat Termal Polimer"
+        }
+      },
+      "provenance": "Direct source atas konsep termoplastik vs termoset pada BS hlm. 155–157, dikaitkan langsung dengan aplikasi nyata isolasi sakelar listrik dan kemasan botol.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.02 & TP 4.04 (KIM12-C04-B): Membedakan sifat termal serta struktur ikatan polimer termoplastik dan termoset",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 155-157",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139-140, 151-154"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menarget kekeliruan antara gaya antarmolekul termoplastik vs ikatan kovalen silang termoset serta tertukarnya elastomer."
+      }
+    },
+    {
+      "id": "KIM12-C04-M14-Q03",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Seorang siswa mengaudit empat jenis wadah berbahan polimer sintetik berdasarkan kode resin (1–7) dan komposisi kimianya:\n(1) Kode 1 (PET / poliester): botol air mineral sekali pakai.\n(2) Kode 3 (PVC / polivinil klorida): pipa saluran air konstruksi.\n(3) Kode 5 (PP / polipropilena): kotak makan tahan hangat.\n(4) Kode 6 (PS / polistirena): wadah busa minuman sekali pakai.\nPernyataan penerapan dan alasan kimia yang paling tepat terkait kelompok plastik tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Botol Kode 1 (PET) disintesis lewat polimerisasi adisi etena murni sehingga paling aman direbus berulang kali di suhu 100 °C untuk sterilisasi."
+        },
+        {
+          "id": "B",
+          "text": "Kotak Kode 5 (PP) dan pipa Kode 3 (PVC) merupakan polimer dengan atom fluor seluruhnya yang sangat stabil bila dibakar di ruang terbuka."
+        },
+        {
+          "id": "C",
+          "text": "Pipa Kode 3 (PVC) dibuat dari monomer vinil klorida (CH₂=CHCl) yang mengandung atom klor sehingga pembakaran sembarangan berisiko melepas gas HCl beracun; adapun wadah Kode 5 (PP) relatif lebih tahan panas dibanding Kode 1 (PET) atau Kode 6 (PS) untuk kotak makan."
+        },
+        {
+          "id": "D",
+          "text": "Kode 6 (PS) merupakan polimer termoset berikatan silang kuat sehingga tidak akan melunak bila terkena minyak atau suhu tinggi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "PVC (kode 3, polivinil klorida) disintesis dari monomer vinil klorida (CH₂=CHCl); adanya atom klor pada rantai samping menyebabkan pembakaran terbuka limbah PVC berisiko melepaskan gas hidrogen klorida (HCl) yang korosif dan senyawa organik terklorinasi toksik (BS hlm. 159, 166). Kotak makanan bertanda kode 5 (PP, polipropilena) memiliki titik pelunakan lebih tinggi dibanding PET (kode 1, plastik poliester kondensasi untuk kemasan sekali pakai) dan PS (kode 6, termoplastik polistirena). Opsi A keliru karena PET bukan polimer adisi etena dan tidak dianjurkan dipanaskan berulang; opsi B keliru karena beratom fluor adalah PTFE (Teflon); opsi D keliru karena PS bersifat termoplastik (Buku Siswa hlm. 158–163, Gbr 4.10–4.15; hlm. 166).",
+      "source": {
+        "student_book": {
+          "pages": "158-163, 166",
+          "section": "Bab IV, Subbab E.1–E.2: Contoh Plastik, Kode Identifikasi Resin (Gbr 4.15), & Risiko Halogen"
+        },
+        "teacher_guide": {
+          "pages": "140-141, 152-156",
+          "section": "Panduan Bab IV Subbab D: Jenis Plastik dan Arti Label Kode Daur Ulang"
+        }
+      },
+      "provenance": "Source-based application menghubungkan komposisi kimia monomer PVC, PET, PP, PS, kode plastik 1–7, serta bahaya pembakaran plastik berhalogen pada BS hlm. 166.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 & TP 4.05 (KIM12-C04-B): Menghubungkan jenis plastik, kode daur ulang, kelayakan penggunaan, dan risiko kimia limbahnya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 158-163 (Gbr 4.10–4.15), 166",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 140-141, 152-156"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario audit 4 kode plastik dirancang orisinal untuk menguji literasi kimia konsumen (PP vs PET/PS/PVC) dan mencegah miskonsepsi pembakaran plastik ber-Cl."
+      }
+    },
+    {
+      "id": "KIM12-C04-M14-Q04",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-B",
+      "skill": "evaluate",
+      "cognitive_level": "evaluate",
+      "difficulty": "hard",
+      "question": "Pemerintah kota berencana mengganti seluruh kantong belanja plastik konvensional dengan campuran plastik biodegradable (berbasis pati) dan photodegradable, namun seluruh sampah tetap ditimbun rapat jauh di bawah lapisan tanah tempat pembuangan akhir (TPA) tanpa pemilahan. Evaluasi paling tepat terhadap efektivitas kebijakan tersebut ditinjau dari mekanisme degradasi polimernya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kebijakan otomatis mengurai seluruh plastik dalam 1–2 minggu di kedalaman tanah karena plastik pati terhidrolisis sempurna tanpa bantuan mikroorganisme maupun oksigen."
+        },
+        {
+          "id": "B",
+          "text": "Kebijakan tidak langsung menyelesaikan masalah penumpukan sampah plastik karena penimbunan dalam TPA memutus akses oksigen bagi mikroorganisme pengurai (menghambat biodegradasi aerob sempurna) dan menghalangi cahaya matahari (menghentikan fotodegradasi); pendekatan efektif tetap menuntut penerapan 3R serta area pengolahan terkelola yang cukup oksigen dan cahaya."
+        },
+        {
+          "id": "C",
+          "text": "Plastik photodegradable tetap terurai maksimal di dasar tumpukan sampah gelap karena energi panas tekanan tanah menggantikan fungsi panjang gelombang cahaya."
+        },
+        {
+          "id": "D",
+          "text": "Mengganti plastik konvensional dengan plastik biodegradable berbahan PVC berklor jauh lebih aman di TPA karena atom klor mempercepat kerja enzim tanah."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sesuai pembahasan degradasi plastik (BS hlm. 163–166), plastik biodegradable (berbasis polimer alam seperti pati singkong/tepung jagung) idealnya terurai oleh mikroorganisme menjadi CO₂, H₂O, dan biomassa apabila tersedia oksigen serta kelembapan yang sesuai, sedangkan plastik photodegradable memerlukan paparan cahaya pada panjang gelombang tertentu untuk terdisintegrasi. Jika sampah tetap ditimbun jauh di dalam gunungan TPA yang minim oksigen dan gelap total, kedua mekanisme degradasi tersebut terhambat. Selain itu, polimer yang mengandung atom halogen (seperti Cl atau F) berpotensi menimbulkan masalah pencemaran tambahan saat terurai. Oleh karena itu, solusi pengelolaan limbah menuntut strategi 3R (reduce, reuse, recycle) serta desain pengolahan TPA yang memadai, bukan sekadar mengganti jenis kantong plastik secara buta (Buku Siswa hlm. 163–166; BG hlm. 141, 155–156).",
+      "source": {
+        "student_book": {
+          "pages": "163-166",
+          "section": "Bab IV, Subbab E.2: Degradasi Plastik & Analisis Pengelolaan Sampah"
+        },
+        "teacher_guide": {
+          "pages": "141, 155-156",
+          "section": "Panduan Bab IV Subbab D: Dampak Pemakaian Plastik dan Optimalisasi Degradasi"
+        }
+      },
+      "provenance": "Source-based application mengukur keterampilan evaluasi (C5) atas skenario kebijakan pengelolaan sampah TPA menggunakan pertimbangan kondisi aerob/cahaya dan strategi 3R pada BS hlm. 163–166.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.05 (KIM12-C04-B): Mengevaluasi risiko, manfaat, dan efektivitas plastik biodegradable/photodegradable dalam sistem pengelolaan limbah",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 163-166",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 141, 155-156"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario kebijakan TPA kota dirancang orisinal berdasar masalah penimbunan tertutup pada BS hlm. 166 agar siswa melakukan evaluasi menyeluruh kondisi reaksi lingkungan dan prinsip 3R."
+      }
+    }
+  ]
+}

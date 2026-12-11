@@ -1,0 +1,893 @@
+{
+  "pool_id": "POOL-KIMIA-KIM12-C04",
+  "subject": "kimia",
+  "chapter": "KIM12-C04",
+  "track": "pilihan",
+  "curriculum": [
+    "Merdeka"
+  ],
+  "grade": 12,
+  "status": "active",
+  "content_version": 1,
+  "competencies": [
+    {
+      "competency_id": "KIM12-C04-A",
+      "name": "Pengertian Makromolekul, Monomer-Unit Ulang, Polimerisasi Adisi vs Kondensasi, dan Klasifikasi Polimer",
+      "question_count": 5
+    },
+    {
+      "competency_id": "KIM12-C04-B",
+      "name": "Arsitektur Rantai Polimer, Sifat Termal, Plastik Komersial, dan Dampak Lingkungan Degradasi",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C04-C",
+      "name": "Polimer Alam dan Biopolimer Organik (Karbohidrat, Asam Amino/Protein, dan Asam Nukleat)",
+      "question_count": 4
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "KIM12-C04-A-4101",
+      "phase3_id": "KIM12-C04-M13-Q01",
+      "primary_competency": "KIM12-C04-A",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/monomer-unit-ulang-polimer.svg",
+        "alt": "Panel A menunjukkan fragmen rantai jenuh Polimer X (PTFE / Teflon): ⋯–C(F₂)–C(F₂)–C(F₂)–C(F₂)–⋯ dengan tiap atom karbon mengikat dua atom fluor (F) dan kotak putus-putus menandai unit ulang 2-karbon [–CF₂–CF₂–]ₙ yang terbentuk tanpa molekul samping kecil. Panel B menunjukkan reaksi kondensasi monomer bifungsional HO–C(=O)–R–C(=O)–OH dan H₂N–R′–NH₂ menghasilkan poliamida dengan pelepasan H₂O.",
+        "caption": "Fragmen polimer adisi Polimer X (kiri) dan skema polimerisasi kondensasi Polimer Y (kanan)."
+      },
+      "question": "Perhatikan Panel A pada gambar yang menampilkan fragmen rantai Polimer X (PTFE/Teflon™) dengan kotak bertanda Unit Ulang [ ... ]ₙ. Berdasarkan struktur rantai tersebut, pasangan struktur unit ulang, rumus monomer pembentuk, serta perbedaan ikatan antara monomer dan unit ulang yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unit ulang –[–CH₂–CH₂–]ₙ– dari monomer etena (CH₂=CH₂); monomer berikatan tunggal sedangkan unit ulang berikatan rangkap."
+        },
+        {
+          "id": "B",
+          "text": "Unit ulang –[–CF₂–CF₂–]ₙ– dari monomer tetrafluoroetena (CF₂=CF₂); monomer memiliki ikatan rangkap C=C tak jenuh yang terbuka menjadi ikatan tunggal C–C jenuh dalam unit ulang."
+        },
+        {
+          "id": "C",
+          "text": "Unit ulang –[–CF₂–CH₂–]ₙ– dari monomer 1,1-difluoroetena (CF₂=CH₂); tidak ada perubahan jenis ikatan antara monomer dan unit ulang."
+        },
+        {
+          "id": "D",
+          "text": "Unit ulang –[–CF–CF–]ₙ– dari monomer F–C≡C–F; ikatan rangkap tiga berubah menjadi ikatan rangkap dua pada unit ulang."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada Panel A, setiap atom karbon dalam rantai utama Polimer X (PTFE, politetrafluoroetena) berikatan tunggal satu sama lain dan mengikat dua atom fluor (F), bukan atom hidrogen (H), sehingga unit ulang dua-karbonnya adalah –[–CF₂–CF₂–]ₙ–. Monomer pembentuknya adalah senyawa alkena tak jenuh tetrafluoroetena (CF₂=CF₂). Selama polimerisasi adisi, ikatan rangkap C=C pada monomer terbuka menjadi ikatan tunggal C–C yang menyambungkan unit ulang membentuk rantai jenuh tanpa melepaskan molekul kecil (Buku Siswa hlm. 148–152, 154 Gbr 4.6; mematuhi koreksi struktur PTFE Erratum E-05 atas Gambar 4.14(b) hlm. 162 dan miskonsepsi BG hlm. 144).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "148-152, 154, 162",
+          "section": "Bab IV, Subbab A–B: Monomer, Unit Ulang, & Polimer PTFE (Gbr 4.3, 4.6; koreksi Gbr 4.14b)"
+        },
+        "teacher_guide": {
+          "pages": "136-138, 144-147",
+          "section": "Panduan Bab IV Subbab A: Perbedaan Monomer dan Unit Ulang"
+        }
+      },
+      "provenance": "Direct source framework; visual SVG PTFE menggambar seluruh substituen fluor (F) secara konsisten untuk menegakkan pagar Erratum E-05 atas kekeliruan Gambar 4.14(b) BS hlm. 162.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.01 & TP 4.02 (KIM12-C04-A): Mengidentifikasi monomer, unit ulang, dan perubahan ikatan C=C ke C–C pada polimer",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 148-152, 154 (Gbr 4.6; menolak kesalahan atom H pada Gbr 4.14b hlm. 162)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 136-138, 144-147"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Panel A SVG dibangun orisinal untuk menguji perbedaan monomer tak jenuh (CF₂=CF₂) vs unit ulang jenuh (–CF₂–CF₂–) sekaligus mencegah terulangnya kesalahan Gambar 4.14(b)."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-A-4102",
+      "phase3_id": "KIM12-C04-M13-Q02",
+      "primary_competency": "KIM12-C04-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_chemical_data"
+      },
+      "question": "Polistirena dibentuk melalui polimerisasi adisi monomer stirena (C₆H₅–CH=CH₂) menghasilkan rantai dengan unit ulang –[–CH₂–CH(C₆H₅)–]ₙ–. Suatu sampel polistirena memiliki massa molekul relatif rata-rata (Mr polimer) sebesar 156.000 (diketahui Ar C = 12, H = 1). Nilai derajat polimerisasi rata-rata (n) sampel tersebut serta perbandingan sifat monomer terhadap polimernya yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "n = 1.300; sifat fisis stirena cair identik dengan sifat polistirena padat karena rumus empiris keduanya sama."
+        },
+        {
+          "id": "B",
+          "text": "n = 1.500; massa satu rantai polistirena jauh lebih kecil daripada massa 1.500 molekul stirena karena atom H terlepas saat adisi."
+        },
+        {
+          "id": "C",
+          "text": "n = 1.500; monomer stirena berupa cairan volatil sedangkan polistirena berupa padatan karena perbedaan ukuran molekul dan gaya antarmolekul yang sangat besar."
+        },
+        {
+          "id": "D",
+          "text": "n = 3.000; stirena tidak mempunyai ikatan rangkap C=C sedangkan polistirena tersusun atas ikatan rangkap konjugasi memanjang."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rumus unit ulang polistirena adalah –CH₂–CH(C₆H₅)– atau C₈H₈, sama dengan rumus molekul monomernya (stirena, C₈H₈) karena reaksi adisi tidak melepaskan atom/molekul kecil. Massa rumus satu unit ulang = (8 × 12) + (8 × 1) = 96 + 8 = 104. Derajat polimerisasi rata-rata n = Mr polimer / Mr unit ulang = 156.000 / 104 = 1.500 unit ulang. Walaupun rumus unit ulangnya sebanding C₈H₈, polimer berantai panjang (1.500 unit) memiliki gaya tarik antarmolekul total jauh lebih kuat dibanding molekul kecil stirena, sehingga berwujud padat sementara stirena berwujud cair volatil (Buku Siswa hlm. 147–151, 158; BG hlm. 144 miskonsepsi sifat monomer vs polimer).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "147-151, 158",
+          "section": "Bab IV, Subbab A & E.1: Derajat Polimerisasi n & Polistirena (Gbr 4.10)"
+        },
+        "teacher_guide": {
+          "pages": "136-137, 144-146",
+          "section": "Panduan Bab IV Subbab A: Miskonsepsi Sifat Monomer vs Polimer"
+        }
+      },
+      "provenance": "Source-based application menggabungkan perhitungan derajat polimerisasi n polistirena (angka bulat exact 156.000 / 104 = 1.500) dan miskonsepsi BG hlm. 144 mengenai sifat monomer cair vs polimer padat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.01 & TP 4.02 (KIM12-C04-A): Menentukan derajat polimerisasi (n) serta menjelaskan perbedaan sifat monomer terhadap polimernya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 147-151, 158 (Gbr 4.10)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 136-137, 144-146"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Perhitungan n = 1.500 pada polistirena (Mr unit ulang C₈H₈ = 104) disusun orisinal dengan data Ar eksplisit sekaligus menepis anggapan keliru bahwa polimer mewarisi wujud/sifat identik monomernya."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-A-4103",
+      "phase3_id": "KIM12-C04-M13-Q03",
+      "primary_competency": "KIM12-C04-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/monomer-unit-ulang-polimer.svg",
+        "alt": "Panel B menunjukkan reaksi kondensasi monomer bifungsional HO–C(=O)–R–C(=O)–[OH] dan [H]–NH–R′–NH₂ yang melepaskan molekul H₂O dari gugus –OH dan –H untuk membentuk ikatan amida –C(=O)–NH– pada Polimer Y (poliamida). Panel A menunjukkan polimer adisi Polimer X.",
+        "caption": "Fragmen polimer adisi Polimer X (kiri) dan skema polimerisasi kondensasi Polimer Y (kanan)."
+      },
+      "question": "Perhatikan Panel B pada gambar mengenai sintesis Polimer Y (poliamida) dari dua monomer bifungsional. Jika reaksi dibandingkan dengan proses pembentukan Polimer X (Panel A), analisis yang paling tepat mengenai perbedaan jenis reaksi dan neraca massa rantai polimer hasilnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimer Y terbentuk lewat polimerisasi adisi tiga tahap (inisiasi–propagasi–terminasi), sehingga massa rantai Polimer Y tepat sama dengan total massa semua monomer awal."
+        },
+        {
+          "id": "B",
+          "text": "Polimer Y terbentuk lewat polimerisasi kondensasi antarmononer tak jenuh C=C, sedangkan Polimer X membutuhkan dua gugus fungsi aktif –COOH dan –NH₂."
+        },
+        {
+          "id": "C",
+          "text": "Pada pembentukan Polimer Y, atom yang dilepaskan berasal dari pemecahan rantai karbon utama –R– menjadi gas metana, bukan dari gugus fungsi terminal."
+        },
+        {
+          "id": "D",
+          "text": "Polimer Y terbentuk lewat polimerisasi kondensasi disertai pelepasan molekul kecil H₂O saat gugus –COOH dan –NH₂ membentuk ikatan amida (–C(=O)–NH–), sehingga massa rantai Polimer Y yang terisolasi lebih kecil daripada jumlah massa monomer bereaksi—berbeda dengan Polimer X (adisi) yang mengonservasi seluruh atom monomer dalam rantai."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Pada Panel B, masing-masing monomer memiliki dua gugus fungsi aktif (asam dikarboksilat –COOH dan diamina –NH₂). Penggabungan gugus –COOH dengan –NH₂ membentuk ikatan amida (–C(=O)–NH–) disertai pelepasan molekul kecil H₂O dari gugus –OH dan –H; mekanisme bertahap inilah ciri khas polimerisasi kondensasi. Akibat pelepasan H₂O sebagai hasil samping, massa rantai polimer murni yang terbentuk selalu lebih kecil daripada massa total monomer yang ikut bereaksi. Sebaliknya, polimerisasi adisi (seperti Polimer X pada Panel A yang berlangsung melalui inisiasi, propagasi, dan terminasi pada ikatan rangkap C=C) memasukkan seluruh atom monomer ke dalam rantai tanpa produk samping (Buku Siswa hlm. 151–153; BG hlm. 147–149 miskonsepsi kondensasi).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "151-153",
+          "section": "Bab IV, Subbab B: Polimerisasi Adisi vs Kondensasi (Gbr 4.4–4.5)"
+        },
+        "teacher_guide": {
+          "pages": "138, 147-150",
+          "section": "Panduan Bab IV Subbab B: Perbandingan Adisi vs Kondensasi & Miskonsepsi"
+        }
+      },
+      "provenance": "Source-based application berdasar skema Panel B SVG dan tabel perbandingan adisi vs kondensasi (BG hlm. 149), menarget miskonsepsi BG hlm. 147 tentang kehilangan massa molekul kecil saat kondensasi.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.03 (KIM12-C04-A): Menganalisis dan membedakan ciri mekanisme serta neraca massa polimerisasi adisi vs kondensasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 151-153 (Gbr 4.4–4.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 138, 147-150"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Skema poliamida umum Panel B dirancang orisinal tanpa menyalin diagram PET BS hlm. 153 atau Nilon BG hlm. 148, menyoroti keluarnya [OH]+[H] → H₂O sebagai penjelas selisih massa rantai."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-A-4104",
+      "phase3_id": "KIM12-C04-M13-Q04",
+      "primary_competency": "KIM12-C04-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Sebuah poliester alifatik sintetik ramah lingkungan memiliki struktur unit ulang sebagai berikut:\n–[–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ–\nBerdasarkan gugus fungsi penghubung di dalam unit ulang tersebut, jenis reaksi sintesis beserta pasangan monomer penyusun yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimerisasi kondensasi antara 1,4-butanadiol [HO–(CH₂)₄–OH] dan asam butanadioat [HOOC–(CH₂)₂–COOH] dengan produk samping H₂O."
+        },
+        {
+          "id": "B",
+          "text": "Polimerisasi adisi dari monomer tunggal siklooktena dengan pembukaan ikatan rangkap tanpa hasil samping."
+        },
+        {
+          "id": "C",
+          "text": "Polimerisasi kondensasi antara 1,2-etanadiol [HO–(CH₂)₂–OH] dan asam heksanadioat [HOOC–(CH₂)₄–COOH] dengan produk samping H₂O."
+        },
+        {
+          "id": "D",
+          "text": "Polimerisasi adisi antara 1-butena dan propena karena tidak ada atom nitrogen dalam rantai."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Di dalam unit ulang –[–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ– tampak gugus fungsi ester (–O–C(=O)–) yang terbentuk melalui reaksi kondensasi antara gugus hidroksil alkohol (–OH) dan gugus karboksil (–COOH) disertai pelepasan H₂O. Dengan memutus ikatan ester pada –O– | –C(=O)– lalu mengembalikan –H ke atom oksigen diol dan –OH ke karbon karbonil, diperoleh dua monomer penyusunnya: bagian –O–(CH₂)₄–O– berasal dari 1,4-butanadiol [HO–(CH₂)₄–OH], sedangkan bagian –C(=O)–(CH₂)₂–C(=O)– berasal dari asam butanadioat [HOOC–(CH₂)₂–COOH] yang seluruhnya berjumlah 4 atom C (2 C pada kedua ujung C=O + 2 C pada (CH₂)₂). Opsi C tertukar panjang rantai alkilnya (2 C pada diol dan 6 C pada diasam) (Buku Siswa hlm. 152–153; integrasi Bab III hlm. 130).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "152-153",
+          "section": "Bab IV, Subbab B.2: Polimerisasi Kondensasi (Pembentukan Poliester)"
+        },
+        "teacher_guide": {
+          "pages": "138, 148-150",
+          "section": "Panduan Bab IV Subbab B: Penentuan Monomer Polimer Kondensasi"
+        }
+      },
+      "provenance": "Source-based application menggunakan poliester alifatik orisinal poli(butilena suksinat) yang bebas dari penyalinan PET (BS hlm. 153) maupun glisin (BS hlm. 188) untuk menguji pemutusan ikatan ester secara akurat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.03 (KIM12-C04-A): Menentukan pasangan monomer bifungsional dan hasil samping dari struktur unit ulang polimer kondensasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 152-153",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 138, 148-150"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Poli(butilena suksinat) [–O–(CH₂)₄–O–C(=O)–(CH₂)₂–C(=O)–]ₙ dirancang orisinal sebagai konteks baru yang mengaitkan gugus ester Bab III dengan polimerisasi kondensasi Bab IV."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-A-4105",
+      "phase3_id": "KIM12-C04-M13-Q05",
+      "primary_competency": "KIM12-C04-A",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Polimer dapat digolongkan menurut atom penyusun rantai utama, asal sumbernya, serta keseragaman monomernya. Manakah pernyataan penggolongan polimer yang paling tepat berikut ini?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua polimer tersusun atas kerangka rantai utama atom karbon sehingga tidak dikenal istilah polimer anorganik."
+        },
+        {
+          "id": "B",
+          "text": "Polisiloksan (silikon) yang memiliki kerangka ulang –Si–O–Si– termasuk polimer anorganik; selulosa termasuk polimer alam; sedangkan karet stirena-butadiena (SBR) yang tersusun dari dua monomer berbeda termasuk kopolimer."
+        },
+        {
+          "id": "C",
+          "text": "Polietilena merupakan contoh polimer semisintetik karena diproses dari pati tumbuhan, sedangkan selulosa asetat merupakan polimer alam murni tanpa modifikasi."
+        },
+        {
+          "id": "D",
+          "text": "Homopolimer hanya dapat dibentuk melalui reaksi kondensasi, sedangkan kopolimer hanya dapat dibentuk melalui reaksi adisi radikal bebas."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Berdasarkan atom penyusun rantai utamanya (BS hlm. 154–155, Gambar 4.7), terdapat polimer anorganik yang kerangka utamanya tidak tersusun dari atom karbon, misalnya polisiloksan (silikon, rantai utama –Si–O–Si–). Menurut sumbernya (BG hlm. 151), selulosa merupakan polimer alam murni, selulosa asetat merupakan polimer semisintetik (modifikasi kimia polimer alam), sedangkan polietilena berasal dari etena petrokimia (sintetik). Menurut jenis monomernya, karet sintetik SBR disintesis dari dua jenis monomer berbeda (stirena dan 1,3-butadiena) sehingga diklasifikasikan sebagai kopolimer (Buku Siswa hlm. 154–155, 160; BG hlm. 139, 151–152).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "154-155, 160",
+          "section": "Bab IV, Subbab C: Jenis-jenis Polimer (Polisiloksan Gbr 4.7) & E (SBR)"
+        },
+        "teacher_guide": {
+          "pages": "139, 151-152",
+          "section": "Panduan Bab IV Subbab C: Klasifikasi Polimer (Alam, Sintetik, Semisintetik, Kopolimer)"
+        }
+      },
+      "provenance": "Direct source atas klasifikasi multi-kriteria Subbab C BS (hlm. 154–155) dan BG hlm. 151 agar siswa memahami keberadaan polimer anorganik maupun semisintetik di samping homopolimer/kopolimer.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 (KIM12-C04-A): Mengklasifikasikan polimer berdasarkan atom penyusun, sumber asal, dan keragaman monomer",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 154-155 (Gbr 4.7), 160",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139, 151-152"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menyatukan tiga dimensi klasifikasi Bab IV Subbab C yang kerap menyisakan miskonsepsi (BG hlm. 151: mengira semua polimer organik dan buatan manusia)."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-B-4201",
+      "phase3_id": "KIM12-C04-M14-Q01",
+      "primary_competency": "KIM12-C04-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/arsitektur-rantai-polimer.svg",
+        "alt": "Tiga panel perbandingan arsitektur rantai: Polimer I (Linier, contoh HDPE polietilena) menunjukkan 5 rantai lurus tersusun rapat dengan gaya antarmolekul kuat; Polimer II (Bercabang, contoh LDPE polietilena) menunjukkan rantai dengan cabang samping yang membuat jarak antarrantai renggang dan gaya antarmolekul lebih lemah; Polimer III (Ikatan Silang, contoh Bakelit/Melamin) menunjukkan rantai dihubungkan ikatan kovalen silang 3D kaku dan tidak meleleh.",
+        "caption": "Perbandingan arsitektur rantai Polimer I (linier), Polimer II (bercabang), dan Polimer III (ikatan silang)."
+      },
+      "question": "Perhatikan diagram arsitektur rantai Polimer I (HDPE), Polimer II (LDPE), dan Polimer III (Bakelit) pada gambar. Meskipun HDPE dan LDPE tersusun dari monomer sama (etena, membentuk polietilena), HDPE memiliki massa jenis, kekakuan, dan titik leleh lebih tinggi dibandingkan LDPE. Penjelasan struktural yang paling tepat untuk perbedaan sifat tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "LDPE merupakan polimer polipropilena sehingga massa atom penyusunnya lebih ringan daripada HDPE yang berasal dari stirena."
+        },
+        {
+          "id": "B",
+          "text": "Rantai Polimer I pada HDPE memiliki ikatan kovalen silang antarrantai persis seperti Polimer III, sedangkan LDPE tidak memiliki ikatan kovalen sama sekali."
+        },
+        {
+          "id": "C",
+          "text": "Percabangan pada LDPE justru memperkuat daya tarik London antar-rantai sehingga LDPE menjadi jauh lebih lentur dan bertitik leleh rendah."
+        },
+        {
+          "id": "D",
+          "text": "Rantai linier tanpa cabang panjang pada HDPE (Polimer I) memungkinkan rantai-rantai polietilena tersusun lebih rapat sehingga gaya tarik antarmolekul lebih kuat dibandingkan rantai bercabang Polimer II (LDPE) yang susunannya renggang."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Baik HDPE maupun LDPE sama-sama merupakan polimer polietilena (bermonomer etena, bukan polipropilena—mematuhi koreksi Erratum E-06 atas salah tulis BG hlm. 152). Perbedaan sifatnya bersumber dari arsitektur rantai: Polimer I (HDPE) berantai lurus/linier sehingga dapat tersusun rapat (kerapatan/kristalinitas tinggi) dan menghasilkan gaya dispersi London total antarrantai yang jauh lebih kuat daripada Polimer II (LDPE) yang memiliki cabang samping penghalang kerapatan. Sementara itu, ikatan kovalen silang antarrantai hanya dimiliki Polimer III (termoset), bukan HDPE (Buku Siswa hlm. 155–156 Gbr 4.9 & Ayo Berpikir Kritis; BG hlm. 151, 154).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "155-156",
+          "section": "Bab IV, Subbab D: Hubungan Struktur dan Sifat Polimer (Gbr 4.9 & Ayo Berpikir Kritis)"
+        },
+        "teacher_guide": {
+          "pages": "139, 151-154",
+          "section": "Panduan Bab IV Subbab C–D (memperbaiki salah sebut polipropilena menjadi polietilena sesuai Erratum E-06)"
+        }
+      },
+      "provenance": "Direct source framework memakai SVG perbandingan 3 arsitektur rantai untuk menarget miskonsepsi BG hlm. 151 (percabangan meningkatkan sifat mekanik) serta menegakkan koreksi Erratum E-06.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.02 & TP 4.04 (KIM12-C04-B): Menganalisis pengaruh arsitektur rantai linier, bercabang, dan ikatan silang terhadap sifat fisik polietilena",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 155-156 (Gbr 4.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139, 151-154 (koreksi Erratum E-06 atas BG hlm. 152)"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Tiga panel SVG membedakan tegas gaya antarmolekul nonkovalen HDPE/LDPE dari ikatan kovalen silang termoset, dengan penegasan monomer etena = polietilena."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-B-4202",
+      "phase3_id": "KIM12-C04-M14-Q02",
+      "primary_competency": "KIM12-C04-B",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Pabrik komponen listrik memilih resin termoset (seperti bakelit/melamin) untuk rumah sakelar bertegangan tinggi, sedangkan pabrik botol menggunakan polietilena atau PET sebagai polimer termoplastik. Alasan kimia paling tepat di balik pemilihan perilaku termal kedua golongan polimer tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polimer termoplastik dapat melunak dan dicetak ulang ketika dipanaskan karena rantai-rantainya hanya terikat gaya antarmolekul lemah, sedangkan polimer termoset memiliki jaringan ikatan kovalen silang 3D yang kuat sehingga bentuknya tetap kaku (tidak meleleh, justru terurai bila dipanaskan berlebih) dan sulit didaur ulang lewat peleburan."
+        },
+        {
+          "id": "B",
+          "text": "Polimer termoset lebih mudah dilelehkan pada suhu rendah karena memiliki percabangan panjang seperti LDPE, sedangkan termoplastik mengeras permanen saat dipanaskan."
+        },
+        {
+          "id": "C",
+          "text": "Termoplastik maupun termoset sama-sama tersusun dari rantai elastomer elastis yang kembali ke bentuk awal tanpa membutuhkan gaya antarmolekul."
+        },
+        {
+          "id": "D",
+          "text": "Polimer termoset tidak memiliki ikatan kovalen di sepanjang rantai utamanya sehingga tahan terhadap arus listrik maupun panas tinggi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Polimer termoplastik (misalnya PE, PP, PS, PVC, PET) tersusun atas rantai linier atau bercabang yang hanya ditarik satu sama lain oleh gaya antarmolekul nonkovalen (London/dipol); pemanasan mengatasi gaya lemah ini sehingga plastik melunak dan dapat dicetak ulang (didaur ulang mekanis). Sebaliknya, polimer termoset (seperti bakelit, melamin, resin epoksi) memiliki ikatan kovalen silang yang menghubungkan antarrantai membentuk jaringan 3D kaku: pemanasan tidak melelehkannya menjadi cairan yang bisa dicetak ulang, melainkan akan menguraikan/menghanguskannya pada suhu sangat tinggi (Buku Siswa hlm. 155–157; BG hlm. 151, 154).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "155-157",
+          "section": "Bab IV, Subbab D–E: Polimer Termoplastik, Termoset, dan Elastomer"
+        },
+        "teacher_guide": {
+          "pages": "139-140, 151-154",
+          "section": "Panduan Bab IV Subbab C–D: Sifat Termal Polimer"
+        }
+      },
+      "provenance": "Direct source atas konsep termoplastik vs termoset pada BS hlm. 155–157, dikaitkan langsung dengan aplikasi nyata isolasi sakelar listrik dan kemasan botol.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.02 & TP 4.04 (KIM12-C04-B): Membedakan sifat termal serta struktur ikatan polimer termoplastik dan termoset",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 155-157",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 139-140, 151-154"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menarget kekeliruan antara gaya antarmolekul termoplastik vs ikatan kovalen silang termoset serta tertukarnya elastomer."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-B-4203",
+      "phase3_id": "KIM12-C04-M14-Q03",
+      "primary_competency": "KIM12-C04-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Seorang siswa mengaudit empat jenis wadah berbahan polimer sintetik berdasarkan kode resin (1–7) dan komposisi kimianya:\n(1) Kode 1 (PET / poliester): botol air mineral sekali pakai.\n(2) Kode 3 (PVC / polivinil klorida): pipa saluran air konstruksi.\n(3) Kode 5 (PP / polipropilena): kotak makan tahan hangat.\n(4) Kode 6 (PS / polistirena): wadah busa minuman sekali pakai.\nPernyataan penerapan dan alasan kimia yang paling tepat terkait kelompok plastik tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Botol Kode 1 (PET) disintesis lewat polimerisasi adisi etena murni sehingga paling aman direbus berulang kali di suhu 100 °C untuk sterilisasi."
+        },
+        {
+          "id": "B",
+          "text": "Kotak Kode 5 (PP) dan pipa Kode 3 (PVC) merupakan polimer dengan atom fluor seluruhnya yang sangat stabil bila dibakar di ruang terbuka."
+        },
+        {
+          "id": "C",
+          "text": "Pipa Kode 3 (PVC) dibuat dari monomer vinil klorida (CH₂=CHCl) yang mengandung atom klor sehingga pembakaran sembarangan berisiko melepas gas HCl beracun; adapun wadah Kode 5 (PP) relatif lebih tahan panas dibanding Kode 1 (PET) atau Kode 6 (PS) untuk kotak makan."
+        },
+        {
+          "id": "D",
+          "text": "Kode 6 (PS) merupakan polimer termoset berikatan silang kuat sehingga tidak akan melunak bila terkena minyak atau suhu tinggi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "PVC (kode 3, polivinil klorida) disintesis dari monomer vinil klorida (CH₂=CHCl); adanya atom klor pada rantai samping menyebabkan pembakaran terbuka limbah PVC berisiko melepaskan gas hidrogen klorida (HCl) yang korosif dan senyawa organik terklorinasi toksik (BS hlm. 159, 166). Kotak makanan bertanda kode 5 (PP, polipropilena) memiliki titik pelunakan lebih tinggi dibanding PET (kode 1, plastik poliester kondensasi untuk kemasan sekali pakai) dan PS (kode 6, termoplastik polistirena). Opsi A keliru karena PET bukan polimer adisi etena dan tidak dianjurkan dipanaskan berulang; opsi B keliru karena beratom fluor adalah PTFE (Teflon); opsi D keliru karena PS bersifat termoplastik (Buku Siswa hlm. 158–163, Gbr 4.10–4.15; hlm. 166).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "158-163, 166",
+          "section": "Bab IV, Subbab E.1–E.2: Contoh Plastik, Kode Identifikasi Resin (Gbr 4.15), & Risiko Halogen"
+        },
+        "teacher_guide": {
+          "pages": "140-141, 152-156",
+          "section": "Panduan Bab IV Subbab D: Jenis Plastik dan Arti Label Kode Daur Ulang"
+        }
+      },
+      "provenance": "Source-based application menghubungkan komposisi kimia monomer PVC, PET, PP, PS, kode plastik 1–7, serta bahaya pembakaran plastik berhalogen pada BS hlm. 166.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 & TP 4.05 (KIM12-C04-B): Menghubungkan jenis plastik, kode daur ulang, kelayakan penggunaan, dan risiko kimia limbahnya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 158-163 (Gbr 4.10–4.15), 166",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 140-141, 152-156"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario audit 4 kode plastik dirancang orisinal untuk menguji literasi kimia konsumen (PP vs PET/PS/PVC) dan mencegah miskonsepsi pembakaran plastik ber-Cl."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-B-4204",
+      "phase3_id": "KIM12-C04-M14-Q04",
+      "primary_competency": "KIM12-C04-B",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "evaluate",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Pemerintah kota berencana mengganti seluruh kantong belanja plastik konvensional dengan campuran plastik biodegradable (berbasis pati) dan photodegradable, namun seluruh sampah tetap ditimbun rapat jauh di bawah lapisan tanah tempat pembuangan akhir (TPA) tanpa pemilahan. Evaluasi paling tepat terhadap efektivitas kebijakan tersebut ditinjau dari mekanisme degradasi polimernya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kebijakan otomatis mengurai seluruh plastik dalam 1–2 minggu di kedalaman tanah karena plastik pati terhidrolisis sempurna tanpa bantuan mikroorganisme maupun oksigen."
+        },
+        {
+          "id": "B",
+          "text": "Kebijakan tidak langsung menyelesaikan masalah penumpukan sampah plastik karena penimbunan dalam TPA memutus akses oksigen bagi mikroorganisme pengurai (menghambat biodegradasi aerob sempurna) dan menghalangi cahaya matahari (menghentikan fotodegradasi); pendekatan efektif tetap menuntut penerapan 3R serta area pengolahan terkelola yang cukup oksigen dan cahaya."
+        },
+        {
+          "id": "C",
+          "text": "Plastik photodegradable tetap terurai maksimal di dasar tumpukan sampah gelap karena energi panas tekanan tanah menggantikan fungsi panjang gelombang cahaya."
+        },
+        {
+          "id": "D",
+          "text": "Mengganti plastik konvensional dengan plastik biodegradable berbahan PVC berklor jauh lebih aman di TPA karena atom klor mempercepat kerja enzim tanah."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sesuai pembahasan degradasi plastik (BS hlm. 163–166), plastik biodegradable (berbasis polimer alam seperti pati singkong/tepung jagung) idealnya terurai oleh mikroorganisme menjadi CO₂, H₂O, dan biomassa apabila tersedia oksigen serta kelembapan yang sesuai, sedangkan plastik photodegradable memerlukan paparan cahaya pada panjang gelombang tertentu untuk terdisintegrasi. Jika sampah tetap ditimbun jauh di dalam gunungan TPA yang minim oksigen dan gelap total, kedua mekanisme degradasi tersebut terhambat. Selain itu, polimer yang mengandung atom halogen (seperti Cl atau F) berpotensi menimbulkan masalah pencemaran tambahan saat terurai. Oleh karena itu, solusi pengelolaan limbah menuntut strategi 3R (reduce, reuse, recycle) serta desain pengolahan TPA yang memadai, bukan sekadar mengganti jenis kantong plastik secara buta (Buku Siswa hlm. 163–166; BG hlm. 141, 155–156).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 10,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "163-166",
+          "section": "Bab IV, Subbab E.2: Degradasi Plastik & Analisis Pengelolaan Sampah"
+        },
+        "teacher_guide": {
+          "pages": "141, 155-156",
+          "section": "Panduan Bab IV Subbab D: Dampak Pemakaian Plastik dan Optimalisasi Degradasi"
+        }
+      },
+      "provenance": "Source-based application mengukur keterampilan evaluasi (C5) atas skenario kebijakan pengelolaan sampah TPA menggunakan pertimbangan kondisi aerob/cahaya dan strategi 3R pada BS hlm. 163–166.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.05 (KIM12-C04-B): Mengevaluasi risiko, manfaat, dan efektivitas plastik biodegradable/photodegradable dalam sistem pengelolaan limbah",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 163-166",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 141, 155-156"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Skenario kebijakan TPA kota dirancang orisinal berdasar masalah penimbunan tertutup pada BS hlm. 166 agar siswa melakukan evaluasi menyeluruh kondisi reaksi lingkungan dan prinsip 3R."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-C-4301",
+      "phase3_id": "KIM12-C04-M15-Q01",
+      "primary_competency": "KIM12-C04-C",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Dalam organisme hidup terdapat empat golongan biomolekul utama: karbohidrat kompleks (seperti pati dan selulosa), protein, asam nukleat (DNA/RNA), dan lemak (lipida). Namun demikian, ilmu kimia menegaskan bahwa lemak/lipida tidak digolongkan sebagai polimer sejati. Alasan struktural paling tepat yang menjelaskan hal tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lemak terbentuk hanya dari unsur karbon dan hidrogen tanpa atom oksigen, sedangkan polimer alam wajib mengandung unsur nitrogen."
+        },
+        {
+          "id": "B",
+          "text": "Lemak selalu berwujud cair pada suhu tubuh sedangkan seluruh polimer alam berbentuk padatan kristal."
+        },
+        {
+          "id": "C",
+          "text": "Molekul lemak (trigliserida) tersusun hanya dari gabungan terbatas satu molekul gliserol dengan tiga molekul asam lemak berikatan ester, bukan dari pengulangan panjang puluhan hingga ribuan unit monomer yang berikatan berantai seperti glukosa pada pati atau asam amino pada protein."
+        },
+        {
+          "id": "D",
+          "text": "Lemak tidak dapat dihasilkan melalui reaksi kondensasi dalam tubuh organisme hidup karena selalu dipecah menjadi monomer etena."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Walaupun lemak (lipida) merupakan biomolekul penting dalam metabolisme tubuh, trigliserida bukanlah polimer sejati karena molekulnya berukuran relatif terbatas—hanya terbentuk dari kondensasi satu molekul gliserol dengan tiga rantai asam lemak (bukan rantai panjang berulang dari puluhan hingga ribuan unit monomer). Sebaliknya, selulosa/pati tersusun atas rantai panjang pengulangan monomer monosakarida (glukosa), protein tersusun atas rantai panjang asam amino, dan DNA/RNA tersusun atas untaian panjang nukleotida (Buku Siswa hlm. 167; BG hlm. 156 miskonsepsi biopolimer).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "167",
+          "section": "Bab IV, Subbab F–G: Polimer Alam dan Biopolimer Organik (Status Non-Polimer Lipida)"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156",
+          "section": "Panduan Bab IV Subbab E–F: Identifikasi Polimer Alam vs Makromolekul Lain"
+        }
+      },
+      "provenance": "Direct source atas penegasan BS hlm. 167 (\"lemak tidak termasuk golongan polimer\") dan miskonsepsi BG hlm. 156 agar siswa membedakan polimer sejati dari biomolekul non-polimer.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 & TP 4.06 (KIM12-C04-C): Memilah biopolimer sejati (karbohidrat, protein, asam nukleat) dari makromolekul biologis non-polimer (lipida)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 167",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menyusun butir konseptual berdasar batasan definisi monomer berulang pada BS hlm. 167 tanpa menuntut materi pengayaan uji laboratorium."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-C-4302",
+      "phase3_id": "KIM12-C04-M15-Q02",
+      "primary_competency": "KIM12-C04-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "descriptive_text"
+      },
+      "question": "Pati (amilosa pada umbi-umbian) dan selulosa (penyusun dinding sel kayu/katun) sama-sama merupakan polisakarida yang disusun oleh ribuan monomer glukosa melalui ikatan glikosidik. Akan tetapi, manusia mampu mencerna pati menjadi glukosa sebagai sumber energi, sedangkan selulosa tidak dapat dicerna manusia dan tidak larut dalam air. Analisis perbedaan struktur molekuler yang menyebabkan hal tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pati tersusun atas monomer fruktosa yang manis sehingga larut air, sedangkan selulosa tersusun atas monomer asam amino berkekuatan tinggi."
+        },
+        {
+          "id": "B",
+          "text": "Monomer penyusun selulosa terhubung oleh ikatan kovalen silang logam berat, sedangkan pati hanya terikat interaksi London lemah tanpa ikatan kovalen."
+        },
+        {
+          "id": "C",
+          "text": "Pati dan selulosa memiliki ikatan α-glikosidik yang sama persis, namun selulosa tidak dapat dicerna hanya karena ukuran rantai selulosa selalu lebih pendek dari pati."
+        },
+        {
+          "id": "D",
+          "text": "Pati memiliki ikatan 1,4-α-glikosidik sehingga rantainya membentuk konformasi melengkung/heliks yang mudah diakses enzim amilase dan larut dalam air hangat, sedangkan selulosa memiliki ikatan 1,4-β-glikosidik yang membentuk rantai lurus kaku berkristalinitas tinggi serta tidak dikenali enzim pencernaan manusia."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Baik pati maupun selulosa sama-sama merupakan homopolimer glukosa yang berikatan eter/glikosidik (terbentuk melalui reaksi kondensasi pelepasan air, yang dalam pencernaan dihidrolisis kembali). Perbedaan kuncinya terletak pada orientasi ruang ikatan glikosidiknya: pati/amilosa menggunakan ikatan 1,4-α-glikosidik yang mengarahkan rantai menjadi melengkung/heliks sehingga lebih mudah larut air hangat dan tepat dikenali oleh enzim amilase manusia; sebaliknya, selulosa menggunakan ikatan 1,4-β-glikosidik yang menghasilkan rantai lurus berikatan hidrogen antarrantai sangat rapat dan kristalin (serat dinding sel tanaman), sehingga tidak larut air maupun tidak dapat dihidrolisis oleh enzim pencernaan manusia (Buku Siswa hlm. 167–170 Ayo Berpikir Kritis; BG Tabel Pati vs Selulosa hlm. 168).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "167-170",
+          "section": "Bab IV, Subbab F & G.1: Selulosa, Pati, Ikatan Glikosidik, & Ayo Berpikir Kritis"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156, 168",
+          "section": "Panduan Bab IV Subbab E–F: Tabel Perbandingan Struktur & Sifat Pati vs Selulosa"
+        }
+      },
+      "provenance": "Direct source integration memadukan BS hlm. 167–170 (Ayo Berpikir Kritis) dan tabel referensi guru BG hlm. 168 tentang ikatan 1,4-α-glikosidik vs 1,4-β-glikosidik tanpa bergantung pada uji pengayaan lab.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Menganalisis hubungan jenis ikatan glikosidik terhadap sifat fisik dan fungsi biologis pati vs selulosa",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 167-170 (Gbr 4.17–4.20)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156, 168"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Mengukur konsep hubungan struktur-fungsi karbohidrat pada Ayo Berpikir Kritis BS hlm. 170 dalam format pilihan ganda deduktif (bukan hafalan definisi gula)."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-C-4303",
+      "phase3_id": "KIM12-C04-M15-Q03",
+      "primary_competency": "KIM12-C04-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/fragmen-biopolimer.svg",
+        "alt": "Fragmen I di panel kiri menampilkan dipeptida H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH dengan kotak putus-putus berlabel Ikatan X mengelilingi gugus –C(=O)–NH– penghubung antara dua residu asam amino. Panel kanan (Fragmen II) menampilkan unit monomer nukleotida DNA.",
+        "caption": "Fragmen I dipeptida protein (kiri) dan Fragmen II monomer asam nukleat (kanan)."
+      },
+      "question": "Perhatikan Fragmen I pada gambar yang terbentuk dari penggabungan dua monomer asam amino. Identitas Ikatan X yang terbentuk serta dampak kimia yang paling tepat apabila rantai panjang protein dari fragmen sejenis mengalami denaturasi akibat pemanasan tinggi atau perubahan pH ekstrem adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikatan X adalah ikatan peptida (–C(=O)–NH–); denaturasi hanya merusak struktur sekunder/tersier protein dengan memutus interaksi antarrantai lemah tanpa memutus Ikatan X pada struktur primer."
+        },
+        {
+          "id": "B",
+          "text": "Ikatan X adalah ikatan glikosidik (–C–O–C–); denaturasi bekerja dengan memutus semua Ikatan X menjadi asam amino bebas."
+        },
+        {
+          "id": "C",
+          "text": "Ikatan X adalah ikatan ester (–COO–); denaturasi mengubah seluruh residu asam amino menjadi monomer monosakarida."
+        },
+        {
+          "id": "D",
+          "text": "Ikatan X adalah ikatan hidrogen antarbasa; pemanasan justru memperkuat lipatan aktif enzim sehingga laju katalisis meningkat tak terbatas."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Setiap asam amino memiliki gugus amina (–NH₂) dan gugus asam karboksilat (–COOH). Kondensasi gugus –COOH dari asam amino pertama dengan gugus –NH₂ dari asam amino kedua melepaskan molekul H₂O dan membentuk ikatan amida yang dalam protein dikenal sebagai ikatan peptida (–C(=O)–NH–, ditunjukkan sebagai Ikatan X pada Fragmen I). Urutan asam amino yang terhubung oleh ikatan peptida membentuk struktur primer. Saat protein mengalami denaturasi akibat panas atau perubahan pH ekstrem, yang rusak adalah lipatan struktur tiga dimensi (sekunder, tersier, dan kuarterner) karena terputusnya interaksi nonkovalen lemah (seperti ikatan hidrogen dan interaksi hidrofobik) sehingga fungsi biologis enzim/protein hilang—sementara ikatan peptida kovalen pada struktur primer tetap utuh (Buku Siswa hlm. 171–173, Gbr 4.21; BG hlm. 142–143).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "171-173",
+          "section": "Bab IV, Subbab G.2: Asam Amino dan Protein (Gbr 4.21)"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156",
+          "section": "Panduan Bab IV Subbab F: Ikatan Peptida dan Denaturasi Protein"
+        }
+      },
+      "provenance": "Source-based application memakai dipeptida glisilalanina orisinal pada Fragmen I SVG (bukan glisin tunggal di Soal Esai BS hlm. 189) untuk menguji identifikasi ikatan peptida sekaligus konsep denaturasi.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Mengidentifikasi ikatan peptida dan menganalisis pengaruh denaturasi terhadap struktur protein",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 171-173 (Gbr 4.21)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Dipeptida glisin-alanin (H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH) pada Fragmen I dibuat orisinal untuk membedakan ikatan peptida kovalen (struktur primer) dari interaksi lemah yang putus saat denaturasi."
+      }
+    },
+    {
+      "question_id": "KIM12-C04-C-4304",
+      "phase3_id": "KIM12-C04-M15-Q04",
+      "primary_competency": "KIM12-C04-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/fragmen-biopolimer.svg",
+        "alt": "Fragmen II di panel kanan menampilkan monomer nukleotida yang tersusun atas tiga komponen: (1) gugus fosfat PO₄³⁻, (2) gula pentosa 5-karbon deoksiribosa [2′-H], dan (3) basa nitrogen Timin (T). Fragmen I di panel kiri menampilkan dipeptida protein.",
+        "caption": "Fragmen I dipeptida protein (kiri) dan Fragmen II monomer asam nukleat (kanan)."
+      },
+      "question": "Perhatikan Fragmen II pada gambar yang merupakan satu unit monomer penyusun asam nukleat dengan komponen berlabel (1), (2), dan (3). Nama unit monomer beserta kesimpulan yang paling tepat mengenai jenis biopolimer dan susunan basa nitrogennya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monomer adalah asam amino; komponen (2) selalu berikatan dengan atom nitrogen membentuk ikatan peptida pada DNA."
+        },
+        {
+          "id": "B",
+          "text": "Monomer adalah nukleotida (terdiri atas fosfat, gula pentosa, dan basa nitrogen); karena komponen (2) berupa deoksiribosa dan komponen (3) berupa timin (T), monomer ini menyusun DNA yang memiliki himpunan basa nitrogen A, T, G, dan C (sedangkan RNA menggunakan gula ribosa dan basa urasil U sebagai pengganti timin)."
+        },
+        {
+          "id": "C",
+          "text": "Monomer adalah nukleotida penyusun RNA karena mengandung gugus fosfat dan basa timin (T) yang membentuk kodon ribosom dengan urasil."
+        },
+        {
+          "id": "D",
+          "text": "Monomer adalah monosakarida heksosa; basa nitrogen timin hanya ditemukan sebagai cadangan energi pada polisakarida pati."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Unit monomer asam nukleat disebut nukleotida, tersusun atas tiga bagian utama: (1) gugus fosfat (PO₄³⁻), (2) gula berkarbon 5 (pentosa), dan (3) basa nitrogen. Pada Fragmen II, gula pentosanya adalah deoksiribosa (2′-deoksiribosa) dan basa nitrogennya adalah timin (T); kedua ciri ini secara khas dimiliki oleh DNA (asam deoksiribonukleat), yang himpunan empat basa nitrogennya terdiri atas adenin (A), timin (T), guanin (G), dan sitosin (C). Sebaliknya, RNA tersusun atas gula ribosa dengan basa nitrogen A, urasil (U), G, dan C (urasil menggantikan timin, bukan tercampur di rantai monomer DNA sebagaimana pagar Erratum E-20 atas BS hlm. 175) (Buku Siswa hlm. 174–175, Gbr 4.22; BG hlm. 143).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "174-175",
+          "section": "Bab IV, Subbab G.3: Asam Nukleat — DNA & RNA (Gbr 4.22; koreksi E-20)"
+        },
+        "teacher_guide": {
+          "pages": "142-143",
+          "section": "Panduan Bab IV Subbab F: Asam Nukleat"
+        }
+      },
+      "provenance": "Source-based application atas struktur nukleotida BS hlm. 174–175 dengan penegakan koreksi Erratum E-20 (pemisahan tegas gula & basa DNA vs RNA).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Menganalisis komponen nukleotida serta membedakan ciri struktural DNA dan RNA",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 174-175 (Gbr 4.22; dengan koreksi batas DNA vs RNA Erratum E-20)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Diagram nukleotida DNA pada Fragmen II SVG dan opsi B–C dirancang khusus mencegah pencampuran basa Urasil RNA ke dalam struktur DNA (Erratum E-20)."
+      }
+    }
+  ]
+}

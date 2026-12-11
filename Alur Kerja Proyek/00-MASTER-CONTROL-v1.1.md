@@ -751,3 +751,69 @@ Berdasarkan hasil produksi, penyelarasan kognitif, revisi terarah, dan pengujian
   2. Standar Pondasi Baru: `Alur Kerja Proyek/00-PONDASI-BARU-LINTAS-MATA-PELAJARAN.md`
   3. Master Source Map Bab 3: `phase-3/world-5-fisika-chapter-3-master-source-map-v1.1.md`
   4. Master Source Map Bab 4: `phase-3/world-5-fisika-chapter-4-master-source-map-v1.1.md`
+
+## 35. Penutupan Bank Soal Kimia Sub-Batch 1B (Misi 07–09, Bab II: Elektrokimia) (2026-12-09)
+Berdasarkan hasil produksi, review akademis independen, revisi minor terkendali atas `M09-Q03` dan `M09-Q05`, serta validasi sinkronisasi Phase 3–Phase 4 berdasar Pondasi Baru Lintas Mata Pelajaran v1.1 (`00-PONDASI-BARU-LINTAS-MATA-PELAJARAN.md`), bank soal **Kimia Kelas XII Sub-Batch 1B** secara resmi dinyatakan selesai dan ditutup:
+- **Status Milestone:** CLOSED — `14/14 PASS` 🟢 (2026-12-09; Project Log 114). *(Catatan keterkaitan Batch 1: Sub-Batch 1A Bab I `M01–M06` berisi 26 butir soal telah berstatus `26/26 PASS` pada Log 113 & laporan revisi `KIM12-C01-targeted-revision-v1.1.md`).*
+- **Rincian Inventaris Resmi Sub-Batch 1B (`KIM12-C02`):**
+  1. *Misi & TP Terliput:* 3 misi battle (`KIM12-C02-M07` s.d. `M09`), total **14 butir soal objektif** yang meliput penuh **6/6 TP Bab II** (`TP 2.01–2.06`) bersama paket kinerja Non-Battle `KIM12-NB-04` dan `KIM12-NB-05` (`KIM12-C02-non-battle-assessments-v1.1.md`).
+  2. *Distribusi Bloom & Kesulitan Final:* `C2` (`understand`) = 2, `C3` (`apply`) = 4, `C4` (`analyze`) = 7, `C5` (`evaluate`) = 1 (`M09-Q03`); tingkat kesulitan `easy = 4, medium = 6, hard = 4`; kunci seimbang `A:4, B:4, C:3, D:3`.
+  3. *Revisi Minor Terkendali:* `M09-Q03` memperjelas asumsi larutan netral, ketergantungan potensial reduksi air pada pH (`−0,414 V` pada pH 7 vs `−0,83 V` pada pH 14 standar `Tabel 2.2`), serta pengabaian faktor kinetik/*overpotensial*; `M09-Q05` mempertegas pertukaran peran fungsional anode dan katode antara *discharge* dan *charge* baterai Li-ion sementara identitas material `Grafit (−)` dan `Oksida (+)` tetap. Kedua kunci (`D` dan `B`) tetap dipertahankan.
+  4. *Kepatuhan Batas Ilmiah & Errata:* Bebas mutlak dari perhitungan Hukum Faraday kuantitatif (`NOT_IN_SCOPE`); mematuhi seluruh pagar errata (`E-03`, `E-13` catu daya DC & elektrode inert, `E-14`, `E-16`).
+- **Integritas Arsitektur Base-Plus-Overlay v1.1 & Media:**
+  - 9 berkas Phase 3 (`world-6-kimia-chapter-2-misi-{7,8,9}-{canonical-v1.0,v1.1-revisions,canonical-v1.1}.json`) dengan baseline `v1.0` tetap terkunci *immutable* dan seluruh 12 butir `PASS` awal utuh tidak berubah.
+  - 1 berkas Phase 4 Pool: `phase-4-pools/kimia/pool-kimia-KIM12-C02.json` (`14` soal) sinkron 100% dan lulus validator `qa_kimia_sb1b.js` (`0 errors, 0 warnings`).
+  - 3 berkas aset visual SVG (`prototype/assets/kimia/ch2/submikroskopik-elektrolit.svg`, `skema-sel-elektrokimia.svg`, `skema-baterai-li-ion.svg`) berstatus `PASS`.
+- **Integritas Repositori & Langkah Berikutnya:**
+  - Tidak ada perubahan runtime/renderer maupun tiga berkas laporan terlindungi di `missions/`.
+  - Tidak ada staging (`git add`), commit lokal, atau push remote yang dijalankan; menunggu instruksi pengguna sebelum memulai **Sub-Batch 2A (Bab III: `M10–M12`)**.
+- **Tautan Otoritatif:**
+  1. Log Produksi & Penutupan: `Alur Kerja Proyek/PROJECT LOG/114-Kimia-Sub-Batch-1B-Production.md`
+  2. Review Akademis Independen: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C02-academic-review-v1.1.md`
+  3. Catatan Revisi Terarah: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C02-targeted-revision-v1.1.md`
+  4. Master Source Map Bab II: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C02-master-source-map.md`
+
+## 36. Penutupan Bank Soal Kimia Sub-Batch 2A (Misi 10–12, Bab III: Gugus Fungsi dalam Senyawa Karbon) (2026-12-09)
+Berdasarkan hasil produksi, pemeriksaan akademis independen (`KIM12-C03-academic-review-v1.1.md`), serta verifikasi integritas Phase 3–Phase 4 berdasar Pondasi Baru Lintas Mata Pelajaran v1.1 (`00-PONDASI-BARU-LINTAS-MATA-PELAJARAN.md`), bank soal **Kimia Kelas XII Sub-Batch 2A** secara resmi dinyatakan selesai dan ditutup:
+- **Status Milestone:** CLOSED — `14/14 PASS` 🟢 (`0 MINOR`, `0 REVISION_REQUIRED`, `0 HOLD`; 2026-12-09; Project Log 115).
+- **Rincian Inventaris Resmi Sub-Batch 2A (`KIM12-C03`):**
+  1. *Misi & TP Terliput:* 3 misi battle (`KIM12-C03-M10` s.d. `M12`), total **14 butir soal objektif** (`M10: 5`, `M11: 5`, `M12: 4`) yang meliput penuh **5/5 TP Bab III** (`TP 3.01–3.05`) dan seluruh **5/5 Subbab BS (`A–E`, hlm. `109–138`)**, termasuk jaminan eksplisit `Subbab E` pada `M12`, bersama paket kinerja Non-Battle aman `KIM12-NB-06` (`KIM12-C03-non-battle-assessments-v1.1.md`).
+  2. *Distribusi Bloom & Kesulitan Final:* `C2` (`understand`) = 4, `C3` (`apply`) = 5, `C4` (`analyze`) = 5; tingkat kesulitan `easy = 4, medium = 8, hard = 2`; kunci seimbang `A:4, B:3, C:4, D:3`.
+  3. *Kepatuhan Batas Akademis & Pagar Errata:* Isomer `M10` dibatasi pada isomer gugus fungsi/struktur sederhana (`M10-Q03`, tanpa stereoisomer); **Erratum E-04** ditegakkan pada `M11-Q04` (`PCC` $\to$ aldehida `3-metilbutanal`, bukan asam karboksilat); **Erratum E-18** ditegakkan pada `M12-Q04` ($\text{CO}+2\text{H}_2\to\text{CH}_3\text{OH}$ setara); label `E-17` dan penomoran `E-19` konsisten.
+- **Integritas Arsitektur Base-Plus-Overlay v1.1 & Media:**
+  - 9 berkas Phase 3 (`world-6-kimia-chapter-3-misi-{10,11,12}-{canonical-v1.0,v1.1-revisions,canonical-v1.1}.json`) dengan baseline `v1.0` utuh tidak berubah.
+  - 1 berkas Phase 4 Pool: `phase-4-pools/kimia/pool-kimia-KIM12-C03.json` (`14` soal) sinkron 100% (`errs=0`).
+  - 2 berkas aset visual SVG (`prototype/assets/kimia/ch3/struktur-gugus-fungsi-iupac.svg`, `skema-reaksi-gugus-fungsi.svg`) berstatus `PASS`; paket Non-Battle `KIM12-NB-06` berstatus `PASS`.
+- **Integritas Repositori & Kelanjutan:**
+  - Seluruh artefak Sub-Batch 1A (`26/26 PASS`), Sub-Batch 1B (`14/14 PASS`), runtime, dan tiga berkas laporan terlindungi di `missions/` tetap utuh.
+  - Tidak ada staging (`git add`), commit lokal, atau push remote yang dijalankan; dilanjutkan dengan produksi **Sub-Batch 2B (Bab IV: `M13–M15`)**.
+- **Tautan Otoritatif:**
+  1. Log Produksi & Penutupan: `Alur Kerja Proyek/PROJECT LOG/115-Kimia-Sub-Batch-2A-Production.md`
+  2. Review Akademis Independen: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C03-academic-review-v1.1.md`
+  3. Paket Non-Battle Bab III: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C03-non-battle-assessments-v1.1.md`
+  4. Master Source Map Bab III: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C03-master-source-map.md`
+
+## 37. Penutupan Bank Soal Kimia Sub-Batch 2B (Misi 13–15, Bab IV: Makromolekul Organik) & Rekapitulasi Kimia Kelas XII (2026-12-11)
+Berdasarkan persetujuan pengguna atas laporan pemeriksaan akademis independen (`KIM12-C04-academic-review-v1.1.md`) berdasar Pondasi Baru Lintas Mata Pelajaran v1.1 (`00-PONDASI-BARU-LINTAS-MATA-PELAJARAN.md`), bank soal **Kimia Kelas XII Sub-Batch 2B** secara resmi dinyatakan selesai dan ditutup:
+- **Status Milestone Sub-Batch 2B (`KIM12-C04`):** CLOSED — `13/13 PASS` 🟢 (`0 MINOR`, `0 REVISION_REQUIRED`, `0 HOLD`; 2026-12-11; Project Log 116).
+- **Rincian Inventaris Resmi Sub-Batch 2B (`KIM12-C04`):**
+  1. *Misi & TP Terliput:* 3 misi battle (`KIM12-C04-M13` s.d. `M15`), total **13 butir soal objektif** (`M13: 5`, `M14: 4`, `M15: 4`) yang mengukur penuh **6/6 TP Bab IV** (`TP 4.01–4.06`) dan **7/7 Subbab inti BS (`A–G`, hlm. `145–175`)** bersama paket kinerja Non-Battle `KIM12-NB-07` (`KIM12-C04-non-battle-assessments-v1.1.md`), dengan `Pengayaan 1–3` tetap di luar misi reguler sesuai keputusan alokasi.
+  2. *Distribusi Bloom & Kesulitan Terverifikasi:* `C2 = 4`, `C3 = 4`, `C4 = 4`, `C5 = 1`; tingkat kesulitan `easy = 4, medium = 8, hard = 1`; kunci seimbang `A:3, B:4, C:3, D:3`.
+  3. *Kepatuhan Batas Ilmiah & Pagar Errata:* **Erratum E-05** (`PTFE` beratom fluor `–[–CF₂–CF₂–]ₙ–` pada `M13-Q01` & SVG Panel A), **Erratum E-06** (`LDPE/HDPE` dinamai polietilena bukan polipropilena pada `M14-Q01` & SVG), dan **Erratum E-20** (lipida/lemak bukan polimer pada `M15-Q01`; pemisahan tegas **DNA** `A/T/G/C` deoksiribosa vs **RNA** `A/U/G/C` ribosa pada `M15-Q04` & SVG).
+- **Integritas Arsitektur Base-Plus-Overlay v1.1 & Media:**
+  - 9 berkas Phase 3 (`world-6-kimia-chapter-4-misi-{13,14,15}-{canonical-v1.0,v1.1-revisions,canonical-v1.1}.json`) dengan baseline `v1.0` utuh tidak berubah.
+  - 1 berkas Phase 4 Pool: `phase-4-pools/kimia/pool-kimia-KIM12-C04.json` (`13` soal) sinkron `13/13` (`errs=0`).
+  - 3 berkas aset visual SVG (`prototype/assets/kimia/ch4/monomer-unit-ulang-polimer.svg`, `arsitektur-rantai-polimer.svg`, `fragmen-biopolimer.svg`) dan paket Non-Battle `KIM12-NB-07` berstatus `PASS`.
+- **Status Konsisten Empat Sub-Batch Bank Soal Kimia Kelas XII (Total `67` Butir / `15` Misi / `31` TP):**
+  - **Sub-Batch 1A (`KIM12-C01`, Bab I `M01–M06`):** `26/26 PASS` — selesai pasca-revisi terarah (`pool-kimia-KIM12-C01.json`, Log `113`, `KIM12-C01-targeted-revision-v1.1.md`, rujukan Seksi `35`).
+  - **Sub-Batch 1B (`KIM12-C02`, Bab II `M07–M09`):** `CLOSED` — `14/14 PASS` (`pool-kimia-KIM12-C02.json`, Log `114`, Seksi `35`).
+  - **Sub-Batch 2A (`KIM12-C03`, Bab III `M10–M12`):** `CLOSED` — `14/14 PASS` (`pool-kimia-KIM12-C03.json`, Log `115`, Seksi `36`).
+  - **Sub-Batch 2B (`KIM12-C04`, Bab IV `M13–M15`):** `CLOSED` — `13/13 PASS` (`pool-kimia-KIM12-C04.json`, Log `116`, Seksi `37`).
+- **Integritas Repositori & Kondisi Berhenti:**
+  - Seluruh artefak produksi, laporan audit, runtime, dan tiga berkas terlindungi di `missions/*.json` tidak berubah akibat penutupan ini.
+  - Tidak ada staging (`git add`), commit, push, reset, restore, maupun clean; berhenti menunggu arahan pengguna sebelum memulai mata pelajaran Biologi atau sinkronisasi Git.
+- **Tautan Otoritatif:**
+  1. Log Produksi & Penutupan: `Alur Kerja Proyek/PROJECT LOG/116-Kimia-Sub-Batch-2B-Production.md`
+  2. Review Akademis Independen: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C04-academic-review-v1.1.md`
+  3. Paket Non-Battle Bab IV: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C04-non-battle-assessments-v1.1.md`
+  4. Master Source Map Bab IV: `Alur Kerja Proyek/02-BANK-SOAL/Kimia/KIM12-C04-master-source-map.md`

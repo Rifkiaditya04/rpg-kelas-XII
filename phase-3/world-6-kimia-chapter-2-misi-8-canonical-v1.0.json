@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-2-misi-8",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 2 Misi 8 (Sel Volta, Sel Elektrolisis Kualitatif, dan Perbandingan Sel) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C02",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C02-M08-Q01",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "easy",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kiri (Sel I) menampilkan sel Volta Mg-Ag lengkap dengan voltmeter V di atas, elektrode Mg (−) di larutan MgSO4 dengan keterangan massa susut, elektrode Ag (+) di larutan AgNO3 dengan endapan Ag, jembatan garam KNO3, serta panah elektron dari Mg ke Ag.",
+        "caption": "Rangkaian Sel I (Sel Volta Mg–Ag) dan Sel II (Sel Elektrolisis CuSO₄ menggunakan elektrode grafit)."
+      },
+      "question": "Perhatikan rangkaian Sel I (Sel Volta Mg–Ag) pada sisi kiri gambar. Logam Mg mengalami penurunan massa menjadi Mg²⁺(aq), sedangkan ion Ag⁺(aq) tereduksi melapisi elektrode Ag(s). Penulisan notasi sel standar dan arah aliran elektron pada rangkaian luar Sel I yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s); elektron mengalir melalui kawat penghantar dari anode Mg(−) menuju katode Ag(+)."
+        },
+        {
+          "id": "B",
+          "text": "Ag(s) | Ag⁺(aq) || Mg²⁺(aq) | Mg(s); elektron mengalir dari katode Ag(+) menuju anode Mg(−)."
+        },
+        {
+          "id": "C",
+          "text": "Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s); elektron mengalir melalui larutan jembatan garam KNO₃ dari Mg ke Ag."
+        },
+        {
+          "id": "D",
+          "text": "Mg²⁺(aq) | Mg(s) || Ag(s) | Ag⁺(aq); reaksi reduksi berlangsung di elektrode Mg karena bermuatan negatif."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dalam penulisan notasi sel Volta standar, setengah sel oksidasi (anode) ditulis di sebelah kiri tanda jembatan garam (||) dan setengah sel reduksi (katode) di sebelah kanan, dengan tanda (|) sebagai batas fasa padat–larutan: Mg(s) | Mg²⁺(aq) || Ag⁺(aq) | Ag(s). Karena Mg teroksidasi melepaskan elektron (Mg → Mg²⁺ + 2e⁻), elektron mengalir melalui kawat luar (bukan melalui larutan atau jembatan garam) dari kutub negatif Mg menuju kutub positif Ag (Buku Siswa hlm. 78–83).",
+      "source": {
+        "student_book": {
+          "pages": "78-83",
+          "section": "Bab II, Subbab C.1: Sel Volta dan Notasi Sel Standar"
+        },
+        "teacher_guide": {
+          "pages": "66-67, 85-89",
+          "section": "Panduan Bab II Subbab 2.3 (Sel Volta)"
+        }
+      },
+      "provenance": "Sel Mg–Ag dan diagram SVG dirancang mandiri menggunakan aturan notasi sel serta arah elektron Buku Siswa hlm. 80–81 tanpa menyalin sel Zn–Cu atau Ag–Cr buku teks.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menyusun notasi sel standar dan menentukan arah aliran elektron pada rancangan sel Volta",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 78-83",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66-67, 85-89"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Pasangan elektrode Mg–Ag dibuat orisinal dan menempatkan kesalahan umum elektron lewat jembatan garam (BG hlm. 85–86) sebagai distraktor C."
+      }
+    },
+    {
+      "id": "KIM12-C02-M08-Q02",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kiri (Sel I) memperlihatkan dua setengah sel Mg|MgSO4 dan Ag|AgNO3 yang dihubungkan tabung U jembatan garam KNO3 dengan arah migrasi anion NO3- menuju wadah Mg (anode) dan kation K+ menuju wadah Ag (katode).",
+        "caption": "Fungsi jembatan garam KNO₃ dan migrasi ion dalam menjaga kenetralan sel Volta Mg–Ag (Sel I)."
+      },
+      "question": "Masih mengacu pada rangkaian Sel I (Sel Volta Mg–Ag) pada gambar, bagaimanakah peran jembatan garam KNO₃ selama sel beroperasi dan apa yang terjadi jika jembatan garam tersebut diangkat dari kedua gelas kimia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tegangan voltmeter tetap terbaca konstan apabila kedua larutan masih berisi elektrolit, karena kawat logam atas sudah menutup rangkaian."
+        },
+        {
+          "id": "B",
+          "text": "Jembatan garam berfungsi menyalurkan elektron bebas dari AgNO₃ ke MgSO₄ agar kedua elektrode tetap netral."
+        },
+        {
+          "id": "C",
+          "text": "Saat sel bekerja, ion K⁺ bermigrasi menuju wadah anode MgSO₄ untuk berikatan dengan Mg²⁺, sementara NO₃⁻ menuju wadah katode AgNO₃."
+        },
+        {
+          "id": "D",
+          "text": "Jika jembatan garam diangkat, pembacaan tegangan turun menjadi nol karena penumpukan muatan positif Mg²⁺ di wadah anode dan berkurangnya Ag⁺ di wadah katode menghentikan aliran elektron; saat terpasang, NO₃⁻ masuk ke wadah anode dan K⁺ masuk ke wadah katode."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ketika Sel I beroperasi, oksidasi Mg menghasilkan kelebihan kation Mg²⁺ di wadah anode, sedangkan reduksi Ag⁺ meninggalkan kelebihan anion NO₃⁻ di wadah katode. Jembatan garam menutup rangkaian secara ionik dengan menyuplai anion penyeimbang (NO₃⁻) ke wadah anode dan kation (K⁺) ke wadah katode tanpa mencampurkan kedua larutan secara langsung. Jika jembatan garam diangkat, ketidakseimbangan muatan segera menghentikan aliran elektron dan tegangan voltmeter turun ke nol (Buku Siswa hlm. 81; BG hlm. 85–88).",
+      "source": {
+        "student_book": {
+          "pages": "81",
+          "section": "Bab II, Subbab C.1: Peran Jembatan Garam"
+        },
+        "teacher_guide": {
+          "pages": "66, 85-88",
+          "section": "Panduan Bab II Subbab 2.3 & Kunci Aktivitas 3"
+        }
+      },
+      "provenance": "Analisis gangguan sirkuit ionik jembatan garam pada sel Mg–Ag disusun mandiri merujuk penjelasan netralitas muatan dan kunci pengamatan BG hlm. 88.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menganalisis fungsi komponen jembatan garam dalam menjaga kelangsungan reaksi sel Volta",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 81",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 66, 85-88"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Skenario pencabutan jembatan garam pada sel orisinal Mg–Ag dengan KNO₃ menarget miskonsepsi bahwa elektron mengalir lewat jembatan garam atau larutan."
+      }
+    },
+    {
+      "id": "KIM12-C02-M08-Q03",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-B",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Manakah pernyataan perbandingan karakteristik antara sel Volta (sel Galvani) dan sel elektrolisis yang paling akurat secara kimia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada sel Volta oksidasi terjadi di anode, sedangkan pada sel elektrolisis oksidasi berpindah ke katode karena polaritas kutubnya berbalik."
+        },
+        {
+          "id": "B",
+          "text": "Pada kedua sel, oksidasi selalu terjadi di anode dan reduksi di katode; perbedaannya, pada sel Volta reaksi spontan mengubah energi kimia menjadi listrik (anode −, katode +), sedangkan pada sel elektrolisis sumber listrik luar memicu reaksi nonspontan (anode +, katode −) dan elektrodenya tidak harus berbahan logam sama."
+        },
+        {
+          "id": "C",
+          "text": "Sel elektrolisis wajib selalu menggunakan dua elektrode dari jenis logam yang sama persis dan wadah yang dipisahkan jembatan garam."
+        },
+        {
+          "id": "D",
+          "text": "Sel Volta memerlukan sumber arus searah (DC) agar reaksi redoks berjalan, sedangkan sel elektrolisis menghasilkan tegangan listrik secara spontan."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Berdasarkan definisi elektrokimia, anode selalu merupakan elektrode tempat terjadinya oksidasi dan katode selalu tempat terjadinya reduksi pada kedua jenis sel. Perbedaannya terletak pada kespontanan, konversi energi, dan tanda muatan kutub: sel Volta bersifat spontan (kimia → listrik; anode = −, katode = +), sedangkan sel elektrolisis bersifat nonspontan digerakkan catu daya DC luar (listrik → kimia; anode = +, katode = −). Sel elektrolisis umumnya memakai elektrode inert (seperti Pt atau grafit) maupun dua elektrode berbeda (Buku Siswa hlm. 86–87; koreksi overgeneralisasi Tabel 2.1).",
+      "source": {
+        "student_book": {
+          "pages": "84-87",
+          "section": "Bab II, Subbab C.3: Perbandingan Sel Volta dan Sel Elektrolisis"
+        },
+        "teacher_guide": {
+          "pages": "67-68, 90-93",
+          "section": "Panduan Bab II Subbab 2.3 & Miskonsepsi Tanda Kutub"
+        }
+      },
+      "provenance": "Pernyataan komparatif dua sel elektrokimia disusun mandiri dengan mematuhi pagar Erratum E-13 (menolak klaim elektrode elektrolisis wajib logam sama pada BS Tabel 2.1).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.04 (KIM12-C02-B): Membedakan karakteristik sel Galvani/Volta dan sel elektrolisis secara akurat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 84-87 (Tabel 2.1 dikoreksi dari overgeneralisasi elektrode logam sama)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67-68, 90-93"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Opsi C sengaja menguji kesadaran terhadap kesalahan umum/overgeneralisasi bahwa elektrolisis harus memakai dua logam sama, sedangkan B menekankan invarian oksidasi-anode/reduksi-katode."
+      }
+    },
+    {
+      "id": "KIM12-C02-M08-Q04",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch2/skema-sel-elektrokimia.svg",
+        "alt": "Panel kanan (Sel II) menampilkan satu gelas kimia berisi larutan CuSO4(aq) dan dua batang elektrode grafit inert terhubung sumber daya DC. Elektrode kiri terhubung ke kutub (+) bertuliskan Grafit (+) dikelilingi gelembung gas, sedangkan elektrode kanan terhubung ke kutub (−) bertuliskan Grafit (−) dilapisi endapan merah. Elektron mengalir keluar dari Grafit (+) melalui sumber DC menuju Grafit (−).",
+        "caption": "Rangkaian Sel II: Elektrolisis larutan CuSO₄(aq) menggunakan sepasang elektrode grafit (C) inert dengan catu daya DC."
+      },
+      "question": "Amati rangkaian Sel II (Elektrolisis larutan CuSO₄(aq) dengan elektrode grafit inert) pada sisi kanan gambar. Diketahui dalam larutan air, ion Cu²⁺ lebih mudah tereduksi dibandingkan molekul H₂O, sedangkan molekul H₂O lebih mudah teroksidasi dibandingkan anion SO₄²⁻. Pernyataan manakah yang tepat mengenai kutub, reaksi setengah sel, dan perubahan pada kedua elektrode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafit (−) berperan sebagai anode tempat ion Cu²⁺ mengalami reduksi menghasilkan endapan merah tembaga."
+        },
+        {
+          "id": "B",
+          "text": "Grafit (+) adalah anode tempat anion SO₄²⁻ mengalami oksidasi menghasilkan gelembung gas belerang dioksida."
+        },
+        {
+          "id": "C",
+          "text": "Grafit (−) adalah katode tempat berlangsungnya reduksi Cu²⁺(aq) + 2e⁻ → Cu(s) membentuk endapan tembaga, sedangkan Grafit (+) adalah anode tempat oksidasi air 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻ menghasilkan gelembung gas oksigen."
+        },
+        {
+          "id": "D",
+          "text": "Perangkat sumber DC di bagian atas berfungsi sebagai voltmeter yang mengukur tegangan spontan reaksi penguraian CuSO₄."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada sel elektrolisis (Sel II), kutub negatif sumber DC memasok elektron ke katode (−) Grafit kanan sehingga ion Cu²⁺ bermigrasi ke elektrode negatif dan tereduksi menjadi endapan logam tembaga: Cu²⁺(aq) + 2e⁻ → Cu(s). Sementara itu, pada elektrode positif Grafit kiri (anode +), elektrode karbon bersifat inert dan anion sulfat (SO₄²⁻) tidak teroksidasi dalam air, sehingga molekul H₂O yang teroksidasi menghasilkan gelembung gas oksigen dan larutan bersifat asam: 2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻ (Buku Siswa hlm. 84–87; diagram memakai catu daya DC sesuai koreksi Erratum E-13).",
+      "source": {
+        "student_book": {
+          "pages": "84-87",
+          "section": "Bab II, Subbab C.2: Sel Elektrolisis"
+        },
+        "teacher_guide": {
+          "pages": "67, 90-92",
+          "section": "Panduan Bab II Subbab 2.3 (Elektrolisis Larutan CuSO₄ & Air)"
+        }
+      },
+      "provenance": "Skenario elektrolisis CuSO₄ berelektrode grafit inert disusun mandiri (memperluas contoh elektrode Cu BS hlm. 84 dan mematuhi koreksi simbol DC Erratum E-13 pada Gambar 2.10).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menentukan reaksi setengah sel di katode dan anode pada rancangan sel elektrolisis",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 84-87 (mengoreksi ikon voltmeter menjadi catu daya DC pada elektrolisis)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67, 90-92"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Penggunaan elektrode grafit inert pada CuSO₄(aq) menggantikan elektrode aktif Cu BS hlm. 84 secara orisinal agar melatih analisis reaksi oksidasi air tanpa menghitung Hukum Faraday."
+      }
+    },
+    {
+      "id": "KIM12-C02-M08-Q05",
+      "chapter_id": "KIM12-C02",
+      "topic_id": "KIM12-C02-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "question": "Seorang ahli metalurgi ingin memproduksi logam magnesium murni, Mg(s), melalui proses elektrolisis menggunakan sepasang elektrode grafit inert. Ia membandingkan dua rancangan: (1) elektrolisis larutan berair MgCl₂(aq), dan (2) elektrolisis lelehan anhidrat MgCl₂(l). Diketahui data potensial reduksi standar:\n• Mg²⁺(aq) + 2e⁻ → Mg(s)   E° = −2,37 V\n• 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)   E° = −0,83 V\nAnalisis manakah yang paling tepat untuk menentukan rancangan yang berhasil menghasilkan logam Mg?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rancangan (2) berhasil menghasilkan Mg; pada rancangan (1), molekul H₂O memiliki E° reduksi jauh lebih positif (−0,83 V > −2,37 V) sehingga air yang tereduksi di katode menghasilkan gas H₂, bukan logam Mg."
+        },
+        {
+          "id": "B",
+          "text": "Rancangan (1) lebih efektif karena ion Mg²⁺ bermigrasi ke anode positif (+) dan langsung mengendap menjadi Mg(s) di atas air."
+        },
+        {
+          "id": "C",
+          "text": "Kedua rancangan sama-sama gagal karena ion Cl⁻ menghalangi reduksi Mg²⁺ baik dalam larutan maupun dalam keadaan lelehan."
+        },
+        {
+          "id": "D",
+          "text": "Rancangan (1) sudah tepat karena keberadaan air meningkatkan mobilitas ion Mg²⁺ sehingga hanya gas O₂ yang terbentuk di katode tanpa mengganggu endapan Mg."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Di dalam larutan berair MgCl₂(aq), terjadi kompetisi reduksi di katode (−) antara ion Mg²⁺ (E° = −2,37 V) dan molekul pelarut air (E° = −0,83 V). Karena E° reduksi air jauh lebih positif, molekul air lebih mudah menerima elektron sehingga di katode terbentuk gas hidrogen (2H₂O + 2e⁻ → H₂ + 2OH⁻), bukan logam Mg. Agar ion Mg²⁺ tereduksi langsung menjadi logam Mg, elektrolisis wajib menggunakan lelehan anhidrat MgCl₂(l) tanpa pelarut air (Buku Siswa hlm. 87 Ayo Berpikir Kritis & hlm. 94 Tabel 2.2).",
+      "source": {
+        "student_book": {
+          "pages": "87, 94",
+          "section": "Bab II, Ayo Berpikir Kritis & Tabel 2.2"
+        },
+        "teacher_guide": {
+          "pages": "67, 91-92",
+          "section": "Panduan Bab II Subbab 2.3 (Elektrolisis Lelehan vs Larutan)"
+        }
+      },
+      "provenance": "Analisis perbandingan elektrolisis lelehan vs larutan garam MgCl₂ disusun mandiri mengadaptasi kerangka penalaran Ayo Berpikir Kritis Buku Siswa hlm. 87.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 2.03 (KIM12-C02-B): Menganalisis kelayakan rancangan sel elektrolisis larutan versus lelehan untuk memperoleh logam aktif",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 87 (Ayo Berpikir Kritis), 94 (Tabel 2.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 67, 91-92"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Sistem MgCl₂ dirancang orisinal menggantikan NaCl pada BS hlm. 87 tanpa melibatkan perhitungan kuantitatif Hukum Faraday."
+      }
+    }
+  ]
+}

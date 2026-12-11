@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-1-misi-2",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 1 Misi 2 (Kesetimbangan Ion: Asam/Basa Lemah, Hidrolisis, dan Buffer) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C01",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C01-M02-Q01",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "easy",
+      "question": "Suatu larutan asam lemah monoprotik asam benzoat (C₆H₅COOH) berkonsentrasi 0,25 M pada suhu 25 °C diketahui memiliki tetapan ionisasi asam Ka = 6,4 × 10⁻⁵. Berapakah konsentrasi ion H⁺ dan derajat ionisasi (α) asam benzoat tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "[H⁺] = 1,6 × 10⁻⁵ M dan α = 0,0064%"
+        },
+        {
+          "id": "B",
+          "text": "[H⁺] = 4,0 × 10⁻³ M dan α = 1,6%"
+        },
+        {
+          "id": "C",
+          "text": "[H⁺] = 4,0 × 10⁻³ M dan α = 0,4%"
+        },
+        {
+          "id": "D",
+          "text": "[H⁺] = 1,6 × 10⁻² M dan α = 6,4%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Untuk asam lemah monoprotik dengan α ≪ 1, konsentrasi ion hidrogen dihitung dengan [H⁺] = √(Ka · Ma) = √(6,4 × 10⁻⁵ × 0,25) = √(16 × 10⁻⁶) = 4,0 × 10⁻³ M. Derajat ionisasi adalah α = [H⁺] / Ma = (4,0 × 10⁻³) / 0,25 = 0,016 = 1,6% (validitas aproksimasi α < 5% terpenuhi) (Buku Siswa hlm. 19–21).",
+      "source": {
+        "student_book": {
+          "pages": "19-21",
+          "section": "Bab I, Subbab C.1: Asam Lemah dan Basa Lemah"
+        },
+        "teacher_guide": {
+          "pages": "27, 39-44",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.1"
+        }
+      },
+      "provenance": "Skenario perhitungan ionisasi parsial asam benzoat disusun mandiri berbasis kesetimbangan Ka Buku Siswa hlm. 19–21.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.03 (KIM12-C01-B): Menentukan konsentrasi ion dan derajat ionisasi larutan asam lemah",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 19-21",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 27, 39-44"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Nilai Ka dan konsentrasi dipilih agar menghasilkan akar kuadrat bulat sempurna (16 × 10⁻⁶) tanpa meniru latihan buku teks."
+      }
+    },
+    {
+      "id": "KIM12-C01-M02-Q02",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Larutan amonium bromida (NH₄Br) di dalam air bersifat asam dengan pH kurang dari 7 pada suhu 25 °C. Manakah penjelasan dan persamaan reaksi hidrolisis yang tepat untuk fenomena tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ion Br⁻ bereaksi dengan air menghasilkan HBr dan OH⁻ sehingga larutan bersifat asam."
+        },
+        {
+          "id": "B",
+          "text": "Ion NH₄⁺ dan Br⁻ keduanya terhidrolisis sempurna membentuk amonia dan gas hidrogen."
+        },
+        {
+          "id": "C",
+          "text": "Ion NH₄⁺ mengikat ion OH⁻ dari molekul air membentuk NH₄OH tanpa menghasilkan H⁺ bebas."
+        },
+        {
+          "id": "D",
+          "text": "Ion NH₄⁺ (asam konjugasi dari basa lemah NH₃) mengalami hidrolisis parsial sesuai NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), sedangkan Br⁻ tidak terhidrolisis."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Amonium bromida berasal dari basa lemah (NH₃) dan asam kuat (HBr). Ion bromida (Br⁻) merupakan basa konjugasi amat lemah dari asam kuat HBr sehingga tidak mengalami hidrolisis. Sebaliknya, kation amonium (NH₄⁺) adalah asam konjugasi dari basa lemah NH₃ yang mampu mendonorkan proton ke air: NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), menghasilkan ion H₃O⁺ sehingga pH < 7 (Buku Siswa hlm. 22–24).",
+      "source": {
+        "student_book": {
+          "pages": "22-24",
+          "section": "Bab I, Subbab C.2: Hidrolisis Garam"
+        },
+        "teacher_guide": {
+          "pages": "27, 44-45",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.2"
+        }
+      },
+      "provenance": "Penjelasan mekanisme hidrolisis parsial garam NH₄Br disusun mandiri mengacu konsep hidrolisis kation Buku Siswa hlm. 22–24.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.04 (KIM12-C01-B): Menjelaskan sifat larutan garam berdasarkan reaksi hidrolisis ion penyusunnya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 22-24",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 27, 44-45"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Garam NH₄Br dan formulasi pengecoh ion spektator disusun orisinal untuk menguji pemahaman konseptual hidrolisis."
+      }
+    },
+    {
+      "id": "KIM12-C01-M02-Q03",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Sebanyak 50 mL larutan asam lemah monoprotik HA 0,20 M (Ka = 1,0 × 10⁻⁵) dicampurkan tepat ekivalen dengan 50 mL larutan basa kuat KOH 0,20 M pada suhu 25 °C (Kw = 1,0 × 10⁻¹⁴). Berapakah pH larutan garam yang terbentuk setelah pencampuran tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5,00"
+        },
+        {
+          "id": "B",
+          "text": "7,00"
+        },
+        {
+          "id": "C",
+          "text": "9,00"
+        },
+        {
+          "id": "D",
+          "text": "9,15"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mol HA = 50 mL × 0,20 M = 10 mmol dan mol KOH = 50 mL × 0,20 M = 10 mmol. Keduanya tepat habis bereaksi membentuk 10 mmol garam KA dalam volume total 50 + 50 = 100 mL, sehingga [A⁻] = 10 mmol / 100 mL = 0,10 M. Anion A⁻ mengalami hidrolisis menghasilkan OH⁻ (garam bersifat basa): [OH⁻] = √((Kw / Ka) · [A⁻]) = √((1,0 × 10⁻¹⁴ / 1,0 × 10⁻⁵) × 0,10) = √(1,0 × 10⁻¹⁰) = 1,0 × 10⁻⁵ M. Oleh karena itu, pOH = −log(1,0 × 10⁻⁵) = 5,00, dan pH larutan adalah 14 − 5,00 = 9,00. Opsi 5,00 adalah kekeliruan menyamakan pOH dengan pH (Buku Siswa hlm. 22–24; koreksi pagar errata BG hlm. 58–59).",
+      "source": {
+        "student_book": {
+          "pages": "22-24",
+          "section": "Bab I, Subbab C.2: Hidrolisis Garam"
+        },
+        "teacher_guide": {
+          "pages": "27, 44-45, 58-59",
+          "section": "Panduan Bab I C.2 & Pagar Koreksi Kunci Uraian 3b"
+        }
+      },
+      "provenance": "Soal hidrolisis garam basa tepat ekivalen dirancang mandiri dengan kontrol errata BG hlm. 58–59 agar pOH tidak disalahartikan sebagai pH.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.04 (KIM12-C01-B): Menghitung pH garam terhidrolisis basa secara tepat melalui konversi pOH ke pH",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 22-24",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 44-45, 58-59 (dengan koreksi pH = 14 - pOH)"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario HA + KOH dirancang orisinal memakai konsentrasi bersih dan menempatkan kesalahan tipikal pOH = 5,00 sebagai distraktor diagnostik."
+      }
+    },
+    {
+      "id": "KIM12-C01-M02-Q04",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Empat percobaan pencampuran larutan berikut dilakukan di laboratorium:\n(1) 100 mL HCOOH 0,20 M + 100 mL NaOH 0,10 M\n(2) 100 mL HCOOH 0,10 M + 100 mL NaOH 0,10 M\n(3) 100 mL HCl 0,20 M + 100 mL NaOH 0,10 M\n(4) 100 mL HCOOH 0,10 M + 100 mL NaOH 0,20 M\nCampuran manakah yang menghasilkan larutan penyangga (buffer) beserta alasannya yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Campuran (1), karena setelah reaksi masih tersisa 10 mmol asam lemah HCOOH dan terbentuk 10 mmol basa konjugasinya HCOO⁻."
+        },
+        {
+          "id": "B",
+          "text": "Campuran (2), karena seluruh asam lemah dan basa kuat tepat habis membentuk garam HCOONa."
+        },
+        {
+          "id": "C",
+          "text": "Campuran (3), karena HCl tersisa 10 mmol bersama 10 mmol NaCl sehingga mampu mempertahankan pH rendah."
+        },
+        {
+          "id": "D",
+          "text": "Campuran (4), karena sisa basa kuat NaOH bergabung dengan garam HCOONa membentuk penyangga basa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Larutan penyangga asam tersusun atas campuran asam lemah dan basa konjugasinya. Pada campuran (1), n(HCOOH) awal = 20 mmol dan n(NaOH) awal = 10 mmol. NaOH menjadi pereaksi pembatas sehingga bereaksi membentuk 10 mmol HCOO⁻ dan menyisakan 10 mmol HCOOH. Campuran (2) menghasilkan garam terhidrolisis tanpa sisa HCOOH; campuran (3) hanya berisi asam kuat HCl sisa dan garam netral; campuran (4) menyisakan basa kuat berlebih (Buku Siswa hlm. 25–26).",
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga"
+        },
+        "teacher_guide": {
+          "pages": "28, 45-46",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Analisis perbandingan empat campuran asam format/HCl/NaOH disusun mandiri untuk menguji pemilahan konsep penyangga vs hidrolisis vs pereaksi sisa kuat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Mendiagnosis pembentukan sistem penyangga dari stoikiometri pencampuran",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45-46"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Keempat set pencampuran disusun orisinal untuk menarget miskonsepsi umum antara titik ekivalen hidrolisis dan daerah penyangga."
+      }
+    },
+    {
+      "id": "KIM12-C01-M02-Q05",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "question": "Suatu larutan penyangga dibuat dengan mencampurkan 15 mmol asam asetat (CH₃COOH, Ka = 1,8 × 10⁻⁵) dan 5 mmol natrium asetat (CH₃COONa). Ke dalam sistem penyangga tersebut kemudian ditambahkan 50 mL larutan NaOH 0,10 M dan diaduk rata. Berapakah pH larutan penyangga setelah penambahan NaOH tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 − log 5,4"
+        },
+        {
+          "id": "B",
+          "text": "5 + log 1,8"
+        },
+        {
+          "id": "C",
+          "text": "9 + log 1,8"
+        },
+        {
+          "id": "D",
+          "text": "5 − log 1,8"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Jumlah mol OH⁻ yang ditambahkan dari NaOH adalah 50 mL × 0,10 M = 5 mmol. Basa kuat OH⁻ bereaksi dengan komponen asam lemah penyangga: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O. Setelah reaksi: n(CH₃COOH) sisa = 15 − 5 = 10 mmol, sedangkan n(CH₃COO⁻) total = 5 + 5 = 10 mmol. Dengan rumus penyangga asam: [H⁺] = Ka · (n_asam / n_konjugat) = 1,8 × 10⁻⁵ × (10 / 10) = 1,8 × 10⁻⁵ M. Jadi pH akhir = −log(1,8 × 10⁻⁵) = 5 − log 1,8 (Buku Siswa hlm. 25–26).",
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga"
+        },
+        "teacher_guide": {
+          "pages": "28, 45-46",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Skenario penambahan basa kuat ke dalam buffer asetat dengan rasio awal 3:1 disusun mandiri berdasarkan prinsip kerja larutan penyangga Buku Siswa hlm. 25–26.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Menganalisis perubahan komposisi dan pH larutan penyangga akibat penambahan basa kuat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45-46"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Angka 15 mmol, 5 mmol, dan +5 mmol NaOH dirancang orisinal agar rasio konjugasi akhir menjadi 1:1 secara bersih."
+      }
+    },
+    {
+      "id": "KIM12-C01-M02-Q06",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-B",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Dalam plasma darah manusia bekerja sistem penyangga asam karbonat–bikarbonat melalui kesetimbangan berikut:\nCO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)\nKetika seseorang mengalami hiperventilasi (bernapas terlalu cepat dan dalam), banyak gas CO₂ terbuang melalui paru-paru. Dampak langsung fenomena tersebut terhadap kesetimbangan dan kondisi darah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kesetimbangan bergeser ke kanan sehingga [H⁺] meningkat dan terjadi asidosis respiratorik."
+        },
+        {
+          "id": "B",
+          "text": "Kesetimbangan bergeser ke kiri sehingga [H⁺] menurun dan pH darah naik melampaui rentang normal (alkalosis)."
+        },
+        {
+          "id": "C",
+          "text": "Kesetimbangan tidak tergeser karena [HCO₃⁻] tetap konstan selama bernapas."
+        },
+        {
+          "id": "D",
+          "text": "Konsentrasi H₂CO₃ meningkat drastis sehingga pH darah turun di bawah 7,35."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Saat hiperventilasi mengeluarkan banyak gas CO₂, konsentrasi CO₂ terlarut turun sehingga kesetimbangan CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ bergeser ke arah kiri untuk menggantikan CO₂ yang berkurang. Pergeseran ke kiri menurunkan konsentrasi ion H⁺ bebas sehingga pH darah meningkat di atas rentang normal (~7,35–7,45), menimbulkan kondisi alkalosis (Buku Siswa hlm. 25–26).",
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga dalam Tubuh (Asidosis dan Alkalosis)"
+        },
+        "teacher_guide": {
+          "pages": "28, 45",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Studi kasus fisiologis hiperventilasi dan pergeseran buffer bikarbonat disusun mandiri merujuk konteks asidosis/alkalosis pada Buku Siswa hlm. 25–26.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Menganalisis peran dan pergeseran larutan penyangga dalam sistem biologis darah",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26 (Aktivitas 1.4)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Penalaran kausal antara laju pelepasan CO₂, prinsip Le Chatelier, dan pH darah dirumuskan mandiri secara konseptual."
+      }
+    }
+  ]
+}

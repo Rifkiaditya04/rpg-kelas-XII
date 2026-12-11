@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-1-misi-6",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 1 Misi 6 (Sistem Koloid: Jenis, Sifat, dan Pembuatan) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C01",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C01-M06-Q01",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-F",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Tiga campuran (X, Y, dan Z) dalam air diuji di laboratorium dan menghasilkan pengamatan berikut:\n• Campuran X: jernih, berkas cahaya senter tidak tampak terhambur, lolos kertas saring biasa maupun membran ultra.\n• Campuran Y: tampak homogen secara visual tetapi keruh, berkas cahaya senter terlihat jelas jalurnya, lolos kertas saring biasa namun tertahan membran ultra.\n• Campuran Z: keruh, cepat mengendap saat didiamkan, tertahan oleh kertas saring biasa.\nIdentifikasi berurutan ketiga campuran X, Y, dan Z tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "X = koloid, Y = larutan sejati, Z = suspensi"
+        },
+        {
+          "id": "B",
+          "text": "X = larutan sejati, Y = koloid, Z = suspensi"
+        },
+        {
+          "id": "C",
+          "text": "X = larutan sejati, Y = suspensi, Z = koloid"
+        },
+        {
+          "id": "D",
+          "text": "X = suspensi, Y = koloid, Z = larutan sejati"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Larutan sejati (X) berukuran partikel < 1 nm sehingga homogen sempurna, tidak menghamburkan cahaya (efek Tyndall negatif), dan menembus kertas saring maupun membran ultra. Koloid (Y) berukuran partikel 1–100 nm yang cukup besar untuk menghamburkan berkas cahaya (efek Tyndall positif), stabil saat didiamkan, dan lolos saring biasa tetapi tertahan penyaring ultra. Suspensi (Z) berukuran > 100 nm sehingga tidak stabil (mudah mengendap) dan tertahan kertas saring biasa (Buku Siswa hlm. 52–53, 56).",
+      "source": {
+        "student_book": {
+          "pages": "52-53, 56",
+          "section": "Bab I, Subbab E: Perbedaan Larutan, Koloid, dan Suspensi"
+        },
+        "teacher_guide": {
+          "pages": "32, 51-53",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Tabel hasil uji tiga campuran X, Y, Z disusun mandiri berdasar parameter pembeda larutan–koloid–suspensi Buku Siswa hlm. 52–53.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Membedakan larutan sejati, koloid, dan suspensi berdasarkan sifat optik dan penyaringan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 52-53 (Tabel 1.4), 56",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 51-53"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Data pengamatan X, Y, Z dirumuskan orisinal dalam bentuk profil uji optik dan filtrasi bertingkat tanpa menyalin baris Tabel 1.4 secara verbatim."
+      }
+    },
+    {
+      "id": "KIM12-C01-M06-Q02",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-F",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Kabut tebal yang terbentuk di pegunungan pada pagi hari serta mentega yang biasa digunakan dalam bahan pangan keduanya merupakan sistem koloid. Pasangan klasifikasi jenis koloid (berikut fase terdispersi → medium pendispersinya) yang tepat bagi kabut dan mentega berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kabut = aerosol padat (padat → gas); Mentega = sol padat (padat → padat)"
+        },
+        {
+          "id": "B",
+          "text": "Kabut = buih (gas → cair); Mentega = emulsi cair (cair → cair)"
+        },
+        {
+          "id": "C",
+          "text": "Kabut = aerosol cair (cair → gas); Mentega = busa padat (gas → padat)"
+        },
+        {
+          "id": "D",
+          "text": "Kabut = aerosol cair (cair → gas); Mentega = emulsi padat (cair → padat)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kabut terdiri atas titik-titik halus air (fase cair) yang terdispersi di dalam udara (medium gas), sehingga termasuk golongan aerosol cair. Sementara itu, mentega mengandung tetesan air (fase cair) yang terdispersi di dalam matriks lemak/minyak semipadat (medium padat), sehingga diklasifikasikan sebagai emulsi padat (Buku Siswa hlm. 54).",
+      "source": {
+        "student_book": {
+          "pages": "54",
+          "section": "Bab I, Subbab E.1: Jenis-jenis Koloid"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Klasifikasi pasangan kabut dan mentega disusun mandiri berdasar taksonomi 8 sistem koloid Buku Siswa hlm. 54.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Mengklasifikasikan jenis koloid berdasarkan fase terdispersi dan medium pendispersinya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 54 (Tabel 1.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Pasangan fenomena alam dan pangan dipilih orisinal untuk menguji pembedaan fase terdispersi versus medium pendispersi pada aerosol cair dan emulsi padat."
+      }
+    },
+    {
+      "id": "KIM12-C01-M06-Q03",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-F",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Sol besi(III) hidroksida, Fe(OH)₃, yang dibuat melalui hidrolisis air mendidih memiliki partikel koloid bermuatan positif akibat mengadsorpsi ion H⁺ dan Fe³⁺ pada permukaannya. Ke dalam tiga tabung berisi jumlah sol Fe(OH)₃ yang sama ditambahkan larutan NaCl, Na₂SO₄, dan Na₃PO₄ dengan konsentrasi molar yang sama. Urutan efektivitas elektrolit dalam mengkoagulasikan sol Fe(OH)₃ tersebut dari yang paling kuat hingga paling lemah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na₃PO₄ > Na₂SO₄ > NaCl, karena muatan negatif ion lawan PO₄³⁻ paling besar untuk menetralkan muatan positif koloid."
+        },
+        {
+          "id": "B",
+          "text": "NaCl > Na₂SO₄ > Na₃PO₄, karena ukuran ion Cl⁻ paling kecil sehingga paling mudah menembus sol."
+        },
+        {
+          "id": "C",
+          "text": "Na₃PO₄ > Na₂SO₄ > NaCl, karena jumlah kation Na⁺ terbanyak langsung menolak sol Fe(OH)₃ menjadi endapan."
+        },
+        {
+          "id": "D",
+          "text": "Ketiga elektrolit memiliki efektivitas yang sama karena kationnya sama-sama Na⁺ bermuatan +1."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Koagulasi koloid bermuatan listrik oleh penambahan elektrolit ditentukan oleh besar muatan ion lawan (ion yang muatannya berlawanan dengan muatan partikel koloid). Karena sol Fe(OH)₃ bermuatan positif (hasil adsorpsi kation), ion yang berperan menetralkan muatan dan memicu agregasi adalah anion (Cl⁻, SO₄²⁻, dan PO₄³⁻). Makin besar muatan negatif anion (PO₄³⁻ bermuatan −3 > SO₄²⁻ bermuatan −2 > Cl⁻ bermuatan −1), makin kuat daya koagulasinya pada konsentrasi molar yang sama (Buku Siswa hlm. 56–57).",
+      "source": {
+        "student_book": {
+          "pages": "56-57",
+          "section": "Bab I, Subbab E.2: Adsorpsi dan Koagulasi Koloid"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Analisis efektivitas koagulasi berdasarkan muatan ion lawan pada sol bermuatan positif disusun mandiri merujuk sifat adsorpsi dan koagulasi Buku Siswa hlm. 56–57.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Menganalisis hubungan muatan hasil adsorpsi koloid terhadap koagulasi oleh elektrolit",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 56-57",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Uji banding tiga garam natrium bermolaritas sama disusun orisinal untuk menguji pemahaman prinsip penetralan muatan oleh ion lawan, bukan kation sejenis."
+      }
+    },
+    {
+      "id": "KIM12-C01-M06-Q04",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-F",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Perhatikan empat proses pembuatan koloid berikut ini:\n(1) Menggerus butiran belerang bersama gula pasir lalu mendispersikannya ke dalam air.\n(2) Meneteskan larutan jenuh FeCl₃ ke dalam air mendidih hingga terbentuk sol Fe(OH)₃.\n(3) Menambahkan sedikit larutan AlCl₃ ke dalam endapan Al(OH)₃ agar terpecah kembali menjadi partikel koloid.\n(4) Mengalirkan arus listrik bertegangan tinggi antarkawat emas yang dicelupkan dalam medium air dingin.\nProses manakah yang termasuk pembuatan koloid dengan metode kondensasi beserta alasannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proses (1), karena penghalusan partikel belerang memadatkan ukuran partikel suspensi menjadi molekul kecil."
+        },
+        {
+          "id": "B",
+          "text": "Proses (3), karena peptisasi menyatukan ion-ion Al³⁺ menjadi endapan kasar."
+        },
+        {
+          "id": "C",
+          "text": "Proses (2), karena ion terlarut dari reaksi hidrolisis FeCl₃ bergabung membentuk agregat partikel berukuran koloid."
+        },
+        {
+          "id": "D",
+          "text": "Proses (4), karena busur Bredig mengembunkan ion logam terlarut secara langsung tanpa pemecahan logam padat."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Metode kondensasi mengubah partikel kecil berskala ion atau molekul (larutan sejati) menjadi partikel berukuran koloid (1–100 nm) melalui reaksi kimia (hidrolisis, redoks, pertukaran ion) atau pergantian pelarut. Penetesan FeCl₃ ke air mendidih mengalami reaksi hidrolisis FeCl₃ + 3H₂O → Fe(OH)₃(koloid) + 3HCl yang menggabungkan spesi ion menjadi agregat sol Fe(OH)₃ (kondensasi). Sebaliknya, (1) dispersi mekanik, (3) peptisasi (dispersi endapan), dan (4) busur Bredig logam padat (dispersi) ketiganya berawal dari material kasar menjadi berukuran koloid (Buku Siswa hlm. 58).",
+      "source": {
+        "student_book": {
+          "pages": "58",
+          "section": "Bab I, Subbab E.3: Cara Pembuatan Koloid"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Pembedaan metode kondensasi dan tiga sub-metode dispersi disusun mandiri berdasar konsep pembuatan koloid Buku Siswa hlm. 58.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Menentukan metode pembuatan koloid (kondensasi vs dispersi) dari prosedur proses",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 58",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Empat prosedur dibuat orisinal membandingkan hidrolisis kondensasi terhadap tiga jalur dispersi berbeda (mekanik, peptisasi, busur Bredig)."
+      }
+    }
+  ]
+}

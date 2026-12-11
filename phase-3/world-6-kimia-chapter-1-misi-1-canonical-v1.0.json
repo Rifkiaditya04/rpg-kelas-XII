@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-1-misi-1",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 1 Misi 1 (Teori Asam-Basa dan Asam/Basa Kuat) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C01",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C01-M01-Q01",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-A",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Perhatikan dua reaksi kesetimbangan ion dihidrogen fosfat dalam pelarut air berikut:\n(1) H₂PO₄⁻(aq) + NH₃(aq) ⇌ HPO₄²⁻(aq) + NH₄⁺(aq)\n(2) H₂PO₄⁻(aq) + H₃O⁺(aq) ⇌ H₃PO₄(aq) + H₂O(l)\nBerdasarkan teori asam-basa Brønsted-Lowry, pernyataan yang tepat mengenai sifat amfiprotik H₂PO₄⁻ dan pasangan konjugasinya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada reaksi (1) H₂PO₄⁻ bertindak sebagai basa dengan asam konjugasi HPO₄²⁻, sedangkan pada (2) sebagai asam."
+        },
+        {
+          "id": "B",
+          "text": "Pada reaksi (1) H₂PO₄⁻ bertindak sebagai asam dengan basa konjugasi HPO₄²⁻, sedangkan pada (2) bertindak sebagai basa dengan asam konjugasi H₃PO₄."
+        },
+        {
+          "id": "C",
+          "text": "Pada reaksi (1) NH₃ bertindak sebagai asam konjugasi, sedangkan pada reaksi (2) H₃PO₄ bertindak sebagai basa konjugasi."
+        },
+        {
+          "id": "D",
+          "text": "Pada kedua reaksi, H₂PO₄⁻ berperan sebagai donor proton sehingga menghasilkan pasangan basa konjugasi HPO₄²⁻ dan H₃PO₄."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menurut teori Brønsted-Lowry, asam adalah donor proton (H⁺) dan basa adalah akseptor proton. Pada reaksi (1), H₂PO₄⁻ melepaskan 1 proton kepada NH₃ membentuk HPO₄²⁻, sehingga H₂PO₄⁻ bertindak sebagai asam dengan basa konjugasi HPO₄²⁻. Pada reaksi (2), H₂PO₄⁻ menerima 1 proton dari H₃O⁺ membentuk H₃PO₄, sehingga H₂PO₄⁻ bertindak sebagai basa dengan asam konjugasi H₃PO₄. Karena mampu menerima sekaligus mendonorkan proton, H₂PO₄⁻ bersifat amfiprotik (Buku Siswa hlm. 10).",
+      "source": {
+        "student_book": {
+          "pages": "10",
+          "section": "Bab I, Subbab A.2: Asam Basa Brønsted-Lowry"
+        },
+        "teacher_guide": {
+          "pages": "24, 32-33",
+          "section": "Panduan Pembelajaran Bab I, Subbab A"
+        }
+      },
+      "provenance": "Butir orisinal peran amfiprotik H₂PO₄⁻ disusun mandiri berdasar konsep donor-akseptor proton dan pasangan konjugasi pada Buku Siswa hlm. 10.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.01 (KIM12-C01-A): Menjelaskan sifat dan konsep asam basa berdasarkan teori Brønsted-Lowry",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 10",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 24, 32-33"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Pasangan reaksi kesetimbangan fosfat-amonia-hidronium dirancang orisinal tanpa menyalin contoh HCO₃⁻ atau latihan buku teks."
+      }
+    },
+    {
+      "id": "KIM12-C01-M01-Q02",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Dalam reaksi adisi senyawa klorida berikut tanpa melibatkan perpindahan ion H⁺:\nAlCl₃(s) + Cl⁻(aq) → [AlCl₄]⁻(aq)\nAtom aluminium pada AlCl₃ baru memiliki tiga pasangan elektron ikatan di kulit valensinya, sedangkan ion Cl⁻ memiliki pasangan elektron bebas. Berdasarkan konsep asam-basa Lewis, identifikasi peran masing-masing spesi dalam reaksi tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "AlCl₃ bertindak sebagai basa Lewis karena melepas ion Cl⁻, sedangkan Cl⁻ sebagai asam Lewis."
+        },
+        {
+          "id": "B",
+          "text": "Reaksi tersebut bukan reaksi asam-basa karena tidak menghasilkan H⁺ maupun OH⁻ dalam air."
+        },
+        {
+          "id": "C",
+          "text": "AlCl₃ dan Cl⁻ keduanya bertindak sebagai asam Lewis karena saling berbagi elektron membentuk ikatan ionik."
+        },
+        {
+          "id": "D",
+          "text": "AlCl₃ bertindak sebagai asam Lewis (akseptor pasangan elektron) dan Cl⁻ bertindak sebagai basa Lewis (donor pasangan elektron) membentuk ikatan kovalen koordinasi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Teori asam-basa Lewis mendefinisikan asam sebagai akseptor pasangan elektron bebas dan basa sebagai donor pasangan elektron bebas. Pada AlCl₃, atom Al hanya dikelilingi 6 elektron valensi (belum oktet) sehingga memiliki orbital kosong untuk menerima pasangan elektron dari ion Cl⁻. Oleh karena itu, AlCl₃ adalah asam Lewis dan Cl⁻ adalah basa Lewis yang membentuk ikatan kovalen koordinasi pada [AlCl₄]⁻ (Buku Siswa hlm. 11).",
+      "source": {
+        "student_book": {
+          "pages": "11",
+          "section": "Bab I, Subbab A.3: Asam-Basa Lewis"
+        },
+        "teacher_guide": {
+          "pages": "24, 33",
+          "section": "Panduan Pembelajaran Bab I, Subbab A"
+        }
+      },
+      "provenance": "Skenario reaksi kompleksasi AlCl₃ dan Cl⁻ disusun mandiri untuk menguji pemahaman asam-basa Lewis tanpa transfer proton.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.01 (KIM12-C01-A): Menerapkan konsep asam-basa Lewis melalui donor dan akseptor pasangan elektron",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 11",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 24, 33"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Reaksi pembentukan ion tetrakloroaluminat dirancang orisinal, bukan salinan contoh BF₃–NH₃ di Buku Siswa."
+      }
+    },
+    {
+      "id": "KIM12-C01-M01-Q03",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Diketahui empat asam okso golongan halogen berikut: asam hipobromit (HBrO), asam bromit (HBrO₂), asam bromat (HBrO₃), dan asam hipoiodit (HIO). Berdasarkan pengaruh keelektronegatifan atom pusat serta jumlah atom oksigen yang terikat pada atom pusat terhadap kepolaran ikatan O–H, urutan kekuatan asam dari yang paling kuat hingga paling lemah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "HBrO₃ > HBrO₂ > HBrO > HIO"
+        },
+        {
+          "id": "B",
+          "text": "HIO > HBrO > HBrO₂ > HBrO₃"
+        },
+        {
+          "id": "C",
+          "text": "HBrO > HBrO₂ > HBrO₃ > HIO"
+        },
+        {
+          "id": "D",
+          "text": "HBrO₃ > HIO > HBrO₂ > HBrO"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pada deret asam okso dengan atom pusat sama (HBrO, HBrO₂, HBrO₃), bertambahnya atom oksigen terminal yang sangat elektronegatif makin kuat menarik rapatan elektron ikatan O–H ke arah atom pusat, sehingga ikatan O–H makin polar dan proton H⁺ lebih mudah dilepaskan (HBrO₃ > HBrO₂ > HBrO). Untuk jumlah atom oksigen sama (HBrO vs HIO), bromin (Br) lebih elektronegatif daripada iodin (I), sehingga tarikan elektron pada ikatan O–H lebih kuat pada HBrO daripada HIO. Jadi urutannya adalah HBrO₃ > HBrO₂ > HBrO > HIO (Buku Siswa hlm. 13–14).",
+      "source": {
+        "student_book": {
+          "pages": "13-14",
+          "section": "Bab I, Subbab B.1: Kekuatan Asam dan Basa (Asam Okso)"
+        },
+        "teacher_guide": {
+          "pages": "26, 34-35",
+          "section": "Panduan Pembelajaran Bab I, Subbab B"
+        }
+      },
+      "provenance": "Analisis seri asam okso bromin dan iodin disusun mandiri dari prinsip polarisasi ikatan O–H pada Buku Siswa hlm. 13–14.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.02 (KIM12-C01-A): Menganalisis faktor struktur molekul yang memengaruhi kekuatan asam okso",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 13-14 (Gambar 1.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 26, 34-35"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Seri asam okso Br dan I dirancang orisinal untuk menggantikan seri klorin/fosfat buku teks sambil mengukur penalaran dua variabel struktur."
+      }
+    },
+    {
+      "id": "KIM12-C01-M01-Q04",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-A",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Sebanyak 50 mL larutan basa kuat barium hidroksida, Ba(OH)₂, dengan konsentrasi 0,01 M diencerkan dengan menambahkan 450 mL air murni pada suhu 25 °C (Kw = 1,0 × 10⁻¹⁴). Berapakah pH larutan setelah pengenceran tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 − log 2"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "11 + log 2"
+        },
+        {
+          "id": "D",
+          "text": "12 − log 2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ba(OH)₂ adalah basa kuat yang terdisosiasi sempurna menghasilkan 2 ion OH⁻ tiap satu satuan rumus: Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq). Jumlah mol OH⁻ awal adalah n = 50 mL × 0,01 M × 2 = 1,0 mmol. Volume total larutan setelah penambahan 450 mL air adalah 50 + 450 = 500 mL. Maka [OH⁻] akhir = 1,0 mmol / 500 mL = 2,0 × 10⁻³ M. Dengan demikian pOH = −log(2 × 10⁻³) = 3 − log 2, dan pada 25 °C berlaku pH = 14 − pOH = 14 − (3 − log 2) = 11 + log 2 (Buku Siswa hlm. 14–17).",
+      "source": {
+        "student_book": {
+          "pages": "14-17",
+          "section": "Bab I, Subbab B.2-3: Skala pH dan Basa Kuat"
+        },
+        "teacher_guide": {
+          "pages": "26, 36-38",
+          "section": "Panduan Pembelajaran Bab I, Subbab B"
+        }
+      },
+      "provenance": "Soal pengenceran basa kuat divalen disusun mandiri menggunakan konsep autoionisasi air dan valensi basa Buku Siswa hlm. 14–17.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.02 (KIM12-C01-A): Menentukan kekuatan dan pH larutan basa kuat setelah pengenceran",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 14-17",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 26, 36-38"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario volume dan konsentrasi Ba(OH)₂ dibuat orisinal dalam bentuk logaritma eksak agar tidak bergantung pembulatan kalkulator."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1728 @@
+{
+  "pool_id": "POOL-KIMIA-KIM12-C01",
+  "subject": "kimia",
+  "chapter": "KIM12-C01",
+  "track": "pilihan",
+  "curriculum": [
+    "Merdeka"
+  ],
+  "grade": 12,
+  "status": "active",
+  "content_version": 1,
+  "competencies": [
+    {
+      "competency_id": "KIM12-C01-A",
+      "name": "Teori Asam-Basa dan Kekuatan Spesi",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C01-B",
+      "name": "Kesetimbangan Ion: Asam/Basa Lemah, Hidrolisis, dan Penyangga",
+      "question_count": 6
+    },
+    {
+      "competency_id": "KIM12-C01-C",
+      "name": "Stoikiometri Larutan, Kurva Titrasi, dan Indikator",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C01-D",
+      "name": "Kelarutan, Hasil Kali Kelarutan (Ksp), dan Efek Ion/pH",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C01-E",
+      "name": "Sifat Koligatif Larutan dan Diagram Fasa",
+      "question_count": 4
+    },
+    {
+      "competency_id": "KIM12-C01-F",
+      "name": "Sistem Koloid: Jenis, Sifat, dan Pembuatan",
+      "question_count": 4
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "KIM12-C01-A-1101",
+      "phase3_id": "KIM12-C01-M01-Q01",
+      "primary_competency": "KIM12-C01-A",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Perhatikan dua reaksi kesetimbangan ion dihidrogen fosfat dalam pelarut air berikut:\n(1) H₂PO₄⁻(aq) + NH₃(aq) ⇌ HPO₄²⁻(aq) + NH₄⁺(aq)\n(2) H₂PO₄⁻(aq) + H₃O⁺(aq) ⇌ H₃PO₄(aq) + H₂O(l)\nBerdasarkan teori asam-basa Brønsted-Lowry, pernyataan yang tepat mengenai sifat amfiprotik H₂PO₄⁻ dan pasangan konjugasinya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada reaksi (1) H₂PO₄⁻ bertindak sebagai basa dengan asam konjugasi HPO₄²⁻, sedangkan pada (2) sebagai asam."
+        },
+        {
+          "id": "B",
+          "text": "Pada reaksi (1) H₂PO₄⁻ bertindak sebagai asam dengan basa konjugasi HPO₄²⁻, sedangkan pada (2) bertindak sebagai basa dengan asam konjugasi H₃PO₄."
+        },
+        {
+          "id": "C",
+          "text": "Pada reaksi (1) NH₃ bertindak sebagai asam konjugasi, sedangkan pada reaksi (2) H₃PO₄ bertindak sebagai basa konjugasi."
+        },
+        {
+          "id": "D",
+          "text": "Pada kedua reaksi, H₂PO₄⁻ berperan sebagai donor proton sehingga menghasilkan pasangan basa konjugasi HPO₄²⁻ dan H₃PO₄."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Menurut teori Brønsted-Lowry, asam adalah donor proton (H⁺) dan basa adalah akseptor proton. Pada reaksi (1), H₂PO₄⁻ melepaskan 1 proton kepada NH₃ membentuk HPO₄²⁻, sehingga H₂PO₄⁻ bertindak sebagai asam dengan basa konjugasi HPO₄²⁻. Pada reaksi (2), H₂PO₄⁻ menerima 1 proton dari H₃O⁺ membentuk H₃PO₄, sehingga H₂PO₄⁻ bertindak sebagai basa dengan asam konjugasi H₃PO₄. Karena mampu menerima sekaligus mendonorkan proton, H₂PO₄⁻ bersifat amfiprotik (Buku Siswa hlm. 10).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "10",
+          "section": "Bab I, Subbab A.2: Asam Basa Brønsted-Lowry"
+        },
+        "teacher_guide": {
+          "pages": "24, 32-33",
+          "section": "Panduan Pembelajaran Bab I, Subbab A"
+        }
+      },
+      "provenance": "Butir orisinal peran amfiprotik H₂PO₄⁻ disusun mandiri berdasar konsep donor-akseptor proton dan pasangan konjugasi pada Buku Siswa hlm. 10.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.01 (KIM12-C01-A): Menjelaskan sifat dan konsep asam basa berdasarkan teori Brønsted-Lowry",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 10",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 24, 32-33"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Pasangan reaksi kesetimbangan fosfat-amonia-hidronium dirancang orisinal tanpa menyalin contoh HCO₃⁻ atau latihan buku teks."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-A-1102",
+      "phase3_id": "KIM12-C01-M01-Q02",
+      "primary_competency": "KIM12-C01-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Ketika larutan amonia berlebih diteteskan ke dalam larutan ion tembaga(II), terbentuk ion kompleks berwarna biru tua tanpa perpindahan proton H⁺ menurut persamaan:\nCu²⁺(aq) + 4NH₃(aq) → [Cu(NH₃)₄]²⁺(aq)\nDiketahui atom N pada molekul NH₃ memiliki satu pasangan elektron bebas, sedangkan kation Cu²⁺ menyediakan orbital kosong. Berdasarkan teori asam-basa Lewis, pernyataan yang tepat mengenai peran kedua spesi tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cu²⁺ bertindak sebagai basa Lewis karena bermuatan positif, sedangkan NH₃ bertindak sebagai asam Lewis."
+        },
+        {
+          "id": "B",
+          "text": "Reaksi tersebut bukan reaksi asam-basa karena tidak menghasilkan ion H⁺ maupun ion OH⁻ bebas."
+        },
+        {
+          "id": "C",
+          "text": "Cu²⁺ dan NH₃ keduanya bertindak sebagai basa Lewis yang berikatan melalui gaya elektrostatik semata."
+        },
+        {
+          "id": "D",
+          "text": "Cu²⁺ bertindak sebagai asam Lewis (akseptor pasangan elektron bebas) dan NH₃ bertindak sebagai basa Lewis (donor pasangan elektron bebas) membentuk ikatan kovalen koordinasi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Teori asam-basa Lewis mendefinisikan asam sebagai akseptor pasangan elektron bebas dan basa sebagai donor pasangan elektron bebas untuk membentuk ikatan kovalen koordinasi. Pada pembentukan ion kompleks tetraaminatembaga(II) dalam larutan berair, tiap molekul NH₃ mendonorkan pasangan elektron bebas pada atom N (basa Lewis) ke orbital kosong ion Cu²⁺ (asam Lewis). Catatan: pembentukan kompleks ion logam transisi ini merupakan perluasan aplikasi yang valid secara kimia dari konsep asam-basa Lewis pada Buku Siswa hlm. 11 (bukan contoh eksplisit yang tercetak di BS hlm. 11).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "11",
+          "section": "Bab I, Subbab A.3: Asam-Basa Lewis"
+        },
+        "teacher_guide": {
+          "pages": "24, 33",
+          "section": "Panduan Pembelajaran Bab I, Subbab A"
+        }
+      },
+      "provenance": "Skenario pembentukan ion kompleks [Cu(NH₃)₄]²⁺ dalam larutan berair disusun mandiri sebagai perluasan aplikasi konsep asam-basa Lewis Buku Siswa hlm. 11 yang akurat secara kimia.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.01 (KIM12-C01-A): Memahami peran donor dan akseptor pasangan elektron bebas pada reaksi asam-basa Lewis",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 11",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 24, 33"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Menggantikan reaksi AlCl₃(s) + Cl⁻(aq) → [AlCl₄]⁻(aq) pada baseline v1.0 karena [AlCl₄]⁻ tidak stabil dalam larutan air. Sistem Cu²⁺(aq) + 4NH₃(aq) → [Cu(NH₃)₄]²⁺(aq) disusun orisinal sebagai perluasan aplikasi (bukan contoh eksplisit BS hlm. 11) dan dikalibrasi ke C2 karena petunjuk pasangan elektron bebas serta orbital kosong sudah tersedia di stem."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-A-1103",
+      "phase3_id": "KIM12-C01-M01-Q03",
+      "primary_competency": "KIM12-C01-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "conceptual_comparison"
+      },
+      "question": "Diketahui empat asam okso golongan halogen berikut: asam hipobromit (HBrO), asam bromit (HBrO₂), asam bromat (HBrO₃), dan asam hipoiodit (HIO). Berdasarkan pengaruh keelektronegatifan atom pusat serta jumlah atom oksigen yang terikat pada atom pusat terhadap kepolaran ikatan O–H, urutan kekuatan asam dari yang paling kuat hingga paling lemah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "HBrO₃ > HBrO₂ > HBrO > HIO"
+        },
+        {
+          "id": "B",
+          "text": "HIO > HBrO > HBrO₂ > HBrO₃"
+        },
+        {
+          "id": "C",
+          "text": "HBrO > HBrO₂ > HBrO₃ > HIO"
+        },
+        {
+          "id": "D",
+          "text": "HBrO₃ > HIO > HBrO₂ > HBrO"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pada deret asam okso dengan atom pusat sama (HBrO, HBrO₂, HBrO₃), bertambahnya atom oksigen terminal yang sangat elektronegatif makin kuat menarik rapatan elektron ikatan O–H ke arah atom pusat, sehingga ikatan O–H makin polar dan proton H⁺ lebih mudah dilepaskan (HBrO₃ > HBrO₂ > HBrO). Untuk jumlah atom oksigen sama (HBrO vs HIO), bromin (Br) lebih elektronegatif daripada iodin (I), sehingga tarikan elektron pada ikatan O–H lebih kuat pada HBrO daripada HIO. Jadi urutannya adalah HBrO₃ > HBrO₂ > HBrO > HIO (Buku Siswa hlm. 13–14).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "13-14",
+          "section": "Bab I, Subbab B.1: Kekuatan Asam dan Basa (Asam Okso)"
+        },
+        "teacher_guide": {
+          "pages": "26, 34-35",
+          "section": "Panduan Pembelajaran Bab I, Subbab B"
+        }
+      },
+      "provenance": "Analisis seri asam okso bromin dan iodin disusun mandiri dari prinsip polarisasi ikatan O–H pada Buku Siswa hlm. 13–14.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.02 (KIM12-C01-A): Menganalisis faktor struktur molekul yang memengaruhi kekuatan asam okso",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 13-14 (Gambar 1.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 26, 34-35"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Seri asam okso Br dan I dirancang orisinal untuk menggantikan seri klorin/fosfat buku teks sambil mengukur penalaran dua variabel struktur."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-A-1104",
+      "phase3_id": "KIM12-C01-M01-Q04",
+      "primary_competency": "KIM12-C01-A",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Sebanyak 50 mL larutan basa kuat barium hidroksida, Ba(OH)₂, dengan konsentrasi 0,01 M diencerkan dengan menambahkan 450 mL air murni pada suhu 25 °C (Kw = 1,0 × 10⁻¹⁴). Berapakah pH larutan setelah pengenceran tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 − log 2"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "11 + log 2"
+        },
+        {
+          "id": "D",
+          "text": "12 − log 2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Ba(OH)₂ adalah basa kuat yang terdisosiasi sempurna menghasilkan 2 ion OH⁻ tiap satu satuan rumus: Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq). Jumlah mol OH⁻ awal adalah n = 50 mL × 0,01 M × 2 = 1,0 mmol. Volume total larutan setelah penambahan 450 mL air adalah 50 + 450 = 500 mL. Maka [OH⁻] akhir = 1,0 mmol / 500 mL = 2,0 × 10⁻³ M. Dengan demikian pOH = −log(2 × 10⁻³) = 3 − log 2, dan pada 25 °C berlaku pH = 14 − pOH = 14 − (3 − log 2) = 11 + log 2 (Buku Siswa hlm. 14–17).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "14-17",
+          "section": "Bab I, Subbab B.2-3: Skala pH dan Basa Kuat"
+        },
+        "teacher_guide": {
+          "pages": "26, 36-38",
+          "section": "Panduan Pembelajaran Bab I, Subbab B"
+        }
+      },
+      "provenance": "Soal pengenceran basa kuat divalen disusun mandiri menggunakan konsep autoionisasi air dan valensi basa Buku Siswa hlm. 14–17.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.02 (KIM12-C01-A): Menentukan kekuatan dan pH larutan basa kuat setelah pengenceran",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 14-17",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 26, 36-38"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario volume dan konsentrasi Ba(OH)₂ dibuat orisinal dalam bentuk logaritma eksak agar tidak bergantung pembulatan kalkulator."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2101",
+      "phase3_id": "KIM12-C01-M02-Q01",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Suatu larutan asam lemah monoprotik asam benzoat (C₆H₅COOH) berkonsentrasi 0,25 M pada suhu 25 °C diketahui memiliki tetapan ionisasi asam Ka = 6,4 × 10⁻⁵. Konsentrasi ion H⁺ dan derajat ionisasi (α) asam benzoat tersebut berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "[H⁺] = 1,6 × 10⁻⁵ M dan α = 0,0064%"
+        },
+        {
+          "id": "B",
+          "text": "[H⁺] = 4,0 × 10⁻³ M dan α = 1,6%"
+        },
+        {
+          "id": "C",
+          "text": "[H⁺] = 4,0 × 10⁻³ M dan α = 0,4%"
+        },
+        {
+          "id": "D",
+          "text": "[H⁺] = 1,6 × 10⁻² M dan α = 6,4%"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Untuk asam lemah monoprotik dengan α ≪ 1, konsentrasi ion hidrogen dihitung dengan [H⁺] = √(Ka · Ma) = √(6,4 × 10⁻⁵ × 0,25) = √(16 × 10⁻⁶) = 4,0 × 10⁻³ M. Derajat ionisasi adalah α = [H⁺] / Ma = (4,0 × 10⁻³) / 0,25 = 0,016 = 1,6% (validitas aproksimasi α < 5% terpenuhi). Jika diteruskan ke nilai keasaman, pH = −log(4,0 × 10⁻³) = 3 − log 4 ≈ 2,40; butir ini memfokuskan penentuan [H⁺] dan α sebagai langkah langsung pada Subbab C.1 (Buku Siswa hlm. 19–21).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "19-21",
+          "section": "Bab I, Subbab C.1: Asam Lemah dan Basa Lemah"
+        },
+        "teacher_guide": {
+          "pages": "27, 39-43",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.1"
+        }
+      },
+      "provenance": "Skenario perhitungan ionisasi parsial asam benzoat disusun mandiri berbasis kesetimbangan Ka Buku Siswa hlm. 19–21.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.03 (KIM12-C01-B): Menentukan konsentrasi ion H⁺ dan derajat ionisasi larutan asam lemah sebagai komponen penentu pH",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 19-21",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 27, 39-43"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Nilai Ka dan konsentrasi dipilih agar menghasilkan akar kuadrat bulat sempurna (16 × 10⁻⁶) tanpa meniru latihan buku teks. Batas pengukuran: butir ini mengukur penentuan [H⁺] dan α secara fokus sebelum konversi logaritmik ke pH (sedangkan konversi pH terukur pada M02-Q03 dan M02-Q05); rujukan BG dibatasi pada hlm. 27, 39-43 (hlm. 44 sudah memasuki Subbab C.2)."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2102",
+      "phase3_id": "KIM12-C01-M02-Q02",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "scientific_equation"
+      },
+      "question": "Larutan amonium bromida (NH₄Br) di dalam air bersifat asam dengan pH kurang dari 7 pada suhu 25 °C. Manakah penjelasan dan persamaan reaksi hidrolisis yang tepat untuk fenomena tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ion Br⁻ bereaksi dengan air menghasilkan HBr dan OH⁻ sehingga larutan bersifat asam."
+        },
+        {
+          "id": "B",
+          "text": "Ion NH₄⁺ dan Br⁻ keduanya terhidrolisis sempurna membentuk amonia dan gas hidrogen."
+        },
+        {
+          "id": "C",
+          "text": "Ion NH₄⁺ mengikat ion OH⁻ dari molekul air membentuk NH₄OH tanpa menghasilkan H⁺ bebas."
+        },
+        {
+          "id": "D",
+          "text": "Ion NH₄⁺ (asam konjugasi dari basa lemah NH₃) mengalami hidrolisis parsial sesuai NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), sedangkan Br⁻ tidak terhidrolisis."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Amonium bromida berasal dari basa lemah (NH₃) dan asam kuat (HBr). Ion bromida (Br⁻) merupakan basa konjugasi amat lemah dari asam kuat HBr sehingga tidak mengalami hidrolisis. Sebaliknya, kation amonium (NH₄⁺) adalah asam konjugasi dari basa lemah NH₃ yang mampu mendonorkan proton ke air: NH₄⁺(aq) + H₂O(l) ⇌ NH₃(aq) + H₃O⁺(aq), menghasilkan ion H₃O⁺ sehingga pH < 7 (Buku Siswa hlm. 22–24).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "22-24",
+          "section": "Bab I, Subbab C.2: Hidrolisis Garam"
+        },
+        "teacher_guide": {
+          "pages": "27, 44-45",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.2"
+        }
+      },
+      "provenance": "Penjelasan mekanisme hidrolisis parsial garam NH₄Br disusun mandiri mengacu konsep hidrolisis kation Buku Siswa hlm. 22–24.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.04 (KIM12-C01-B): Menjelaskan sifat larutan garam berdasarkan reaksi hidrolisis ion penyusunnya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 22-24",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 27, 44-45"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Garam NH₄Br dan formulasi pengecoh ion spektator disusun orisinal untuk menguji pemahaman konseptual hidrolisis."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2103",
+      "phase3_id": "KIM12-C01-M02-Q03",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Sebanyak 50 mL larutan asam lemah monoprotik HA 0,20 M (Ka = 1,0 × 10⁻⁵) dicampurkan tepat ekivalen dengan 50 mL larutan basa kuat KOH 0,20 M pada suhu 25 °C (Kw = 1,0 × 10⁻¹⁴). Berapakah pH larutan garam yang terbentuk setelah pencampuran tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5,00"
+        },
+        {
+          "id": "B",
+          "text": "7,00"
+        },
+        {
+          "id": "C",
+          "text": "9,00"
+        },
+        {
+          "id": "D",
+          "text": "9,15"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mol HA = 50 mL × 0,20 M = 10 mmol dan mol KOH = 50 mL × 0,20 M = 10 mmol. Keduanya tepat habis bereaksi membentuk 10 mmol garam KA dalam volume total 50 + 50 = 100 mL, sehingga [A⁻] = 10 mmol / 100 mL = 0,10 M. Anion A⁻ mengalami hidrolisis menghasilkan OH⁻ (garam bersifat basa): [OH⁻] = √((Kw / Ka) · [A⁻]) = √((1,0 × 10⁻¹⁴ / 1,0 × 10⁻⁵) × 0,10) = √(1,0 × 10⁻¹⁰) = 1,0 × 10⁻⁵ M. Oleh karena itu, pOH = −log(1,0 × 10⁻⁵) = 5,00, dan pH larutan adalah 14 − 5,00 = 9,00. Opsi 5,00 adalah kekeliruan menyamakan pOH dengan pH (Buku Siswa hlm. 22–24; koreksi pagar errata BG hlm. 58–59).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "22-24",
+          "section": "Bab I, Subbab C.2: Hidrolisis Garam"
+        },
+        "teacher_guide": {
+          "pages": "27, 44-45, 58-59",
+          "section": "Panduan Bab I C.2 & Pagar Koreksi Kunci Uraian 3b"
+        }
+      },
+      "provenance": "Soal hidrolisis garam basa tepat ekivalen dirancang mandiri dengan kontrol errata BG hlm. 58–59 agar pOH tidak disalahartikan sebagai pH.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.04 (KIM12-C01-B): Menghitung pH garam terhidrolisis basa secara tepat melalui konversi pOH ke pH",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 22-24",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 44-45, 58-59 (dengan koreksi pH = 14 - pOH)"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario HA + KOH dirancang orisinal memakai konsentrasi bersih dan menempatkan kesalahan tipikal pOH = 5,00 sebagai distraktor diagnostik."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2104",
+      "phase3_id": "KIM12-C01-M02-Q04",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "experimental_table"
+      },
+      "question": "Empat percobaan pencampuran larutan berikut dilakukan di laboratorium:\n(1) 100 mL HCOOH 0,20 M + 100 mL NaOH 0,10 M\n(2) 100 mL HCOOH 0,10 M + 100 mL NaOH 0,10 M\n(3) 100 mL HCl 0,20 M + 100 mL NaOH 0,10 M\n(4) 100 mL HCOOH 0,10 M + 100 mL NaOH 0,20 M\nCampuran manakah yang menghasilkan larutan penyangga (buffer) beserta alasannya yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Campuran (1), karena setelah reaksi masih tersisa 10 mmol asam lemah HCOOH dan terbentuk 10 mmol basa konjugasinya HCOO⁻."
+        },
+        {
+          "id": "B",
+          "text": "Campuran (2), karena seluruh asam lemah dan basa kuat tepat habis membentuk garam HCOONa."
+        },
+        {
+          "id": "C",
+          "text": "Campuran (3), karena HCl tersisa 10 mmol bersama 10 mmol NaCl sehingga mampu mempertahankan pH rendah."
+        },
+        {
+          "id": "D",
+          "text": "Campuran (4), karena sisa basa kuat NaOH bergabung dengan garam HCOONa membentuk penyangga basa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Larutan penyangga asam tersusun atas campuran asam lemah dan basa konjugasinya. Pada campuran (1), n(HCOOH) awal = 20 mmol dan n(NaOH) awal = 10 mmol. NaOH menjadi pereaksi pembatas sehingga bereaksi membentuk 10 mmol HCOO⁻ dan menyisakan 10 mmol HCOOH. Campuran (2) menghasilkan garam terhidrolisis tanpa sisa HCOOH; campuran (3) hanya berisi asam kuat HCl sisa dan garam netral; campuran (4) menyisakan basa kuat berlebih (Buku Siswa hlm. 25–26).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga"
+        },
+        "teacher_guide": {
+          "pages": "28, 45-46",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Analisis perbandingan empat campuran asam format/HCl/NaOH disusun mandiri untuk menguji pemilahan konsep penyangga vs hidrolisis vs pereaksi sisa kuat.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Mendiagnosis pembentukan sistem penyangga dari stoikiometri pencampuran",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45-46"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Keempat set pencampuran disusun orisinal untuk menarget miskonsepsi umum antara titik ekivalen hidrolisis dan daerah penyangga."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2105",
+      "phase3_id": "KIM12-C01-M02-Q05",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Suatu larutan penyangga dibuat dengan mencampurkan 15 mmol asam asetat (CH₃COOH, Ka = 1,8 × 10⁻⁵) dan 5 mmol natrium asetat (CH₃COONa). Ke dalam sistem penyangga tersebut kemudian ditambahkan 50 mL larutan NaOH 0,10 M dan diaduk rata. Berapakah pH larutan penyangga setelah penambahan NaOH tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 − log 5,4"
+        },
+        {
+          "id": "B",
+          "text": "5 + log 1,8"
+        },
+        {
+          "id": "C",
+          "text": "9 + log 1,8"
+        },
+        {
+          "id": "D",
+          "text": "5 − log 1,8"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Jumlah mol OH⁻ yang ditambahkan dari NaOH adalah 50 mL × 0,10 M = 5 mmol. Basa kuat OH⁻ bereaksi dengan komponen asam lemah penyangga: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O. Setelah reaksi: n(CH₃COOH) sisa = 15 − 5 = 10 mmol, sedangkan n(CH₃COO⁻) total = 5 + 5 = 10 mmol. Dengan rumus penyangga asam: [H⁺] = Ka · (n_asam / n_konjugat) = 1,8 × 10⁻⁵ × (10 / 10) = 1,8 × 10⁻⁵ M. Jadi pH akhir = −log(1,8 × 10⁻⁵) = 5 − log 1,8 (Buku Siswa hlm. 25–26).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 5,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga"
+        },
+        "teacher_guide": {
+          "pages": "28, 45-46",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Skenario penambahan basa kuat ke dalam buffer asetat dengan rasio awal 3:1 disusun mandiri berdasarkan prinsip kerja larutan penyangga Buku Siswa hlm. 25–26.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Menganalisis perubahan komposisi dan pH larutan penyangga akibat penambahan basa kuat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45-46"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Angka 15 mmol, 5 mmol, dan +5 mmol NaOH dirancang orisinal agar rasio konjugasi akhir menjadi 1:1 secara bersih."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-B-2106",
+      "phase3_id": "KIM12-C01-M02-Q06",
+      "primary_competency": "KIM12-C01-B",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "contextual_science"
+      },
+      "question": "Dalam plasma darah manusia bekerja sistem penyangga asam karbonat–bikarbonat melalui kesetimbangan berikut:\nCO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)\nKetika seseorang mengalami hiperventilasi (bernapas terlalu cepat dan dalam), banyak gas CO₂ terbuang melalui paru-paru. Dampak langsung fenomena tersebut terhadap kesetimbangan dan kondisi darah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kesetimbangan bergeser ke kanan sehingga [H⁺] meningkat dan terjadi asidosis respiratorik."
+        },
+        {
+          "id": "B",
+          "text": "Kesetimbangan bergeser ke kiri sehingga [H⁺] menurun dan pH darah naik melampaui rentang normal (alkalosis)."
+        },
+        {
+          "id": "C",
+          "text": "Kesetimbangan tidak tergeser karena [HCO₃⁻] tetap konstan selama bernapas."
+        },
+        {
+          "id": "D",
+          "text": "Konsentrasi H₂CO₃ meningkat drastis sehingga pH darah turun di bawah 7,35."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Saat hiperventilasi mengeluarkan banyak gas CO₂, konsentrasi CO₂ terlarut turun sehingga kesetimbangan CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ bergeser ke arah kiri untuk menggantikan CO₂ yang berkurang. Pergeseran ke kiri menurunkan konsentrasi ion H⁺ bebas sehingga pH darah meningkat di atas rentang normal (~7,35–7,45), menimbulkan kondisi alkalosis (Buku Siswa hlm. 25–26).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "25-26",
+          "section": "Bab I, Subbab C.3: Larutan Penyangga dalam Tubuh (Asidosis dan Alkalosis)"
+        },
+        "teacher_guide": {
+          "pages": "28, 45",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.3"
+        }
+      },
+      "provenance": "Studi kasus fisiologis hiperventilasi dan pergeseran buffer bikarbonat disusun mandiri merujuk konteks asidosis/alkalosis pada Buku Siswa hlm. 25–26.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.05 (KIM12-C01-B): Menganalisis peran dan pergeseran larutan penyangga dalam sistem biologis darah",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 25-26 (Aktivitas 1.4)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 45"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Penalaran kausal antara laju pelepasan CO₂, prinsip Le Chatelier, dan pH darah dirumuskan mandiri secara konseptual."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-C-3101",
+      "phase3_id": "KIM12-C01-M03-Q01",
+      "primary_competency": "KIM12-C01-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Sebanyak 100 mL larutan BaCl₂ 0,15 M direaksikan dengan 100 mL larutan Na₂SO₄ 0,10 M hingga seluruh reaksi pengendapan selesai membentuk endapan putih barium sulfat (BaSO₄, Mr = 233 g/mol) menurut persamaan setara:\nBaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)\nMassa endapan BaSO₄ yang dihasilkan dan konsentrasi ion Ba²⁺ yang tersisa dalam larutan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3,50 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,050 M"
+        },
+        {
+          "id": "B",
+          "text": "2,33 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,025 M"
+        },
+        {
+          "id": "C",
+          "text": "2,33 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,050 M"
+        },
+        {
+          "id": "D",
+          "text": "1,17 g endapan BaSO₄ dan sisa [Ba²⁺] = 0,025 M"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mol awal BaCl₂ = 100 mL × 0,15 M = 15 mmol dan mol awal Na₂SO₄ = 100 mL × 0,10 M = 10 mmol. Karena koefisien reaksi BaCl₂ : Na₂SO₄ = 1 : 1, maka Na₂SO₄ menjadi pereaksi pembatas (10 mmol habis bereaksi). Mol BaSO₄(s) yang terbentuk = 10 mmol = 0,010 mol, sehingga massanya = 0,010 mol × 233 g/mol = 2,33 g. Sisa Ba²⁺ dalam larutan adalah 15 − 10 = 5 mmol dalam volume campuran 200 mL, sehingga [Ba²⁺] sisa = 5 mmol / 200 mL = 0,025 M (Buku Siswa hlm. 27–30).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "27-30",
+          "section": "Bab I, Subbab C.4: Stoikiometri Larutan (Reaksi Pengendapan)"
+        },
+        "teacher_guide": {
+          "pages": "28, 46-47",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.4"
+        }
+      },
+      "provenance": "Soal stoikiometri pengendapan BaSO₄ disusun mandiri menggunakan pasangan reagen yang benar-benar menghasilkan endapan sukar larut (menghindari errata CaCl₂(s)).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.06 (KIM12-C01-C): Menentukan besaran massa produk endapan dan konsentrasi ion sisa pada stoikiometri larutan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 27-30 (tanpa mengadopsi reaksi keliru CaCl₂ hlm. 30)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 46-47"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Sistem BaCl₂ + Na₂SO₄ → BaSO₄(s) dipilih orisinal karena valid secara kimiawi dan menguji pembagian mol sisa dengan volume total campuran."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-C-3102",
+      "phase3_id": "KIM12-C01-M03-Q02",
+      "primary_competency": "KIM12-C01-C",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Untuk menentukan kadar suatu larutan asam sulfat (H₂SO₄), diambil 20,0 mL sampel H₂SO₄ lalu dititrasi menggunakan larutan standar NaOH 0,20 M. Titik akhir titrasi yang mendekati titik ekivalen tercapai tepat ketika volume NaOH yang terpakai sebanyak 30,0 mL. Berapakah kemolaran larutan H₂SO₄ tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,15 M"
+        },
+        {
+          "id": "B",
+          "text": "0,30 M"
+        },
+        {
+          "id": "C",
+          "text": "0,60 M"
+        },
+        {
+          "id": "D",
+          "text": "0,13 M"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Persamaan reaksi netralisasi setara: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l). Pada titik ekivalen, jumlah mol H⁺ sama dengan jumlah mol OH⁻ (2 · M_asam · V_asam = 1 · M_basa · V_basa). Mol OH⁻ = 0,20 M × 30,0 mL = 6,0 mmol, sehingga mol H₂SO₄ = 1/2 × 6,0 mmol = 3,0 mmol. Oleh karena itu, M(H₂SO₄) = 3,0 mmol / 20,0 mL = 0,15 M (Buku Siswa hlm. 29–34).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "29-34",
+          "section": "Bab I, Subbab C.4–C.5: Netralisasi dan Titrasi Asam Basa"
+        },
+        "teacher_guide": {
+          "pages": "28, 46-48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.4–C.5"
+        }
+      },
+      "provenance": "Perhitungan kadar asam diprotik pada titrasi netralisasi disusun mandiri merujuk konsep ekivalensi mol ion H⁺ dan OH⁻ Buku Siswa hlm. 29–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.06 (KIM12-C01-C): Menghitung konsentrasi larutan analit dari data volume titrasi netralisasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 29-34",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 46-48"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Diprotik H₂SO₄ dipilih orisinal untuk menguji apakah peserta didik memperhitungkan valensi 2 pada rasio stoikiometri."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-C-3103",
+      "phase3_id": "KIM12-C01-M03-Q03",
+      "primary_competency": "KIM12-C01-C",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "graph_interpretation"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/kurva-titrasi-asam-lemah.svg",
+        "alt": "Kurva titrasi 25,0 mL asam HA 0,10 M oleh larutan NaOH 0,10 M dari volume 0 hingga 40 mL. Kurva berawal di pH 3,00, melewati daerah penyangga yang datar dengan titik 12,5 mL ber-pH 5,00, melonjak tajam melewati pH 7 hingga titik ekivalen pada volume NaOH 25,0 mL dengan pH 8,85, lalu mendatar pada pH sekitar 12,4 di volume 40 mL.",
+        "caption": "Kurva perubahan pH selama titrasi 25,0 mL asam HA 0,10 M oleh NaOH 0,10 M."
+      },
+      "question": "Perhatikan grafik kurva titrasi 25,0 mL larutan asam monoprotik HA 0,10 M dengan larutan NaOH 0,10 M hingga volume 40 mL. Berdasarkan bentuk kurva serta koordinat titik setengah ekivalen (12,5 mL; pH = 5,00) dan titik ekivalen (25,0 mL; pH = 8,85), kesimpulan manakah yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "HA adalah asam kuat dengan Ka = 1,0 × 10⁻³, sedangkan pH ekivalen di atas 7 terjadi karena NaOH masih tersisa pada 25,0 mL."
+        },
+        {
+          "id": "B",
+          "text": "HA adalah asam lemah dengan Ka = 1,0 × 10⁻⁸, dan pada volume 12,5 mL seluruh asam telah habis menjadi garam."
+        },
+        {
+          "id": "C",
+          "text": "HA adalah asam lemah dengan Ka = 1,0 × 10⁻⁵ (karena pada titik setengah ekivalen [HA] = [A⁻] sehingga pH = pKa = 5,00), dan pH ekivalen 8,85 disebabkan hidrolisis anion A⁻."
+        },
+        {
+          "id": "D",
+          "text": "HA adalah basa lemah yang menghasilkan pH basa di titik ekivalen akibat kelebihan ion H⁺."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada volume awal 0 mL, asam 0,10 M memiliki pH = 3,00 (> 1,0) yang membuktikan HA terionisasi sebagian (asam lemah). Pada penambahan 12,5 mL NaOH (tepat setengah volume ekivalen 25,0 mL), jumlah mol HA tersisa sama dengan mol basa konjugasinya A⁻, sehingga [H⁺] = Ka · ([HA]/[A⁻]) = Ka, maka pKa = pH = 5,00 atau Ka = 1,0 × 10⁻⁵. Pada titik ekivalen 25,0 mL, seluruh HA dan NaOH habis membentuk garam NaA yang anionnya (A⁻) terhidrolisis menghasilkan OH⁻ sehingga pH = 8,85 (> 7) (Buku Siswa hlm. 31–34).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "31-34",
+          "section": "Bab I, Subbab C.5: Titrasi Asam Basa (Kurva Titrasi)"
+        },
+        "teacher_guide": {
+          "pages": "28, 48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.5"
+        }
+      },
+      "provenance": "Grafik SVG dan skenario inferensi kurva titrasi disusun mandiri berdasar konsep daerah penyangga dan hidrolisis ekivalen Buku Siswa hlm. 31–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.08 (KIM12-C01-C): Menganalisis kurva titrasi asam lemah oleh basa kuat untuk menyimpulkan sifat dan Ka analit",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 31-34 (Gambar 1.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 48"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Kurva titrasi 0–40 mL dan koordinat pH dimodelkan mandiri secara matematis agar menampilkan daerah sebelum, tepat, dan sesudah ekivalen (mengatasi celah BS hlm. 64)."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-C-3104",
+      "phase3_id": "KIM12-C01-M03-Q04",
+      "primary_competency": "KIM12-C01-C",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "evaluate",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "evaluation",
+        "stimulus_type": "graph_plus_table"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/kurva-titrasi-asam-lemah.svg",
+        "alt": "Kurva titrasi 25,0 mL asam HA 0,10 M oleh NaOH 0,10 M dengan bagian landai daerah penyangga pada pH sekitar 4 hingga 5,6 (volume 5–20 mL) serta bagian lonjakan curam antara pH 7 hingga 11 yang memuat titik ekivalen pada volume 25,0 mL dan pH 8,85.",
+        "caption": "Kurva titrasi HA oleh NaOH untuk evaluasi pemilihan indikator asam-basa."
+      },
+      "question": "Dengan merujuk kurva titrasi HA 0,10 M oleh NaOH 0,10 M tersebut dan data trayek pH empat indikator berikut:\n• Metil jingga: pH 3,1–4,4\n• Metil merah: pH 4,4–6,2\n• Bromotimol biru: pH 6,0–7,6\n• Fenolftalein: pH 8,2–10,0\nEvaluasi pemilihan indikator mana yang paling tepat untuk menentukan titik akhir titrasi ini beserta konsekuensi kesalahan jika memilih Metil jingga?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bromotimol biru paling tepat karena selalu berubah warna tepat di titik netral pH 7,0; Metil jingga akan menunda perubahan warna melebihi 25,0 mL."
+        },
+        {
+          "id": "B",
+          "text": "Metil merah paling tepat karena berada di tengah rentang pH keseluruhan 0–14; Metil jingga memberikan hasil yang sama persis dengan ekivalen."
+        },
+        {
+          "id": "C",
+          "text": "Fenolftalein paling tepat karena pH 8,85 terletak di luar kurva lonjakan curam sehingga perubahan warna tertunda jauh setelah 35 mL."
+        },
+        {
+          "id": "D",
+          "text": "Fenolftalein paling tepat karena trayek pH-nya (8,2–10,0) tepat mencakup titik ekivalen 8,85 pada bagian curam kurva; jika memakai Metil jingga, warna berubah jauh lebih dini di daerah penyangga (V < 12,5 mL)."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Indikator yang akurat harus memiliki trayek perubahan warna yang terletak di bagian curam kurva sekitar titik ekivalen agar selisih volume antara titik akhir dan titik ekivalen (25,0 mL) minimal. Karena titik ekivalen berada pada pH 8,85 di bagian vertikal kurva (sekitar pH 7–11), Fenolftalein (trayek 8,2–10,0) memberikan perubahan warna tajam tepat saat ekivalen. Sebaliknya, trayek Metil jingga (3,1–4,4) berada di daerah penyangga awal sebelum 12,5 mL sehingga titrasi akan berhenti jauh sebelum titik ekivalen tercapai (kesalahan negatif volume sangat besar) (Buku Siswa hlm. 31–34).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 5,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "31-34",
+          "section": "Bab I, Subbab C.5: Indikator dan Kurva Titrasi Asam Basa"
+        },
+        "teacher_guide": {
+          "pages": "28, 48",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.5"
+        }
+      },
+      "provenance": "Evaluasi pemilihan indikator berbasis kurva titrasi lemah-kuat dan analisis arah galat disusun mandiri merujuk trayek indikator Buku Siswa hlm. 32–34.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.08 (KIM12-C01-C): Mengevaluasi kesesuaian indikator dan risiko galat titrasi berdasarkan kurva pH-volume",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 31-34 (Gambar 1.7 & 1.9)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 28, 48"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Integrasi data trayek pH empat indikator dengan kurva titrasi HA–NaOH disusun orisinal untuk mengukur evaluasi prosedural C5 secara objektif."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-D-4101",
+      "phase3_id": "KIM12-C01-M04-Q01",
+      "primary_competency": "KIM12-C01-D",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Pada suhu 25 °C, kelarutan molar garam sukar larut besi(II) hidroksida, Fe(OH)₂, di dalam air murni sebesar s = 1,0 × 10⁻⁵ mol/L. Berapakah nilai hasil kali kelarutan (Ksp) Fe(OH)₂ pada suhu tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4,0 × 10⁻¹⁵"
+        },
+        {
+          "id": "B",
+          "text": "1,0 × 10⁻¹⁰"
+        },
+        {
+          "id": "C",
+          "text": "2,0 × 10⁻¹⁵"
+        },
+        {
+          "id": "D",
+          "text": "2,7 × 10⁻¹⁹"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kesetimbangan kelarutan besi(II) hidroksida adalah: Fe(OH)₂(s) ⇌ Fe²⁺(aq) + 2OH⁻(aq). Jika kelarutan molar Fe(OH)₂ adalah s, maka pada keadaan jenuh [Fe²⁺] = s dan [OH⁻] = 2s. Dengan demikian Ksp = [Fe²⁺][OH⁻]² = (s)(2s)² = 4s³. Substitusi s = 1,0 × 10⁻⁵ M menghasilkan Ksp = 4 × (1,0 × 10⁻⁵)³ = 4,0 × 10⁻¹⁵ (Buku Siswa hlm. 35–36).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "35-36",
+          "section": "Bab I, Subbab C.6: Kelarutan dan Hasil Kali Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29, 47",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Perhitungan konversi kelarutan molar ke Ksp senyawa tipe AB₂ disusun mandiri berdasarkan hubungan stoikiometri Ksp Buku Siswa hlm. 35–36.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.09 (KIM12-C01-D): Menghubungkan kelarutan molar (s) dengan tetapan hasil kali kelarutan (Ksp)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 35-36",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29, 47"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Senyawa Fe(OH)₂ dan nilai s dipilih mandiri untuk membedakan stoikiometri 4s³ dari jebakan s² (AB), 2s³ (lupa mengkuadratkan angka 2), dan 27s⁴ (AB₃)."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-D-4102",
+      "phase3_id": "KIM12-C01-M04-Q02",
+      "primary_competency": "KIM12-C01-D",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Sebanyak 50 mL larutan BaCl₂ 4,0 × 10⁻⁴ M dicampurkan dengan 50 mL larutan Na₂SO₄ 2,0 × 10⁻⁵ M pada suhu 25 °C. Diketahui Ksp BaSO₄ pada suhu 25 °C adalah 1,1 × 10⁻¹⁰. Bagaimanakah nilai kuosien reaksi (Qsp) dan kondisi pengendapan setelah pencampuran?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qsp = 8,0 × 10⁻⁹ > Ksp, namun belum terbentuk endapan karena jumlah mol ion masih sangat kecil."
+        },
+        {
+          "id": "B",
+          "text": "Qsp = 8,0 × 10⁻⁹ < Ksp sehingga larutan tetap jernih tanpa endapan."
+        },
+        {
+          "id": "C",
+          "text": "Qsp = 2,0 × 10⁻¹¹ < Ksp sehingga belum terbentuk endapan BaSO₄."
+        },
+        {
+          "id": "D",
+          "text": "Qsp = 2,0 × 10⁻⁹ > Ksp sehingga terbentuk endapan BaSO₄."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Setelah pencampuran 50 mL + 50 mL = 100 mL (pengenceran menjadi 2 kali volume awal), konsentrasi masing-masing ion menjadi separuh dari semula: [Ba²⁺] = (50 / 100) × 4,0 × 10⁻⁴ M = 2,0 × 10⁻⁴ M, dan [SO₄²⁻] = (50 / 100) × 2,0 × 10⁻⁵ M = 1,0 × 10⁻⁵ M. Kuosien reaksi Qsp = [Ba²⁺][SO₄²⁻] = (2,0 × 10⁻⁴)(1,0 × 10⁻⁵) = 2,0 × 10⁻⁹. Karena Qsp (2,0 × 10⁻⁹) > Ksp (1,1 × 10⁻¹⁰), larutan lewat jenuh sehingga terbentuk endapan BaSO₄ (Buku Siswa hlm. 36–37).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "36-37",
+          "section": "Bab I, Subbab C.6: Memprediksi Pembentukan Endapan (Qsp vs Ksp)"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Soal prediksi pengendapan BaSO₄ disusun mandiri menggunakan konsep kuosien ion Qsp pada Buku Siswa hlm. 36–37 dan nilai Ksp bersih.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.10 (KIM12-C01-D): Memprediksi pembentukan endapan pada pencampuran larutan menggunakan Qsp dan Ksp",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 36-37 (Tabel 1.3 BaSO₄ dikoreksi dari typo BaCO₄)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Konsentrasi awal dipilih orisinal untuk menguji apakah siswa mengingat faktor pengenceran volume total sebelum menghitung Qsp."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-D-4103",
+      "phase3_id": "KIM12-C01-M04-Q03",
+      "primary_competency": "KIM12-C01-D",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Diketahui Ksp AgCl pada suhu 25 °C sebesar 1,8 × 10⁻¹⁰. Jika padatan AgCl dilarutkan ke dalam larutan CaCl₂ 0,010 M (terdisosiasi sempurna menjadi Ca²⁺ dan 2Cl⁻), berapakah kelarutan molar AgCl di dalam larutan tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,8 × 10⁻⁸ mol/L"
+        },
+        {
+          "id": "B",
+          "text": "9,0 × 10⁻⁹ mol/L"
+        },
+        {
+          "id": "C",
+          "text": "1,34 × 10⁻⁵ mol/L"
+        },
+        {
+          "id": "D",
+          "text": "9,0 × 10⁻⁸ mol/L"
+        }
+      ],
+      "answer": "B",
+      "explanation": "CaCl₂ 0,010 M terdisosiasi sempurna sesuai CaCl₂(aq) → Ca²⁺(aq) + 2Cl⁻(aq), sehingga menghasilkan [Cl⁻] = 2 × 0,010 M = 0,020 M = 2,0 × 10⁻² M. Misalkan kelarutan AgCl dalam larutan ini adalah s, maka [Ag⁺] = s dan [Cl⁻] total = (0,020 + s) ≈ 0,020 M (karena s ≪ 0,020 M). Dari Ksp = [Ag⁺][Cl⁻] diperoleh 1,8 × 10⁻¹⁰ = s × (2,0 × 10⁻²), sehingga s = 1,8 × 10⁻¹⁰ / (2,0 × 10⁻²) = 9,0 × 10⁻⁹ mol/L (Buku Siswa hlm. 36–37).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "36-37",
+          "section": "Bab I, Subbab C.6: Pengaruh Ion Senama terhadap Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Perhitungan efek ion senama AgCl dalam CaCl₂ disusun mandiri mengacu kesetimbangan Ksp Buku Siswa hlm. 36–37.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.09 (KIM12-C01-D): Menghitung kelarutan garam sukar larut akibat keberadaan ion senama",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 36-37",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pemilihan CaCl₂ (menghasilkan 2 ion Cl⁻) disusun orisinal sebagai penguji ketelitian siswa terhadap koefisien disosiasi sumber ion senama."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-D-4104",
+      "phase3_id": "KIM12-C01-M04-Q04",
+      "primary_competency": "KIM12-C01-D",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "quantitative_plus_conceptual"
+      },
+      "question": "Magnesium hidroksida, Mg(OH)₂ (Ksp = 1,8 × 10⁻¹¹ pada 25 °C), berada dalam larutan penyangga bersuhu 25 °C yang dijaga pada pH = 12. Berapakah kelarutan Mg(OH)₂ dalam larutan tersebut, dan bagaimana kecenderungan kelarutannya apabila ke dalam campuran ditambahkan asam hingga pH turun?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelarutan = 1,8 × 10⁻⁹ M; kelarutan menurun saat pH turun karena ion H⁺ menekan disosiasi Mg(OH)₂."
+        },
+        {
+          "id": "B",
+          "text": "Kelarutan = 1,8 × 10⁻⁷ M; kelarutan tetap konstan karena nilai Ksp hanya bergantung pada suhu."
+        },
+        {
+          "id": "C",
+          "text": "Kelarutan = 1,8 × 10⁻⁷ M; kelarutan meningkat saat pH turun karena ion H⁺ mengikat OH⁻ sehingga kesetimbangan bergeser ke kanan."
+        },
+        {
+          "id": "D",
+          "text": "Kelarutan = 4,5 × 10⁻⁸ M; kelarutan meningkat saat pH turun karena ion Mg²⁺ bereaksi membentuk gas H₂."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada pH = 12 (25 °C), pOH = 14 − 12 = 2, sehingga [OH⁻] = 1,0 × 10⁻² M dijaga konstan oleh larutan penyangga. Dari Ksp = [Mg²⁺][OH⁻]² diperoleh 1,8 × 10⁻¹¹ = s × (1,0 × 10⁻²)² = s × 1,0 × 10⁻⁴, sehingga s = 1,8 × 10⁻⁷ M. Apabila pH diturunkan dengan menambahkan asam, ion H⁺ menetralkan OH⁻ bebas (menurunkan [OH⁻]). Sesuai asas Le Chatelier pada Mg(OH)₂(s) ⇌ Mg²⁺(aq) + 2OH⁻(aq), berkurangnya produk OH⁻ menggeser kesetimbangan ke kanan sehingga makin banyak Mg(OH)₂ yang larut (Buku Siswa hlm. 35–37).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 5,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "35-37",
+          "section": "Bab I, Subbab C.6: Pengaruh pH terhadap Kelarutan dan Hasil Kali Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Analisis kuantitatif dan kausal pengaruh pH pada kelarutan Mg(OH)₂ disusun mandiri berdasarkan kesetimbangan heterogen Buku Siswa hlm. 35–37.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.11 (KIM12-C01-D): Menganalisis hubungan pH dengan kelarutan dan hasil kali kelarutan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 35-37",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario memadukan kalkulasi kelarutan pada buffer pH 12 dan penalaran pergeseran kesetimbangan ketika pH diturunkan secara orisinal."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-E-5101",
+      "phase3_id": "KIM12-C01-M05-Q01",
+      "primary_competency": "KIM12-C01-E",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "data_comparison"
+      },
+      "question": "Empat wadah berisi larutan berair pada tekanan 1 atm dibandingkan titik didihnya sebagai berikut:\n(1) Larutan urea 0,20 m\n(2) Larutan glukosa 0,30 m\n(3) Larutan NaCl 0,20 m (elektrolit kuat biner)\n(4) Larutan MgCl₂ 0,15 m (elektrolit kuat terner)\nDengan mengasumsikan disosiasi sempurna pada larutan elektrolit, larutan manakah yang memiliki titik didih paling tinggi dan penurunan tekanan uap paling besar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Larutan glukosa 0,30 m karena memiliki molalitas zat terlarut murni paling besar."
+        },
+        {
+          "id": "B",
+          "text": "Larutan NaCl 0,20 m karena tersusun dari kation Na⁺ dan Cl⁻ dengan konsentrasi m awal terbesar di antara elektrolit."
+        },
+        {
+          "id": "C",
+          "text": "Larutan MgCl₂ 0,15 m karena menghasilkan konsentrasi partikel efektif m · i terbesar (0,45 m)."
+        },
+        {
+          "id": "D",
+          "text": "Larutan urea 0,20 m dan NaCl 0,20 m memiliki titik didih identik karena molalitasnya sama."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sifat koligatif bergantung pada jumlah total partikel zat terlarut per satuan massa pelarut (m · i). Untuk nonelektrolit (i = 1): urea = 0,20 × 1 = 0,20 m dan glukosa = 0,30 × 1 = 0,30 m. Untuk elektrolit kuat (α ≈ 1): NaCl (Na⁺ + Cl⁻, i = 2) = 0,20 × 2 = 0,40 m, sedangkan MgCl₂ (Mg²⁺ + 2Cl⁻, i = 3) = 0,15 × 3 = 0,45 m. Karena MgCl₂ menghasilkan molalitas partikel efektif tertinggi (0,45 m), larutan ini mengalami ΔTb dan ΔP paling besar (Buku Siswa hlm. 38–49).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "38-49",
+          "section": "Bab I, Subbab D: Sifat Koligatif Larutan Elektrolit dan Nonelektrolit"
+        },
+        "teacher_guide": {
+          "pages": "29-31, 49-51",
+          "section": "Panduan Pembelajaran Bab I, Subbab D"
+        }
+      },
+      "provenance": "Perbandingan empat larutan berbeda valensi disusun mandiri untuk menguji pemahaman koligatif berbasis jumlah partikel efektif.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Membandingkan sifat koligatif larutan nonelektrolit dan elektrolit berdasarkan jumlah partikel",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 38-49",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29-31, 49-51"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Kombinasi molalitas dan jumlah ion (0,15 m × 3 = 0,45 vs 0,20 m × 2 = 0,40) disusun orisinal guna membongkar miskonsepsi bahwa molalitas terbesar selalu memberi koligatif terbesar."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-E-5102",
+      "phase3_id": "KIM12-C01-M05-Q02",
+      "primary_competency": "KIM12-C01-E",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "quantitative_context"
+      },
+      "question": "Sebanyak 6,0 g urea (CO(NH₂)₂, Mr = 60 g/mol, nonelektrolit) dilarutkan sempurna ke dalam 250 g air murni pada tekanan 1 atm. Diketahui titik beku air murni = 0,0 °C, tetapan penurunan titik beku air Kf = 1,86 °C·kg/mol, dan tetapan kenaikan titik didih air Kb = 0,52 °C·kg/mol. Berapakah titik beku larutan urea tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−0,744 °C"
+        },
+        {
+          "id": "B",
+          "text": "+0,744 °C"
+        },
+        {
+          "id": "C",
+          "text": "−0,208 °C"
+        },
+        {
+          "id": "D",
+          "text": "−0,186 °C"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Mol urea = 6,0 g / 60 g/mol = 0,10 mol. Massa pelarut air = 250 g = 0,25 kg, sehingga molalitas m = 0,10 mol / 0,25 kg = 0,40 mol/kg. Karena urea nonelektrolit (i = 1), penurunan titik beku ΔTf = m · Kf = 0,40 × 1,86 = 0,744 °C. Titik beku larutan berada di bawah titik beku air murni: Tf = Tf° − ΔTf = 0,0 − 0,744 = −0,744 °C. (Opsi +0,744 °C merupakan kekeliruan mengabaikan tanda penurunan; −0,208 °C tertukar memakai Kb) (Buku Siswa hlm. 45–47; pagar koreksi errata BS 52 / BG 51).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "45-47",
+          "section": "Bab I, Subbab D.2: Penurunan Titik Beku Larutan"
+        },
+        "teacher_guide": {
+          "pages": "30, 50-51",
+          "section": "Panduan Bab I D.2 (dengan koreksi tanda negatif Tf)"
+        }
+      },
+      "provenance": "Perhitungan titik beku larutan urea dalam 250 g air disusun mandiri dengan pagar kontrol errata BS hlm. 52 dan BG hlm. 51.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menghitung titik beku larutan menggunakan massa pelarut dan tetapan Kf secara tepat",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 45-47 (mengoreksi pertukaran Kf/Kb hlm. 52)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 30, 50-51 (mengoreksi tanda positif Tf)"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Massa zat dan pelarut (6,0 g dalam 250 g air) disusun orisinal dengan pencantuman massa pelarut murni secara eksplisit dan distraktor berbasis errata."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-E-5103",
+      "phase3_id": "KIM12-C01-M05-Q03",
+      "primary_competency": "KIM12-C01-E",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "contextual_quantitative"
+      },
+      "question": "Untuk menyiapkan 500 mL larutan infus glukosa (C₆H₁₂O₆, Mr = 180 g/mol, nonelektrolit) agar bersifat isotonik dengan cairan darah yang memiliki tekanan osmotik π = 7,38 atm pada suhu 27 °C (300 K; R = 0,082 L·atm·mol⁻¹·K⁻¹), massa glukosa yang harus dilarutkan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "54,0 g"
+        },
+        {
+          "id": "B",
+          "text": "13,5 g"
+        },
+        {
+          "id": "C",
+          "text": "18,0 g"
+        },
+        {
+          "id": "D",
+          "text": "27,0 g"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Menggunakan persamaan tekanan osmotik larutan nonelektrolit π = M · R · T, diperoleh kemolaran larutan glukosa yang dibutuhkan: M = π / (R · T) = 7,38 / (0,082 × 300) = 7,38 / 24,6 = 0,30 M. Dalam volume 500 mL = 0,50 L, mol glukosa = 0,30 mol/L × 0,50 L = 0,15 mol. Massa glukosa yang harus dilarutkan = 0,15 mol × 180 g/mol = 27,0 g (Buku Siswa hlm. 50–51).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "50-51",
+          "section": "Bab I, Subbab D.4: Tekanan Osmosis Larutan"
+        },
+        "teacher_guide": {
+          "pages": "31, 51",
+          "section": "Panduan Pembelajaran Bab I, Subbab D.4"
+        }
+      },
+      "provenance": "Skenario penyiapan cairan infus isotonik glukosa disusun mandiri mengacu aplikasi tekanan osmotik Buku Siswa hlm. 50–51.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menerapkan persamaan tekanan osmotik untuk menentukan massa zat terlarut larutan isotonik",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 50-51",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 31, 51"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Nilai π = 7,38 atm dan T = 300 K dipilih orisinal agar hasil bagi R·T memberi molaritas eksak 0,30 M tanpa pembulatan."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-E-5104",
+      "phase3_id": "KIM12-C01-M05-Q04",
+      "primary_competency": "KIM12-C01-E",
+      "secondary_competencies": [],
+      "difficulty_label": "hard",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "diagram_interpretation"
+      },
+      "media": {
+        "type": "image",
+        "src": "kimia/ch1/diagram-fasa-koligatif.svg",
+        "alt": "Diagram fasa P-T air murni (kurva biru utuh) dan larutan nonelektrolit (kurva kuning putus-putus) yang menunjukkan titik tripel T0 (air) dan T1 (larutan) di bawahnya. Pada garis tekanan konstan P = 1 atm, kurva padat-cair dan cair-gas terpotong secara berurutan dari suhu terendah ke tertinggi pada titik K (batas padat-cair larutan), L (batas padat-cair air murni), M (batas cair-gas air murni), dan N (batas cair-gas larutan).",
+        "caption": "Diagram fasa P–T air murni dan larutan nonelektrolit dengan titik potong K, L, M, N pada P = 1 atm."
+      },
+      "question": "Perhatikan diagram fasa P–T pelarut murni (air) dan larutan nonelektrolit pada gambar. Pada tekanan tetap 1 atm, garis batas kesetimbangan fasa terpotong di titik K, L, M, dan N. Pernyataan analisis manakah yang paling tepat mengenai besaran sifat koligatif dan penyebab pergeseran kurva pada diagram tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segmen L–M menyatakan kenaikan titik didih larutan, sedangkan pergeseran kurva cair–gas ke bawah terjadi karena zat terlarut mempercepat laju penguapan pelarut."
+        },
+        {
+          "id": "B",
+          "text": "Segmen K–L menyatakan penurunan titik beku (ΔTf), segmen M–N menyatakan kenaikan titik didih (ΔTb), dan kurva kesetimbangan cair–gas larutan bergeser ke bawah karena partikel zat terlarut menurunkan tekanan uap jenuh pelarut."
+        },
+        {
+          "id": "C",
+          "text": "Segmen K–L menyatakan kenaikan titik beku (ΔTf), sedangkan titik N menunjukkan titik beku larutan karena berada pada fasa gas."
+        },
+        {
+          "id": "D",
+          "text": "Titik tripel larutan (T₁) bergeser lebih tinggi di atas T₀ akibat berkurangnya tekanan uap larutan dibandingkan air murni."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pada tekanan konstan 1 atm, titik L adalah titik beku air murni (0 °C) dan K adalah titik beku larutan (< 0 °C), sehingga selisih suhu K–L merupakan penurunan titik beku (ΔTf). Titik M adalah titik didih air murni (100 °C) dan N adalah titik didih larutan (> 100 °C), sehingga selisih M–N merupakan kenaikan titik didih (ΔTb). Keberadaan partikel zat terlarut nonvolatil di permukaan menurunkan kecenderungan molekul air menguap sehingga tekanan uap larutan lebih rendah pada setiap suhu; akibatnya kurva batas cair–gas larutan bergeser ke bawah dan memperluas daerah fasa cair (Buku Siswa hlm. 42, 49–50).",
+      "gameplay": {
+        "correct_damage": 150,
+        "base_xp": 20,
+        "wrong_penalty": 5,
+        "attack_type": "heavy"
+      },
+      "estimated_time_seconds": 120,
+      "source": {
+        "student_book": {
+          "pages": "42, 49-50",
+          "section": "Bab I, Subbab D.1 & D.3: Penurunan Tekanan Uap dan Diagram Fasa"
+        },
+        "teacher_guide": {
+          "pages": "30-31",
+          "section": "Panduan Pembelajaran Bab I, Subbab D"
+        }
+      },
+      "provenance": "Diagram fasa P–T bertitik K, L, M, N dan analisis spasial pergeseran fasa disusun mandiri merujuk konsep Gambar 1.16 Buku Siswa hlm. 50.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.12 (KIM12-C01-E): Menafsirkan diagram fasa P–T untuk menjelaskan ΔTf, ΔTb, dan ΔP secara terpadu",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 42, 49-50 (Gambar 1.16)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 30-31"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Pelabelan netral K–L–M–N pada diagram P–T dibuat orisinal agar peserta didik membaca makna fisik wilayah fasa alih-alih menghafal huruf teks buku."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-F-6101",
+      "phase3_id": "KIM12-C01-M06-Q01",
+      "primary_competency": "KIM12-C01-F",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "experimental_table"
+      },
+      "question": "Tiga campuran (X, Y, dan Z) dalam air diuji di laboratorium dan menghasilkan pengamatan berikut:\n• Campuran X: jernih, berkas cahaya senter tidak tampak terhambur, lolos kertas saring biasa maupun membran ultra.\n• Campuran Y: tampak homogen secara visual tetapi keruh, berkas cahaya senter terlihat jelas jalurnya, lolos kertas saring biasa namun tertahan membran ultra.\n• Campuran Z: keruh, cepat mengendap saat didiamkan, tertahan oleh kertas saring biasa.\nIdentifikasi berurutan ketiga campuran X, Y, dan Z tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "X = koloid, Y = larutan sejati, Z = suspensi"
+        },
+        {
+          "id": "B",
+          "text": "X = larutan sejati, Y = koloid, Z = suspensi"
+        },
+        {
+          "id": "C",
+          "text": "X = larutan sejati, Y = suspensi, Z = koloid"
+        },
+        {
+          "id": "D",
+          "text": "X = suspensi, Y = koloid, Z = larutan sejati"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Larutan sejati (X) berukuran partikel < 1 nm sehingga homogen sempurna, tidak menghamburkan cahaya (efek Tyndall negatif), dan menembus kertas saring maupun membran ultra. Koloid (Y) berukuran partikel 1–100 nm yang cukup besar untuk menghamburkan berkas cahaya (efek Tyndall positif), stabil saat didiamkan, dan lolos saring biasa tetapi tertahan penyaring ultra. Suspensi (Z) berukuran > 100 nm sehingga tidak stabil (mudah mengendap) dan tertahan kertas saring biasa (Buku Siswa hlm. 52–53, 56).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "52-53, 56",
+          "section": "Bab I, Subbab E: Perbedaan Larutan, Koloid, dan Suspensi"
+        },
+        "teacher_guide": {
+          "pages": "32, 51-53",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Tabel hasil uji tiga campuran X, Y, Z disusun mandiri berdasar parameter pembeda larutan–koloid–suspensi Buku Siswa hlm. 52–53.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Membedakan larutan sejati, koloid, dan suspensi berdasarkan sifat optik dan penyaringan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 52-53 (Tabel 1.4), 56",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 51-53"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Data pengamatan X, Y, Z dirumuskan orisinal dalam bentuk profil uji optik dan filtrasi bertingkat tanpa menyalin baris Tabel 1.4 secara verbatim."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-F-6102",
+      "phase3_id": "KIM12-C01-M06-Q02",
+      "primary_competency": "KIM12-C01-F",
+      "secondary_competencies": [],
+      "difficulty_label": "easy",
+      "cognitive_level": "understand",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "understanding",
+        "stimulus_type": "classification"
+      },
+      "question": "Kabut tebal yang terbentuk di pegunungan pada pagi hari serta mentega yang biasa digunakan dalam bahan pangan keduanya merupakan sistem koloid. Pasangan klasifikasi jenis koloid (berikut fase terdispersi → medium pendispersinya) yang tepat bagi kabut dan mentega berturut-turut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kabut = aerosol padat (padat → gas); Mentega = sol padat (padat → padat)"
+        },
+        {
+          "id": "B",
+          "text": "Kabut = buih (gas → cair); Mentega = emulsi cair (cair → cair)"
+        },
+        {
+          "id": "C",
+          "text": "Kabut = aerosol cair (cair → gas); Mentega = busa padat (gas → padat)"
+        },
+        {
+          "id": "D",
+          "text": "Kabut = aerosol cair (cair → gas); Mentega = emulsi padat (cair → padat)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kabut terdiri atas titik-titik halus air (fase cair) yang terdispersi di dalam udara (medium gas), sehingga termasuk golongan aerosol cair. Sementara itu, mentega mengandung tetesan air (fase cair) yang terdispersi di dalam matriks lemak/minyak semipadat (medium padat), sehingga diklasifikasikan sebagai emulsi padat (Buku Siswa hlm. 54).",
+      "gameplay": {
+        "correct_damage": 50,
+        "base_xp": 10,
+        "wrong_penalty": 5,
+        "attack_type": "light"
+      },
+      "estimated_time_seconds": 60,
+      "source": {
+        "student_book": {
+          "pages": "54",
+          "section": "Bab I, Subbab E.1: Jenis-jenis Koloid"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Klasifikasi pasangan kabut dan mentega disusun mandiri berdasar taksonomi 8 sistem koloid Buku Siswa hlm. 54.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Mengklasifikasikan jenis koloid berdasarkan fase terdispersi dan medium pendispersinya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 54 (Tabel 1.5)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Pasangan fenomena alam dan pangan dipilih orisinal untuk menguji pembedaan fase terdispersi versus medium pendispersi pada aerosol cair dan emulsi padat."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-F-6103",
+      "phase3_id": "KIM12-C01-M06-Q03",
+      "primary_competency": "KIM12-C01-F",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "analyze",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "reasoning",
+        "stimulus_type": "experimental_scenario"
+      },
+      "question": "Sol besi(III) hidroksida, Fe(OH)₃, yang dibuat melalui hidrolisis air mendidih memiliki partikel koloid bermuatan positif akibat mengadsorpsi ion H⁺ (dan Fe³⁺) pada permukaannya. Ke dalam tiga tabung berisi jumlah sol Fe(OH)₃ yang sama ditambahkan larutan NaCl, Na₂SO₄, dan Na₃PO₄ dengan konsentrasi molar yang sama. Berdasarkan prinsip penetralan muatan koloid oleh ion elektrolit, urutan efektivitas elektrolit dalam mengkoagulasikan sol Fe(OH)₃ tersebut dari yang paling kuat hingga paling lemah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na₃PO₄ > Na₂SO₄ > NaCl, karena muatan negatif ion lawan PO₄³⁻ paling besar untuk menetralkan muatan positif koloid."
+        },
+        {
+          "id": "B",
+          "text": "NaCl > Na₂SO₄ > Na₃PO₄, karena ukuran ion Cl⁻ paling kecil sehingga paling mudah menembus sol."
+        },
+        {
+          "id": "C",
+          "text": "Na₃PO₄ > Na₂SO₄ > NaCl, karena jumlah kation Na⁺ terbanyak langsung menolak sol Fe(OH)₃ menjadi endapan."
+        },
+        {
+          "id": "D",
+          "text": "Ketiga elektrolit memiliki efektivitas yang sama karena kationnya sama-sama Na⁺ bermuatan +1."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Pada Buku Siswa hlm. 56–57 dijelaskan bahwa sol Fe(OH)₃ bermuatan positif akibat adsorpsi ion H⁺ dan koagulasi dapat dipicu oleh penambahan elektrolit secara umum. Sebagai aplikasi lanjutan prinsip koagulasi elektrolit (Aktivitas 1.15 / TP 1.13, prinsip Schulze-Hardy), daya koagulasi ditentukan oleh besar muatan ion lawan (ion yang muatannya berlawanan dengan muatan partikel koloid). Karena sol Fe(OH)₃ bermuatan positif, ion penetralnya adalah anion (Cl⁻, SO₄²⁻, dan PO₄³⁻). Makin besar muatan negatif anion (PO₄³⁻ bermuatan −3 > SO₄²⁻ bermuatan −2 > Cl⁻ bermuatan −1), makin kuat daya koagulasinya pada konsentrasi molar yang sama; hidrolisis basa PO₄³⁻ juga membantu penetralan tanpa mengubah urutan Na₃PO₄ > Na₂SO₄ > NaCl.",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "56-57",
+          "section": "Bab I, Subbab E.2: Adsorpsi dan Koagulasi Koloid"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Analisis efektivitas koagulasi berdasarkan valensi ion lawan disusun mandiri sebagai aplikasi lanjutan konsep adsorpsi H⁺ dan koagulasi elektrolit Buku Siswa hlm. 56–57 (Aktivitas 1.15 / TP 1.13).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Menganalisis hubungan muatan hasil adsorpsi koloid terhadap koagulasi oleh elektrolit",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 56-57 (konsep adsorpsi H⁺ & koagulasi elektrolit; Aktivitas 1.15)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Buku Siswa hlm. 56–57 membahas adsorpsi H⁺ pada sol Fe(OH)₃ dan koagulasi elektrolit secara umum tanpa mencantumkan aturan valensi secara eksplisit; pemeringkatan daya koagulasi berbasis muatan ion lawan (prinsip Schulze-Hardy) merupakan aplikasi lanjutan yang sah dalam kerangka Aktivitas 1.15 / TP 1.13."
+      }
+    },
+    {
+      "question_id": "KIM12-C01-F-6104",
+      "phase3_id": "KIM12-C01-M06-Q04",
+      "primary_competency": "KIM12-C01-F",
+      "secondary_competencies": [],
+      "difficulty_label": "medium",
+      "cognitive_level": "apply",
+      "question_role": "practice",
+      "question_type": "single_select",
+      "tka_alignment": {
+        "suitable": true,
+        "competency": "application",
+        "stimulus_type": "experimental_classification"
+      },
+      "question": "Perhatikan empat proses pembuatan koloid berikut ini:\n(1) Menggerus butiran belerang bersama gula pasir lalu mendispersikannya ke dalam air.\n(2) Meneteskan larutan jenuh FeCl₃ ke dalam air mendidih hingga terbentuk sol Fe(OH)₃.\n(3) Menambahkan sedikit larutan AlCl₃ ke dalam endapan Al(OH)₃ agar terpecah kembali menjadi partikel koloid.\n(4) Mengalirkan arus listrik bertegangan tinggi antarkawat emas yang dicelupkan dalam medium air dingin.\nProses manakah yang termasuk pembuatan koloid dengan metode kondensasi beserta alasannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proses (1), karena penghalusan partikel belerang memadatkan ukuran partikel suspensi menjadi molekul kecil."
+        },
+        {
+          "id": "B",
+          "text": "Proses (3), karena peptisasi menyatukan ion-ion Al³⁺ menjadi endapan kasar."
+        },
+        {
+          "id": "C",
+          "text": "Proses (2), karena ion terlarut dari reaksi hidrolisis FeCl₃ bergabung membentuk agregat partikel berukuran koloid."
+        },
+        {
+          "id": "D",
+          "text": "Proses (4), karena busur Bredig mengembunkan ion logam terlarut secara langsung tanpa pemecahan logam padat."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Metode kondensasi mengubah partikel kecil berskala ion atau molekul (larutan sejati) menjadi partikel berukuran koloid (1–100 nm) melalui reaksi kimia (hidrolisis, redoks, pertukaran ion) atau pergantian pelarut. Penetesan FeCl₃ ke air mendidih mengalami reaksi hidrolisis FeCl₃ + 3H₂O → Fe(OH)₃(koloid) + 3HCl yang menggabungkan spesi terlarut menjadi agregat sol Fe(OH)₃ (kondensasi). Sebaliknya, (1) dispersi mekanik dan (3) peptisasi (dispersi endapan) memecah partikel besar menjadi ukuran koloid. Pada (4) busur Bredig, loncatan listrik bertegangan tinggi menguapkan bahan dari kawat logam emas padat, kemudian uap logam tersebut mengembun di air dingin membentuk partikel koloid—sehingga prosesnya berawal dari logam padat, bukan pengembunan ion logam terlarut sebagaimana dinyatakan secara keliru oleh opsi D (Buku Siswa hlm. 58, Aktivitas 1.16).",
+      "gameplay": {
+        "correct_damage": 100,
+        "base_xp": 15,
+        "wrong_penalty": 5,
+        "attack_type": "medium"
+      },
+      "estimated_time_seconds": 90,
+      "source": {
+        "student_book": {
+          "pages": "58",
+          "section": "Bab I, Subbab E.3: Cara Pembuatan Koloid (Aktivitas 1.16)"
+        },
+        "teacher_guide": {
+          "pages": "32, 52",
+          "section": "Panduan Pembelajaran Bab I, Subbab E"
+        }
+      },
+      "provenance": "Pembedaan metode kondensasi dan dispersi (termasuk busur Bredig dan peptisasi) disusun mandiri berdasar definisi kondensasi–dispersi dan penugasan penelusuran Aktivitas 1.16 pada Buku Siswa hlm. 58.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.13 (KIM12-C01-F): Menentukan metode pembuatan koloid (kondensasi vs dispersi) dari prosedur proses",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 58 (Subbab E.3 & Aktivitas 1.16)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 32, 52"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Buku Siswa hlm. 58 mendefinisikan prinsip dispersi vs kondensasi dan menugaskan rincian contoh prosedur melalui Aktivitas 1.16; keempat proses spesifik (hidrolisis FeCl₃, gerus belerang, peptisasi, dan busur Bredig) disusun orisinal sesuai koridor Aktivitas 1.16."
+      }
+    }
+  ]
+}

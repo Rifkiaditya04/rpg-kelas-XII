@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_V1.1",
+  "dataset": "world-6-kimia-chapter-1-misi-4",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 1 Misi 4 (Kelarutan dan Kesetimbangan Kelarutan (Ksp)) - Canonical Final v1.1",
+  "chapter_id": "KIM12-C01",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C01-M04-Q01",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-D",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "easy",
+      "question": "Pada suhu 25 °C, kelarutan molar garam sukar larut besi(II) hidroksida, Fe(OH)₂, di dalam air murni sebesar s = 1,0 × 10⁻⁵ mol/L. Berapakah nilai hasil kali kelarutan (Ksp) Fe(OH)₂ pada suhu tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4,0 × 10⁻¹⁵"
+        },
+        {
+          "id": "B",
+          "text": "1,0 × 10⁻¹⁰"
+        },
+        {
+          "id": "C",
+          "text": "2,0 × 10⁻¹⁵"
+        },
+        {
+          "id": "D",
+          "text": "2,7 × 10⁻¹⁹"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kesetimbangan kelarutan besi(II) hidroksida adalah: Fe(OH)₂(s) ⇌ Fe²⁺(aq) + 2OH⁻(aq). Jika kelarutan molar Fe(OH)₂ adalah s, maka pada keadaan jenuh [Fe²⁺] = s dan [OH⁻] = 2s. Dengan demikian Ksp = [Fe²⁺][OH⁻]² = (s)(2s)² = 4s³. Substitusi s = 1,0 × 10⁻⁵ M menghasilkan Ksp = 4 × (1,0 × 10⁻⁵)³ = 4,0 × 10⁻¹⁵ (Buku Siswa hlm. 35–36).",
+      "source": {
+        "student_book": {
+          "pages": "35-36",
+          "section": "Bab I, Subbab C.6: Kelarutan dan Hasil Kali Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29, 47",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Perhitungan konversi kelarutan molar ke Ksp senyawa tipe AB₂ disusun mandiri berdasarkan hubungan stoikiometri Ksp Buku Siswa hlm. 35–36.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.09 (KIM12-C01-D): Menghubungkan kelarutan molar (s) dengan tetapan hasil kali kelarutan (Ksp)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 35-36",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29, 47"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Senyawa Fe(OH)₂ dan nilai s dipilih mandiri untuk membedakan stoikiometri 4s³ dari jebakan s² (AB), 2s³ (lupa mengkuadratkan angka 2), dan 27s⁴ (AB₃)."
+      }
+    },
+    {
+      "id": "KIM12-C01-M04-Q02",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-D",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Sebanyak 50 mL larutan BaCl₂ 4,0 × 10⁻⁴ M dicampurkan dengan 50 mL larutan Na₂SO₄ 2,0 × 10⁻⁵ M pada suhu 25 °C. Diketahui Ksp BaSO₄ pada suhu 25 °C adalah 1,1 × 10⁻¹⁰. Bagaimanakah nilai kuosien reaksi (Qsp) dan kondisi pengendapan setelah pencampuran?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Qsp = 8,0 × 10⁻⁹ > Ksp, namun belum terbentuk endapan karena jumlah mol ion masih sangat kecil."
+        },
+        {
+          "id": "B",
+          "text": "Qsp = 8,0 × 10⁻⁹ < Ksp sehingga larutan tetap jernih tanpa endapan."
+        },
+        {
+          "id": "C",
+          "text": "Qsp = 2,0 × 10⁻¹¹ < Ksp sehingga belum terbentuk endapan BaSO₄."
+        },
+        {
+          "id": "D",
+          "text": "Qsp = 2,0 × 10⁻⁹ > Ksp sehingga terbentuk endapan BaSO₄."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Setelah pencampuran 50 mL + 50 mL = 100 mL (pengenceran menjadi 2 kali volume awal), konsentrasi masing-masing ion menjadi separuh dari semula: [Ba²⁺] = (50 / 100) × 4,0 × 10⁻⁴ M = 2,0 × 10⁻⁴ M, dan [SO₄²⁻] = (50 / 100) × 2,0 × 10⁻⁵ M = 1,0 × 10⁻⁵ M. Kuosien reaksi Qsp = [Ba²⁺][SO₄²⁻] = (2,0 × 10⁻⁴)(1,0 × 10⁻⁵) = 2,0 × 10⁻⁹. Karena Qsp (2,0 × 10⁻⁹) > Ksp (1,1 × 10⁻¹⁰), larutan lewat jenuh sehingga terbentuk endapan BaSO₄ (Buku Siswa hlm. 36–37).",
+      "source": {
+        "student_book": {
+          "pages": "36-37",
+          "section": "Bab I, Subbab C.6: Memprediksi Pembentukan Endapan (Qsp vs Ksp)"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Soal prediksi pengendapan BaSO₄ disusun mandiri menggunakan konsep kuosien ion Qsp pada Buku Siswa hlm. 36–37 dan nilai Ksp bersih.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.10 (KIM12-C01-D): Memprediksi pembentukan endapan pada pencampuran larutan menggunakan Qsp dan Ksp",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 36-37 (Tabel 1.3 BaSO₄ dikoreksi dari typo BaCO₄)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Konsentrasi awal dipilih orisinal untuk menguji apakah siswa mengingat faktor pengenceran volume total sebelum menghitung Qsp."
+      }
+    },
+    {
+      "id": "KIM12-C01-M04-Q03",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-D",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "question": "Diketahui Ksp AgCl pada suhu 25 °C sebesar 1,8 × 10⁻¹⁰. Jika padatan AgCl dilarutkan ke dalam larutan CaCl₂ 0,010 M (terdisosiasi sempurna menjadi Ca²⁺ dan 2Cl⁻), berapakah kelarutan molar AgCl di dalam larutan tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,8 × 10⁻⁸ mol/L"
+        },
+        {
+          "id": "B",
+          "text": "9,0 × 10⁻⁹ mol/L"
+        },
+        {
+          "id": "C",
+          "text": "1,34 × 10⁻⁵ mol/L"
+        },
+        {
+          "id": "D",
+          "text": "9,0 × 10⁻⁸ mol/L"
+        }
+      ],
+      "answer": "B",
+      "explanation": "CaCl₂ 0,010 M terdisosiasi sempurna sesuai CaCl₂(aq) → Ca²⁺(aq) + 2Cl⁻(aq), sehingga menghasilkan [Cl⁻] = 2 × 0,010 M = 0,020 M = 2,0 × 10⁻² M. Misalkan kelarutan AgCl dalam larutan ini adalah s, maka [Ag⁺] = s dan [Cl⁻] total = (0,020 + s) ≈ 0,020 M (karena s ≪ 0,020 M). Dari Ksp = [Ag⁺][Cl⁻] diperoleh 1,8 × 10⁻¹⁰ = s × (2,0 × 10⁻²), sehingga s = 1,8 × 10⁻¹⁰ / (2,0 × 10⁻²) = 9,0 × 10⁻⁹ mol/L (Buku Siswa hlm. 36–37).",
+      "source": {
+        "student_book": {
+          "pages": "36-37",
+          "section": "Bab I, Subbab C.6: Pengaruh Ion Senama terhadap Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Perhitungan efek ion senama AgCl dalam CaCl₂ disusun mandiri mengacu kesetimbangan Ksp Buku Siswa hlm. 36–37.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.09 (KIM12-C01-D): Menghitung kelarutan garam sukar larut akibat keberadaan ion senama",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 36-37",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Pemilihan CaCl₂ (menghasilkan 2 ion Cl⁻) disusun orisinal sebagai penguji ketelitian siswa terhadap koefisien disosiasi sumber ion senama."
+      }
+    },
+    {
+      "id": "KIM12-C01-M04-Q04",
+      "chapter_id": "KIM12-C01",
+      "topic_id": "KIM12-C01-D",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "question": "Magnesium hidroksida, Mg(OH)₂ (Ksp = 1,8 × 10⁻¹¹ pada 25 °C), berada dalam larutan penyangga bersuhu 25 °C yang dijaga pada pH = 12. Berapakah kelarutan Mg(OH)₂ dalam larutan tersebut, dan bagaimana kecenderungan kelarutannya apabila ke dalam campuran ditambahkan asam hingga pH turun?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelarutan = 1,8 × 10⁻⁹ M; kelarutan menurun saat pH turun karena ion H⁺ menekan disosiasi Mg(OH)₂."
+        },
+        {
+          "id": "B",
+          "text": "Kelarutan = 1,8 × 10⁻⁷ M; kelarutan tetap konstan karena nilai Ksp hanya bergantung pada suhu."
+        },
+        {
+          "id": "C",
+          "text": "Kelarutan = 1,8 × 10⁻⁷ M; kelarutan meningkat saat pH turun karena ion H⁺ mengikat OH⁻ sehingga kesetimbangan bergeser ke kanan."
+        },
+        {
+          "id": "D",
+          "text": "Kelarutan = 4,5 × 10⁻⁸ M; kelarutan meningkat saat pH turun karena ion Mg²⁺ bereaksi membentuk gas H₂."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Pada pH = 12 (25 °C), pOH = 14 − 12 = 2, sehingga [OH⁻] = 1,0 × 10⁻² M dijaga konstan oleh larutan penyangga. Dari Ksp = [Mg²⁺][OH⁻]² diperoleh 1,8 × 10⁻¹¹ = s × (1,0 × 10⁻²)² = s × 1,0 × 10⁻⁴, sehingga s = 1,8 × 10⁻⁷ M. Apabila pH diturunkan dengan menambahkan asam, ion H⁺ menetralkan OH⁻ bebas (menurunkan [OH⁻]). Sesuai asas Le Chatelier pada Mg(OH)₂(s) ⇌ Mg²⁺(aq) + 2OH⁻(aq), berkurangnya produk OH⁻ menggeser kesetimbangan ke kanan sehingga makin banyak Mg(OH)₂ yang larut (Buku Siswa hlm. 35–37).",
+      "source": {
+        "student_book": {
+          "pages": "35-37",
+          "section": "Bab I, Subbab C.6: Pengaruh pH terhadap Kelarutan dan Hasil Kali Kelarutan"
+        },
+        "teacher_guide": {
+          "pages": "29",
+          "section": "Panduan Pembelajaran Bab I, Subbab C.6"
+        }
+      },
+      "provenance": "Analisis kuantitatif dan kausal pengaruh pH pada kelarutan Mg(OH)₂ disusun mandiri berdasarkan kesetimbangan heterogen Buku Siswa hlm. 35–37.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 1.11 (KIM12-C01-D): Menganalisis hubungan pH dengan kelarutan dan hasil kali kelarutan",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 35-37",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 29"
+        },
+        "support_category": "CALCULATION",
+        "authoring_statement": "Skenario memadukan kalkulasi kelarutan pada buffer pH 12 dan penalaran pergeseran kesetimbangan ketika pH diturunkan secara orisinal."
+      }
+    }
+  ]
+}

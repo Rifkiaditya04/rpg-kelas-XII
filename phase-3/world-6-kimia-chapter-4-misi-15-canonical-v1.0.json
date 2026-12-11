@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "batch_status": "CANONICAL_BASELINE",
+  "dataset": "world-6-kimia-chapter-4-misi-15",
+  "purpose": "Bank Soal Kimia Kelas XII Bab 4 Misi 15 (Polimer Alam dan Biopolimer Organik: Karbohidrat, Protein, dan Asam Nukleat) - Canonical Baseline v1.0",
+  "chapter_id": "KIM12-C04",
+  "rewards": {
+    "exp": 100,
+    "coins": 50
+  },
+  "questions": [
+    {
+      "id": "KIM12-C04-M15-Q01",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-C",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "question": "Dalam organisme hidup terdapat empat golongan biomolekul utama: karbohidrat kompleks (seperti pati dan selulosa), protein, asam nukleat (DNA/RNA), dan lemak (lipida). Namun demikian, ilmu kimia menegaskan bahwa lemak/lipida tidak digolongkan sebagai polimer sejati. Alasan struktural paling tepat yang menjelaskan hal tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lemak terbentuk hanya dari unsur karbon dan hidrogen tanpa atom oksigen, sedangkan polimer alam wajib mengandung unsur nitrogen."
+        },
+        {
+          "id": "B",
+          "text": "Lemak selalu berwujud cair pada suhu tubuh sedangkan seluruh polimer alam berbentuk padatan kristal."
+        },
+        {
+          "id": "C",
+          "text": "Molekul lemak (trigliserida) tersusun hanya dari gabungan terbatas satu molekul gliserol dengan tiga molekul asam lemak berikatan ester, bukan dari pengulangan panjang puluhan hingga ribuan unit monomer yang berikatan berantai seperti glukosa pada pati atau asam amino pada protein."
+        },
+        {
+          "id": "D",
+          "text": "Lemak tidak dapat dihasilkan melalui reaksi kondensasi dalam tubuh organisme hidup karena selalu dipecah menjadi monomer etena."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Walaupun lemak (lipida) merupakan biomolekul penting dalam metabolisme tubuh, trigliserida bukanlah polimer sejati karena molekulnya berukuran relatif terbatas—hanya terbentuk dari kondensasi satu molekul gliserol dengan tiga rantai asam lemak (bukan rantai panjang berulang dari puluhan hingga ribuan unit monomer). Sebaliknya, selulosa/pati tersusun atas rantai panjang pengulangan monomer monosakarida (glukosa), protein tersusun atas rantai panjang asam amino, dan DNA/RNA tersusun atas untaian panjang nukleotida (Buku Siswa hlm. 167; BG hlm. 156 miskonsepsi biopolimer).",
+      "source": {
+        "student_book": {
+          "pages": "167",
+          "section": "Bab IV, Subbab F–G: Polimer Alam dan Biopolimer Organik (Status Non-Polimer Lipida)"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156",
+          "section": "Panduan Bab IV Subbab E–F: Identifikasi Polimer Alam vs Makromolekul Lain"
+        }
+      },
+      "provenance": "Direct source atas penegasan BS hlm. 167 (\"lemak tidak termasuk golongan polimer\") dan miskonsepsi BG hlm. 156 agar siswa membedakan polimer sejati dari biomolekul non-polimer.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.04 & TP 4.06 (KIM12-C04-C): Memilah biopolimer sejati (karbohidrat, protein, asam nukleat) dari makromolekul biologis non-polimer (lipida)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 167",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menyusun butir konseptual berdasar batasan definisi monomer berulang pada BS hlm. 167 tanpa menuntut materi pengayaan uji laboratorium."
+      }
+    },
+    {
+      "id": "KIM12-C04-M15-Q02",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-C",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "question": "Pati (amilosa pada umbi-umbian) dan selulosa (penyusun dinding sel kayu/katun) sama-sama merupakan polisakarida yang disusun oleh ribuan monomer glukosa melalui ikatan glikosidik. Akan tetapi, manusia mampu mencerna pati menjadi glukosa sebagai sumber energi, sedangkan selulosa tidak dapat dicerna manusia dan tidak larut dalam air. Analisis perbedaan struktur molekuler yang menyebabkan hal tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pati tersusun atas monomer fruktosa yang manis sehingga larut air, sedangkan selulosa tersusun atas monomer asam amino berkekuatan tinggi."
+        },
+        {
+          "id": "B",
+          "text": "Monomer penyusun selulosa terhubung oleh ikatan kovalen silang logam berat, sedangkan pati hanya terikat interaksi London lemah tanpa ikatan kovalen."
+        },
+        {
+          "id": "C",
+          "text": "Pati dan selulosa memiliki ikatan α-glikosidik yang sama persis, namun selulosa tidak dapat dicerna hanya karena ukuran rantai selulosa selalu lebih pendek dari pati."
+        },
+        {
+          "id": "D",
+          "text": "Pati memiliki ikatan 1,4-α-glikosidik sehingga rantainya membentuk konformasi melengkung/heliks yang mudah diakses enzim amilase dan larut dalam air hangat, sedangkan selulosa memiliki ikatan 1,4-β-glikosidik yang membentuk rantai lurus kaku berkristalinitas tinggi serta tidak dikenali enzim pencernaan manusia."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Baik pati maupun selulosa sama-sama merupakan homopolimer glukosa yang berikatan eter/glikosidik (terbentuk melalui reaksi kondensasi pelepasan air, yang dalam pencernaan dihidrolisis kembali). Perbedaan kuncinya terletak pada orientasi ruang ikatan glikosidiknya: pati/amilosa menggunakan ikatan 1,4-α-glikosidik yang mengarahkan rantai menjadi melengkung/heliks sehingga lebih mudah larut air hangat dan tepat dikenali oleh enzim amilase manusia; sebaliknya, selulosa menggunakan ikatan 1,4-β-glikosidik yang menghasilkan rantai lurus berikatan hidrogen antarrantai sangat rapat dan kristalin (serat dinding sel tanaman), sehingga tidak larut air maupun tidak dapat dihidrolisis oleh enzim pencernaan manusia (Buku Siswa hlm. 167–170 Ayo Berpikir Kritis; BG Tabel Pati vs Selulosa hlm. 168).",
+      "source": {
+        "student_book": {
+          "pages": "167-170",
+          "section": "Bab IV, Subbab F & G.1: Selulosa, Pati, Ikatan Glikosidik, & Ayo Berpikir Kritis"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156, 168",
+          "section": "Panduan Bab IV Subbab E–F: Tabel Perbandingan Struktur & Sifat Pati vs Selulosa"
+        }
+      },
+      "provenance": "Direct source integration memadukan BS hlm. 167–170 (Ayo Berpikir Kritis) dan tabel referensi guru BG hlm. 168 tentang ikatan 1,4-α-glikosidik vs 1,4-β-glikosidik tanpa bergantung pada uji pengayaan lab.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Menganalisis hubungan jenis ikatan glikosidik terhadap sifat fisik dan fungsi biologis pati vs selulosa",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 167-170 (Gbr 4.17–4.20)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156, 168"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Mengukur konsep hubungan struktur-fungsi karbohidrat pada Ayo Berpikir Kritis BS hlm. 170 dalam format pilihan ganda deduktif (bukan hafalan definisi gula)."
+      }
+    },
+    {
+      "id": "KIM12-C04-M15-Q03",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-C",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/fragmen-biopolimer.svg",
+        "alt": "Fragmen I di panel kiri menampilkan dipeptida H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH dengan kotak putus-putus berlabel Ikatan X mengelilingi gugus –C(=O)–NH– penghubung antara dua residu asam amino. Panel kanan (Fragmen II) menampilkan unit monomer nukleotida DNA.",
+        "caption": "Fragmen I dipeptida protein (kiri) dan Fragmen II monomer asam nukleat (kanan)."
+      },
+      "question": "Perhatikan Fragmen I pada gambar yang terbentuk dari penggabungan dua monomer asam amino. Identitas Ikatan X yang terbentuk serta dampak kimia yang paling tepat apabila rantai panjang protein dari fragmen sejenis mengalami denaturasi akibat pemanasan tinggi atau perubahan pH ekstrem adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikatan X adalah ikatan peptida (–C(=O)–NH–); denaturasi hanya merusak struktur sekunder/tersier protein dengan memutus interaksi antarrantai lemah tanpa memutus Ikatan X pada struktur primer."
+        },
+        {
+          "id": "B",
+          "text": "Ikatan X adalah ikatan glikosidik (–C–O–C–); denaturasi bekerja dengan memutus semua Ikatan X menjadi asam amino bebas."
+        },
+        {
+          "id": "C",
+          "text": "Ikatan X adalah ikatan ester (–COO–); denaturasi mengubah seluruh residu asam amino menjadi monomer monosakarida."
+        },
+        {
+          "id": "D",
+          "text": "Ikatan X adalah ikatan hidrogen antarbasa; pemanasan justru memperkuat lipatan aktif enzim sehingga laju katalisis meningkat tak terbatas."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Setiap asam amino memiliki gugus amina (–NH₂) dan gugus asam karboksilat (–COOH). Kondensasi gugus –COOH dari asam amino pertama dengan gugus –NH₂ dari asam amino kedua melepaskan molekul H₂O dan membentuk ikatan amida yang dalam protein dikenal sebagai ikatan peptida (–C(=O)–NH–, ditunjukkan sebagai Ikatan X pada Fragmen I). Urutan asam amino yang terhubung oleh ikatan peptida membentuk struktur primer. Saat protein mengalami denaturasi akibat panas atau perubahan pH ekstrem, yang rusak adalah lipatan struktur tiga dimensi (sekunder, tersier, dan kuarterner) karena terputusnya interaksi nonkovalen lemah (seperti ikatan hidrogen dan interaksi hidrofobik) sehingga fungsi biologis enzim/protein hilang—sementara ikatan peptida kovalen pada struktur primer tetap utuh (Buku Siswa hlm. 171–173, Gbr 4.21; BG hlm. 142–143).",
+      "source": {
+        "student_book": {
+          "pages": "171-173",
+          "section": "Bab IV, Subbab G.2: Asam Amino dan Protein (Gbr 4.21)"
+        },
+        "teacher_guide": {
+          "pages": "142-143, 156",
+          "section": "Panduan Bab IV Subbab F: Ikatan Peptida dan Denaturasi Protein"
+        }
+      },
+      "provenance": "Source-based application memakai dipeptida glisilalanina orisinal pada Fragmen I SVG (bukan glisin tunggal di Soal Esai BS hlm. 189) untuk menguji identifikasi ikatan peptida sekaligus konsep denaturasi.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Mengidentifikasi ikatan peptida dan menganalisis pengaruh denaturasi terhadap struktur protein",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 171-173 (Gbr 4.21)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143, 156"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Dipeptida glisin-alanin (H₂N–CH₂–C(=O)–NH–CH(CH₃)–COOH) pada Fragmen I dibuat orisinal untuk membedakan ikatan peptida kovalen (struktur primer) dari interaksi lemah yang putus saat denaturasi."
+      }
+    },
+    {
+      "id": "KIM12-C04-M15-Q04",
+      "chapter_id": "KIM12-C04",
+      "topic_id": "KIM12-C04-C",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch4/fragmen-biopolimer.svg",
+        "alt": "Fragmen II di panel kanan menampilkan monomer nukleotida yang tersusun atas tiga komponen: (1) gugus fosfat PO₄³⁻, (2) gula pentosa 5-karbon deoksiribosa [2′-H], dan (3) basa nitrogen Timin (T). Fragmen I di panel kiri menampilkan dipeptida protein.",
+        "caption": "Fragmen I dipeptida protein (kiri) dan Fragmen II monomer asam nukleat (kanan)."
+      },
+      "question": "Perhatikan Fragmen II pada gambar yang merupakan satu unit monomer penyusun asam nukleat dengan komponen berlabel (1), (2), dan (3). Nama unit monomer beserta kesimpulan yang paling tepat mengenai jenis biopolimer dan susunan basa nitrogennya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monomer adalah asam amino; komponen (2) selalu berikatan dengan atom nitrogen membentuk ikatan peptida pada DNA."
+        },
+        {
+          "id": "B",
+          "text": "Monomer adalah nukleotida (terdiri atas fosfat, gula pentosa, dan basa nitrogen); karena komponen (2) berupa deoksiribosa dan komponen (3) berupa timin (T), monomer ini menyusun DNA yang memiliki himpunan basa nitrogen A, T, G, dan C (sedangkan RNA menggunakan gula ribosa dan basa urasil U sebagai pengganti timin)."
+        },
+        {
+          "id": "C",
+          "text": "Monomer adalah nukleotida penyusun RNA karena mengandung gugus fosfat dan basa timin (T) yang membentuk kodon ribosom dengan urasil."
+        },
+        {
+          "id": "D",
+          "text": "Monomer adalah monosakarida heksosa; basa nitrogen timin hanya ditemukan sebagai cadangan energi pada polisakarida pati."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Unit monomer asam nukleat disebut nukleotida, tersusun atas tiga bagian utama: (1) gugus fosfat (PO₄³⁻), (2) gula berkarbon 5 (pentosa), dan (3) basa nitrogen. Pada Fragmen II, gula pentosanya adalah deoksiribosa (2′-deoksiribosa) dan basa nitrogennya adalah timin (T); kedua ciri ini secara khas dimiliki oleh DNA (asam deoksiribonukleat), yang himpunan empat basa nitrogennya terdiri atas adenin (A), timin (T), guanin (G), dan sitosin (C). Sebaliknya, RNA tersusun atas gula ribosa dengan basa nitrogen A, urasil (U), G, dan C (urasil menggantikan timin, bukan tercampur di rantai monomer DNA sebagaimana pagar Erratum E-20 atas BS hlm. 175) (Buku Siswa hlm. 174–175, Gbr 4.22; BG hlm. 143).",
+      "source": {
+        "student_book": {
+          "pages": "174-175",
+          "section": "Bab IV, Subbab G.3: Asam Nukleat — DNA & RNA (Gbr 4.22; koreksi E-20)"
+        },
+        "teacher_guide": {
+          "pages": "142-143",
+          "section": "Panduan Bab IV Subbab F: Asam Nukleat"
+        }
+      },
+      "provenance": "Source-based application atas struktur nukleotida BS hlm. 174–175 dengan penegakan koreksi Erratum E-20 (pemisahan tegas gula & basa DNA vs RNA).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 4.06 (KIM12-C04-C): Menganalisis komponen nukleotida serta membedakan ciri struktural DNA dan RNA",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 174-175 (Gbr 4.22; dengan koreksi batas DNA vs RNA Erratum E-20)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 142-143"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Diagram nukleotida DNA pada Fragmen II SVG dan opsi B–C dirancang khusus mencegah pencampuran basa Urasil RNA ke dalam struktur DNA (Erratum E-20)."
+      }
+    }
+  ]
+}

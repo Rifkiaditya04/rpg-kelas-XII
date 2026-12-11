@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "revision_batch_id": "world-6-kimia-chapter-3-misi-10-v1.1",
+  "base_batch": "world-6-kimia-chapter-3-misi-10-canonical-v1.0.json",
+  "status": "APPROVED",
+  "purpose": "Revision overlay v1.1 for Kimia Bab 3 Misi 10 - Verifikasi Bloom, Batas Isomer Struktur/Gugus Fungsi, Errata E-17/E-19, & Standar Lintas Mapel",
+  "revisions": [
+    {
+      "question_id": "KIM12-C03-M10-Q01",
+      "before_question": "Banyak senyawa bioaktif dan aditif pangan alami tersusun atas rantai karbon yang memiliki beberapa gugus fungsi sebagai pusat aktivitas kimianya. Perhatikan Struktur I (Senyawa P) pada gambar berikut. Identifikasi golongan gugus fungsi (1), (2), dan (3) berturut-turut yang terdapat dalam Senyawa P adalah...",
+      "after_question": "Banyak senyawa bioaktif dan aditif pangan alami tersusun atas rantai karbon yang memiliki beberapa gugus fungsi sebagai pusat aktivitas kimianya. Perhatikan Struktur I (Senyawa P) pada gambar berikut. Identifikasi golongan gugus fungsi (1), (2), dan (3) berturut-turut yang terdapat dalam Senyawa P adalah...",
+      "answer": "B",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Keton, asam karboksilat, dan eter."
+        },
+        {
+          "id": "B",
+          "text": "Aldehida, alkohol, dan ester."
+        },
+        {
+          "id": "C",
+          "text": "Asam karboksilat, alkohol, dan keton."
+        },
+        {
+          "id": "D",
+          "text": "Aldehida, fenol, dan eter."
+        }
+      ],
+      "explanation": "Pada Struktur I (Senyawa P): Gugus (1) adalah –C(=O)H di ujung rantai (atom karbonil mengikat satu atom H dan satu rantai C), yang merupakan gugus fungsi aldehida (alkanal). Gugus (2) adalah –OH yang terikat pada karbon jenuh alifatik (bukan cincin benzena aromatik), yang merupakan gugus fungsi alkohol (bukan fenol maupun asam karboksilat). Gugus (3) adalah –C(=O)–O–CH₃ (karbonil terikat pada oksigen alkoksi –OCH₃), yang merupakan gugus fungsi ester (alkil alkanoat), bukan eter atau keton terpisah (Buku Siswa hlm. 110–111, 114–117, Tabel 3.2; mematuhi koreksi label E-17).",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch3/struktur-gugus-fungsi-iupac.svg",
+        "alt": "Struktur I menampilkan Senyawa P dengan rumus bangun H–C(=O)–CH₂–CH(OH)–CH₂–C(=O)–OCH₃. Gugus (1) di ujung kiri berupa ikatan H–C(=O)–. Gugus (2) di karbon tengah berupa cabang –OH yang terikat pada atom karbon –CH–. Gugus (3) di ujung kanan berupa –C(=O)–OCH₃. Struktur II di panel kanan menampilkan Senyawa Q berupa asam karboksilat bercabang rantai bengkok.",
+        "caption": "Struktur Senyawa P (kiri) dan Senyawa Q (kanan) untuk identifikasi gugus fungsi dan penamaan IUPAC."
+      },
+      "source": {
+        "student_book": {
+          "pages": "110-111, 114-117",
+          "section": "Bab III, Subbab A–B: Gugus Fungsi dalam Senyawa Organik (Tabel 3.2, Gambar 3.2)"
+        },
+        "teacher_guide": {
+          "pages": "110-112, 117-120",
+          "section": "Panduan Bab III Subbab 1–2 (menggunakan penomoran Bab III sesuai BS)"
+        }
+      },
+      "provenance": "Direct source framework dengan molekul polifungsional Senyawa P orisinal (tanpa menyalin vanilin/parasetamol/glukosa pada Gambar 3.2) untuk menguji klasifikasi gugus fungsi secara presisi.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.01 & TP 3.02 (KIM12-C03-A): Mengidentifikasi gugus fungsi penyusun senyawa organik dari representasi struktur",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 110-111, 114-117 (Tabel 3.2, Gambar 3.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 110-112, 117-120"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Direct source (konsep klasifikasi Tabel 3.2); Senyawa P digambar orisinal dengan SVG untuk melatih pembedaan gugus aldehida vs keton/karboksilat dan gugus ester vs eter serta menjaga pagar Erratum E-17 dan E-19."
+      },
+      "bloom_verification": {
+        "prior_level": "C2",
+        "verified_level": "C2",
+        "justification": "Memahami dan mengklasifikasikan tiga gugus fungsi organik (aldehida, alkohol, dan ester) berdasarkan pola ikatan pada representasi struktur 2D."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M10-Q02",
+      "before_question": "Data fisis menunjukkan titik didih empat senyawa organik berkerangka 3 atom karbon berikut: propana (CH₃CH₂CH₃, Mr = 44) = −42 °C; etil metil eter (CH₃OCH₂CH₃, Mr = 60) = 7 °C; 1-propanol (CH₃CH₂CH₂OH, Mr = 60) = 97 °C; dan asam propanoat (CH₃CH₂COOH, Mr = 74) = 141 °C. Meskipun etil metil eter dan 1-propanol memiliki rumus molekul dan massa molekul relatif sama (C₃H₈O, Mr = 60), titik didih 1-propanol jauh lebih tinggi. Analisis penyebab molekuler paling tepat dari tren tersebut adalah...",
+      "after_question": "Data fisis menunjukkan titik didih empat senyawa organik berkerangka 3 atom karbon berikut: propana (CH₃CH₂CH₃, Mr = 44) = −42 °C; etil metil eter (CH₃OCH₂CH₃, Mr = 60) = 7 °C; 1-propanol (CH₃CH₂CH₂OH, Mr = 60) = 97 °C; dan asam propanoat (CH₃CH₂COOH, Mr = 74) = 141 °C. Meskipun etil metil eter dan 1-propanol memiliki rumus molekul dan massa molekul relatif sama (C₃H₈O, Mr = 60), titik didih 1-propanol jauh lebih tinggi. Analisis penyebab molekuler paling tepat dari tren tersebut adalah...",
+      "answer": "C",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "1-Propanol memiliki massa molekul relatif jauh lebih besar daripada etil metil eter sehingga gaya dispersi London pada 1-propanol menjadi jauh lebih kuat."
+        },
+        {
+          "id": "B",
+          "text": "Etil metil eter hanya membentuk gaya London selemah propana karena posisi atom oksigen di tengah rantai membuat molekul sepenuhnya nonpolar."
+        },
+        {
+          "id": "C",
+          "text": "Molekul 1-propanol membentuk ikatan hidrogen antarmolekul melalui gugus –OH sedangkan etil metil eter hanya berinteraksi dipol–dipol dan London karena tidak memiliki ikatan O–H; adapun asam propanoat memiliki gugus –COOH yang membentuk ikatan hidrogen antarmolekul lebih ekstensif."
+        },
+        {
+          "id": "D",
+          "text": "Ikatan kovalen intramolekul C–O pada etil metil eter lebih mudah putus ketika dipanaskan dibandingkan ikatan C–O pada 1-propanol dan asam propanoat."
+        }
+      ],
+      "explanation": "Titik didih zat molekuler ditentukan oleh kekuatan gaya tarik antarmolekul, bukan pemutusan ikatan kovalen intramolekul. Propana bersifat nonpolar sehingga hanya memiliki gaya dispersi London yang lemah (−42 °C). Etil metil eter memiliki ikatan C–O polar sehingga berinteraksi dipol–dipol lebih kuat daripada propana (7 °C), tetapi tidak memiliki atom H yang terikat langsung pada O sehingga sesama molekul eter tidak dapat membentuk ikatan hidrogen. Sebaliknya, 1-propanol (isomer C₃H₈O dengan Mr sama = 60) memiliki gugus –OH yang memungkinkan ikatan hidrogen antarmolekul sehingga titik didihnya melonjak ke 97 °C, sedangkan asam propanoat memiliki gugus C=O dan –OH yang membentuk ikatan hidrogen antarmolekul lebih kuat lagi (141 °C) (Buku Siswa hlm. 112–114, Aktivitas 3.3 & Tabel 3.1; BG hlm. 117).",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "source": {
+        "student_book": {
+          "pages": "112-114",
+          "section": "Bab III, Subbab B: Gugus Fungsi sebagai Pusat Aktif (Aktivitas 3.3 & Tabel 3.1)"
+        },
+        "teacher_guide": {
+          "pages": "112, 117-118",
+          "section": "Panduan Bab III Subbab 2: Kepolaran dan Interaksi Antarmolekul"
+        }
+      },
+      "provenance": "Source-based application atas konsep gaya antarmolekul dan Tabel 3.1 (BS hlm. 113) memakai seri 3-karbon orisinal (propana vs etil metil eter vs 1-propanol vs asam propanoat) dengan koreksi langsung terhadap miskonsepsi BG hlm. 117.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.02 (KIM12-C03-A): Menganalisis perbedaan sifat fisika (titik didih & kepolaran) akibat keberadaan gugus fungsi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 112-114 (Aktivitas 3.3 & Tabel 3.1)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 112, 117-118"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Source-based application; mengganti studi kasus 4-karbon buku teks dengan seri 3-karbon isomer C₃H₈O (Mr = 60 identik) agar siswa tidak menjawab berdasar selisih Mr melainkan jenis interaksi antarmolekul (ikatan hidrogen vs dipol–dipol vs London)."
+      },
+      "bloom_verification": {
+        "prior_level": "C4",
+        "verified_level": "C4",
+        "justification": "Menganalisis hubungan struktur gugus fungsi dan jenis gaya antarmolekul terhadap tren data titik didih senyawa berkarbon 3 (termasuk pasangan isomer massa molekul sama)."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M10-Q03",
+      "before_question": "Dua cairan organik tak berwarna, X dan Y, sama-sama memiliki rumus molekul C₄H₈O₂. Cairan X beraroma harum menyerupai buah dan tidak mengubah warna kertas lakmus biru, sedangkan cairan Y berbau tajam tengik dan memerahkan kertas lakmus biru ketika dilarutkan dalam air. Pasangan struktur X dan Y yang merupakan isomer gugus fungsi paling tepat adalah...",
+      "after_question": "Dua cairan organik tak berwarna, X dan Y, sama-sama memiliki rumus molekul C₄H₈O₂. Cairan X beraroma harum menyerupai buah dan tidak mengubah warna kertas lakmus biru, sedangkan cairan Y berbau tajam tengik dan memerahkan kertas lakmus biru ketika dilarutkan dalam air. Pasangan struktur X dan Y yang merupakan isomer gugus fungsi paling tepat adalah...",
+      "answer": "D",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "X = CH₃–CH₂–C(=O)–CH₃ (2-butanon) dan Y = CH₃–CH₂–CH₂–CHO (butanal)."
+        },
+        {
+          "id": "B",
+          "text": "X = CH₃–CH₂–CH₂–CH₂–OH (1-butanol) dan Y = CH₃–CH₂–O–CH₂–CH₃ (dietil eter)."
+        },
+        {
+          "id": "C",
+          "text": "X = CH₃–CH₂–O–CH₃ (etil metil eter) dan Y = CH₃–CH₂–CH₂–COOH (asam butanoat)."
+        },
+        {
+          "id": "D",
+          "text": "X = CH₃–C(=O)–O–CH₂–CH₃ (etil etanoat) dan Y = CH₃–CH₂–CH₂–COOH (asam butanoat)."
+        }
+      ],
+      "explanation": "Isomer gugus fungsi memiliki rumus molekul identik tetapi golongan gugus fungsi berbeda. Pasangan etil etanoat (CH₃–C(=O)–O–CH₂–CH₃, ester) dan asam butanoat (CH₃–CH₂–CH₂–COOH, asam karboksilat) sama-sama tersusun atas 4 atom C, 8 atom H, dan 2 atom O (C₄H₈O₂). Ester bersifat netral terhadap lakmus dan beraroma buah manis (X), sedangkan asam karboksilat bersifat asam lemah sehingga memerahkan lakmus biru (Y). Opsi A (C₄H₈O) dan B (C₄H₁₀O) tidak sesuai rumus molekul C₄H₈O₂, sedangkan opsi C membandingkan dua senyawa yang bukan isomer (C₃H₈O vs C₄H₈O₂) (Buku Siswa hlm. 115–116, 130–131, Tabel 3.2).",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "source": {
+        "student_book": {
+          "pages": "115-116, 130-131",
+          "section": "Bab III, Subbab B: Gugus Fungsi & Pasangan Rumus Umum (Tabel 3.2)"
+        },
+        "teacher_guide": {
+          "pages": "112, 118-120",
+          "section": "Panduan Bab III Subbab 2: Pembedaan Sifat Gugus Fungsi"
+        }
+      },
+      "provenance": "Direct source framework (mematuhi batasan persetujuan alokasi M10: hanya isomer gugus fungsi/struktur sederhana pada Tabel 3.2 BS hlm. 115–116, tanpa menyentuh stereoisomer).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.02 (KIM12-C03-A): Menghubungkan isomer gugus fungsi sederhana (rumus molekul sama, golongan berbeda) dengan sifat kimianya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 115-116, 130-131 (Tabel 3.2)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 112, 118-120"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menguji isomerisme gugus fungsi asam karboksilat vs ester (C₄H₈O₂) secara kontekstual bersama pengecoh keton/aldehida (C₄H₈O), alkohol/eter (C₄H₁₀O), dan pasangan non-isomer."
+      },
+      "bloom_verification": {
+        "prior_level": "C2",
+        "verified_level": "C2",
+        "justification": "Memahami konsep isomer gugus fungsi sederhana dengan memadankan kesamaan rumus molekul dan perbedaan golongan gugus fungsi serta sifat khasnya."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M10-Q04",
+      "before_question": "Perhatikan Struktur II (Senyawa Q) pada gambar. Dengan menerapkan aturan urutan prioritas gugus fungsi (Tabel 3.3) serta aturan penentuan rantai induk dan penomoran IUPAC, nama sistematis yang tepat untuk Senyawa Q adalah...",
+      "after_question": "Perhatikan Struktur II (Senyawa Q) pada gambar. Dengan menerapkan aturan urutan prioritas gugus fungsi (Tabel 3.3) serta aturan penentuan rantai induk dan penomoran IUPAC, nama sistematis yang tepat untuk Senyawa Q adalah...",
+      "answer": "A",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "asam 3-hidroksi-4-metilheksanoat"
+        },
+        {
+          "id": "B",
+          "text": "asam 4-etil-3-hidroksipentanoat"
+        },
+        {
+          "id": "C",
+          "text": "asam 4-hidroksi-3-metilheksanoat"
+        },
+        {
+          "id": "D",
+          "text": "1-karboksil-4-metil-3-heksanol"
+        }
+      ],
+      "explanation": "Berdasarkan Tabel 3.3 (BS hlm. 120), gugus asam karboksilat (–COOH) memiliki prioritas lebih tinggi daripada alkohol (–OH), sehingga –COOH menjadi gugus utama dengan akhiran \"asam ...-oat\" (atom karbonnya otomatis bernomor 1), sedangkan –OH berstatus cabang dengan awalan \"hidroksi-\". Penelusuran rantai karbon kontinu terpanjang dari C1 (–COOH) tidak berhenti pada arah horizontal (5 atom C), melainkan berbelok ke bawah melalui gugus –CH₂–CH₃ menjadi 6 atom C (induk heksanoat), meninggalkan gugus –CH₃ di C4 sebagai cabang metil. Penomoran dari ujung –COOH menempatkan cabang –OH pada C3 dan cabang metil pada C4. Sesuai urutan abjad prefiks (hidroksi sebelum metil), nama IUPAC yang benar adalah asam 3-hidroksi-4-metilheksanoat (Buku Siswa hlm. 118–121, Tabel 3.3; BG hlm. 121–123).",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "media": {
+        "type": "image",
+        "src": "kimia/ch3/struktur-gugus-fungsi-iupac.svg",
+        "alt": "Struktur II (Senyawa Q) menunjukkan rantai karbon dengan ujung kiri gugus karboksil HO–C(=O)– terhubung ke –CH₂–, lalu ke –CH(OH)– (gugus –OH mengarah ke atas), lalu ke –CH– yang mengikat –CH₃ ke arah kanan dan rantai –CH₂–CH₃ ke arah bawah. Struktur I di panel kiri menampilkan Senyawa P.",
+        "caption": "Struktur Senyawa P (kiri) dan Senyawa Q berantai induk berbelok (kanan)."
+      },
+      "source": {
+        "student_book": {
+          "pages": "118-121",
+          "section": "Bab III, Subbab C: Tata Nama Senyawa Organik (Tabel 3.3)"
+        },
+        "teacher_guide": {
+          "pages": "113, 121-123",
+          "section": "Panduan Bab III Subbab C: Penamaan Senyawa Organik Polifungsional"
+        }
+      },
+      "provenance": "Direct source framework; struktur asam 3-hidroksi-4-metilheksanoat dirancang orisinal berbelok pada SVG untuk menguji miskonsepsi rantai horizontal lurus dan prioritas Tabel 3.3.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.03 (KIM12-C03-A): Menerapkan aturan prioritas gugus fungsi dan tata nama IUPAC pada senyawa organik polifungsional sederhana",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 118-121 (Tabel 3.3)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 113, 121-123"
+        },
+        "support_category": "VISUAL_INTERPRETATION",
+        "authoring_statement": "Direct source (Tabel 3.3 & aturan IUPAC); Senyawa Q digambar orisinal dengan cabang etil mengarah vertikal ke bawah agar siswa menelusuri rantai induk 6 karbon dan tidak terkecoh garis lurus 5 karbon."
+      },
+      "bloom_verification": {
+        "prior_level": "C3",
+        "verified_level": "C3",
+        "justification": "Menerapkan aturan urutan prioritas gugus fungsi (Tabel 3.3) serta penentuan rantai induk terpanjang yang berbelok dan penomoran dari karbon karboksilat."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M10-Q05",
+      "before_question": "Sebuah senyawa ester sintetis memiliki rumus struktur termampatkan: CH₃–CH(CH₃)–C(=O)–O–CH₂–CH₃. Nama sistematis IUPAC yang tepat untuk senyawa ester tersebut adalah...",
+      "after_question": "Sebuah senyawa ester sintetis memiliki rumus struktur termampatkan: CH₃–CH(CH₃)–C(=O)–O–CH₂–CH₃. Nama sistematis IUPAC yang tepat untuk senyawa ester tersebut adalah...",
+      "answer": "C",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "isopropil etanoat"
+        },
+        {
+          "id": "B",
+          "text": "2-metilpropil etanoat"
+        },
+        {
+          "id": "C",
+          "text": "etil 2-metilpropanoat"
+        },
+        {
+          "id": "D",
+          "text": "etil 3-metilpropanoat"
+        }
+      ],
+      "explanation": "Tata nama IUPAC ester mengikuti pola \"alkil alkanoat\". Gugus alkil diambil dari bagian rantai yang terikat langsung pada atom oksigen ikatan tunggal (–O–CH₂–CH₃), yaitu etil. Bagian alkanoat diturunkan dari rantai asil yang mencakup atom karbon karbonil (CH₃–CH(CH₃)–C(=O)–): atom C=O ditetapkan sebagai C1, gugus CH yang mengikat cabang metil berada di C2, dan ujung CH₃ sebagai C3, sehingga rantai induk asil berkarbon 3 bernama 2-metilpropanoat. Gabungan nama IUPAC-nya adalah etil 2-metilpropanoat (Buku Siswa hlm. 118–121, Tabel 3.3; BG hlm. 122).",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "source": {
+        "student_book": {
+          "pages": "118-121",
+          "section": "Bab III, Subbab C: Tata Nama Senyawa Organik (Tabel 3.3)"
+        },
+        "teacher_guide": {
+          "pages": "113, 121-123",
+          "section": "Panduan Bab III Subbab C: Penamaan Ester (Alkil Alkanoat)"
+        }
+      },
+      "provenance": "Direct source framework menggunakan struktur ester bercabang orisinal etil 2-metilpropanoat untuk menarget kesalahan klasik terbaliknya posisi alkil vs alkanoat (tanpa menyalin contoh etil butanoat BG hlm. 122).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.03 (KIM12-C03-A): Menerapkan aturan tata nama IUPAC golongan ester (alkil alkanoat)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 118-121 (Tabel 3.3)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 113, 121-123"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menguji pemisahan bagian –O–R′ (alkil) vs R–C(=O)– (alkanoat) beserta penomoran karbonil C1 pada senyawa etil 2-metilpropanoat."
+      },
+      "bloom_verification": {
+        "prior_level": "C3",
+        "verified_level": "C3",
+        "justification": "Menerapkan aturan tata nama IUPAC golongan ester (alkil alkanoat) dengan memisahkan bagian asil/karboksilat dari bagian alkoksi/alkohol secara tepat."
+      }
+    }
+  ]
+}

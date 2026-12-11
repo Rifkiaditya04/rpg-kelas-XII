@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "revision_batch_id": "world-6-kimia-chapter-3-misi-12-v1.1",
+  "base_batch": "world-6-kimia-chapter-3-misi-12-canonical-v1.0.json",
+  "status": "APPROVED",
+  "purpose": "Revision overlay v1.1 for Kimia Bab 3 Misi 12 - Verifikasi Bloom, Jaminan Cakupan Subbab E BS (135-138), Koreksi Syn Gas (Erratum E-18), & Standar Lintas Mapel",
+  "revisions": [
+    {
+      "question_id": "KIM12-C03-M12-Q01",
+      "before_question": "Alkohol, aldehida, keton, dan poliol banyak dimanfaatkan dalam industri kimia dan produk keseharian, namun beberapa di antaranya beracun jika disalahgunakan. Pernyataan yang tepat mengenai manfaat dan keamanan senyawa organik berikut sesuai materi Bab III adalah...",
+      "after_question": "Alkohol, aldehida, keton, dan poliol banyak dimanfaatkan dalam industri kimia dan produk keseharian, namun beberapa di antaranya beracun jika disalahgunakan. Pernyataan yang tepat mengenai manfaat dan keamanan senyawa organik berikut sesuai materi Bab III adalah...",
+      "answer": "B",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Metanol (CH₃OH) layak dipakai sebagai pengganti etanol dalam minuman beralkohol karena sama-sama memiliki satu gugus –OH."
+        },
+        {
+          "id": "B",
+          "text": "Aseton (propanon) banyak digunakan industri sebagai pelarut tinta, cat, serta penghapus cat kuku, sedangkan fenol dipakai dalam dosis terkendali sebagai antiseptik/desinfektan dan bahan baku resin plastik."
+        },
+        {
+          "id": "C",
+          "text": "Formaldehida merupakan asam karboksilat sederhana yang aman ditambahkan sebagai bahan pengawet minuman konsumsi."
+        },
+        {
+          "id": "D",
+          "text": "Gliserol (1,2,3-propanatriol) yang terbentuk dari produksi sabun bersifat tidak berguna dan tidak aman dipakai dalam produk kosmetika."
+        }
+      ],
+      "explanation": "Sesuai Subbab E Buku Siswa (hlm. 135–137), aseton adalah keton paling sederhana yang luas dimanfaatkan sebagai pelarut tinta, cat, pemrosesan tekstil, dan cairan penghapus cat kuku, sedangkan fenol dimanfaatkan sebagai antiseptik/desinfektan serta bahan baku plastik dan kosmetik. Metanol sangat beracun dan tidak layak konsumsi (dapat memicu kebutaan hingga kematian); formaldehida termasuk golongan aldehida desinfektan/bahan resin yang dilarang untuk makanan/minuman; sedangkan gliserol (1,2,3-propanatriol) adalah produk samping sabun bernilai guna sebagai pelembap kosmetik, plasticizer, dan zat antibeku (Buku Siswa hlm. 135–138).",
+      "skill": "understand",
+      "cognitive_level": "understand",
+      "difficulty": "easy",
+      "source": {
+        "student_book": {
+          "pages": "135-138",
+          "section": "Bab III, Subbab E: Beberapa Senyawa Organik Penting dan Manfaatnya"
+        },
+        "teacher_guide": {
+          "pages": "110, 132",
+          "section": "Tujuan Pembelajaran 5 Bab III & Konteks Produk Sehari-hari"
+        }
+      },
+      "provenance": "Direct source atas Subbab E BS (hlm. 135–138) untuk menjamin cakupan TP 3.05 tetap hadir meskipun Subbab E terlewat dari tabel Skema JP BG.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.05 (KIM12-C03-C): Menjelaskan manfaat dan risiko keamanan senyawa organik penting (alkohol, fenol, gliserol, formaldehida, aseton)",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 135-138 (Subbab E)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 110, 132"
+        },
+        "support_category": "CORE_CONCEPT",
+        "authoring_statement": "Direct source; menyusun butir konsep yang membedakan aplikasi industri/kosmetik sah vs bahaya penyalahgunaan metanol dan formaldehida sebagaimana ditegaskan BS hlm. 135–137."
+      },
+      "bloom_verification": {
+        "prior_level": "C2",
+        "verified_level": "C2",
+        "justification": "Memahami kegunaan praktis serta batas bahaya toksisitas sejumlah senyawa organik penting (metanol, aseton, formaldehida, fenol, dan gliserol) dalam kehidupan sehari-hari dan industri."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M12-Q02",
+      "before_question": "Senyawa ester butil etanoat (CH₃COOCH₂CH₂CH₂CH₃) beraroma menyerupai buah apel dan digunakan sebagai perisa pangan sintetis. Apabila senyawa tersebut dibuat melalui reaksi esterifikasi Fischer berkatalis asam sulfat dengan pemanasan terkendali, pasangan reaktan dan hasil samping yang tepat adalah...",
+      "after_question": "Senyawa ester butil etanoat (CH₃COOCH₂CH₂CH₂CH₃) beraroma menyerupai buah apel dan digunakan sebagai perisa pangan sintetis. Apabila senyawa tersebut dibuat melalui reaksi esterifikasi Fischer berkatalis asam sulfat dengan pemanasan terkendali, pasangan reaktan dan hasil samping yang tepat adalah...",
+      "answer": "A",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Asam etanoat (CH₃COOH) dan 1-butanol (CH₃CH₂CH₂CH₂OH), dengan hasil samping H₂O."
+        },
+        {
+          "id": "B",
+          "text": "Asam butanoat (CH₃CH₂CH₂COOH) dan etanol (CH₃CH₂OH), dengan hasil samping H₂O."
+        },
+        {
+          "id": "C",
+          "text": "Asam etanoat (CH₃COOH) dan 1-butanol (CH₃CH₂CH₂CH₂OH), dengan hasil samping NaOH."
+        },
+        {
+          "id": "D",
+          "text": "Etanal (CH₃CHO) dan 1-butanol (CH₃CH₂CH₂CH₂OH), dengan hasil samping gas H₂."
+        }
+      ],
+      "explanation": "Pada reaksi esterifikasi Fischer (R–COOH + R′–OH ⇌ R–COOR′ + H₂O dengan katalis asam H⁺), gugus asil R–C(=O)– berasal dari asam karboksilat (bagian \"alkanoat\"), sedangkan gugus alkil –R′ yang menempel pada oksigen eter ester berasal dari alkohol (bagian \"alkil\"). Untuk menyintesis butil etanoat (CH₃C(=O)–O–CH₂CH₂CH₂CH₃), diperlukan asam etanoat (CH₃COOH) dan 1-butanol (CH₃CH₂CH₂CH₂OH) serta melepaskan air (H₂O). Pasangan asam butanoat + etanol justru menghasilkan isomer etil butanoat (CH₃CH₂CH₂COOCH₂CH₃) (Buku Siswa hlm. 130–131, Gambar 3.4, Tabel 3.4, & hlm. 137–138).",
+      "skill": "apply",
+      "cognitive_level": "apply",
+      "difficulty": "medium",
+      "source": {
+        "student_book": {
+          "pages": "130-131, 137-138",
+          "section": "Bab III, Subbab D.4 (Esterifikasi) & Subbab E (Ester Beraroma Buah)"
+        },
+        "teacher_guide": {
+          "pages": "110, 114, 124, 132",
+          "section": "Panduan Bab III TP 5 & Aplikasi Pembuatan Ester"
+        }
+      },
+      "provenance": "Source-based application memakai target perisa pangan butil etanoat agar siswa menalar arah pemutusan gugus asil vs alkoksi tanpa menyalin entri tabel buku teks.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.05 (KIM12-C03-C): Menentukan pasangan reaktan dan hasil samping pembuatan ester fungsional melalui esterifikasi",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 130-131 (Gbr 3.4, Tabel 3.4), 137-138",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 110, 114, 124, 132"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Menghubungkan reaksi esterifikasi Subbab D dengan manfaat ester perisa Subbab E menggunakan butil etanoat (dengan pengecoh terbaliknya reaktan pembentuk etil butanoat)."
+      },
+      "bloom_verification": {
+        "prior_level": "C3",
+        "verified_level": "C3",
+        "justification": "Menerapkan prinsip reaksi esterifikasi Fischer untuk memilih pasangan asam karboksilat dan alkohol yang menghasilkan ester aroma spesifik."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M12-Q03",
+      "before_question": "Minyak nabati yang tersusun atas trigliserida (triester gliserol dengan asam lemak) dapat diolah melalui dua jalur industri:\n• Proses I: Trigliserida direaksikan dengan metanol (CH₃OH) berlebih menggunakan katalis basa/asam menghasilkan metil ester asam lemak (biodiesel).\n• Proses II: Trigliserida dipanaskan bersama larutan NaOH pekat stoikiometrik menghasilkan sabun.\nAnalisis kimia yang paling tepat untuk membandingkan kedua jalur proses tersebut adalah...",
+      "after_question": "Minyak nabati yang tersusun atas trigliserida (triester gliserol dengan asam lemak) dapat diolah melalui dua jalur industri:\n• Proses I: Trigliserida direaksikan dengan metanol (CH₃OH) berlebih menggunakan katalis basa/asam menghasilkan metil ester asam lemak (biodiesel).\n• Proses II: Trigliserida dipanaskan bersama larutan NaOH pekat stoikiometrik menghasilkan sabun.\nAnalisis kimia yang paling tepat untuk membandingkan kedua jalur proses tersebut adalah...",
+      "answer": "C",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Proses I disebut saponifikasi dengan hasil samping air, sedangkan Proses II disebut transesterifikasi dengan hasil samping metanol."
+        },
+        {
+          "id": "B",
+          "text": "Produk utama Proses I adalah garam natrium karboksilat ionik, sedangkan produk utama Proses II adalah ester rantai pendek netral."
+        },
+        {
+          "id": "C",
+          "text": "Kedua proses menghasilkan gliserol (1,2,3-propanatriol) sebagai produk samping bernilai guna, tetapi Proses I adalah transesterifikasi (pertukaran gugus alkil membentuk ester biodiesel) sedangkan Proses II adalah saponifikasi yang mengonsumsi NaOH untuk membentuk garam karboksilat."
+        },
+        {
+          "id": "D",
+          "text": "Proses I dan Proses II sama-sama membentuk H₂O dalam jumlah stoikiometrik seperti reaksi esterifikasi Fischer."
+        }
+      ],
+      "explanation": "Baik Proses I maupun Proses II memecah tiga ikatan ester pada kerangka gliserol dalam trigliserida sehingga keduanya menghasilkan gliserol (1,2,3-propanatriol) sebagai produk samping komersial. Perbedaannya terletak pada pereaksi penyerang dan jenis produk utama: Proses I (transesterifikasi) mereaksikan trigliserida dengan alkohol rantai pendek (CH₃OH) untuk menukar gugus alkoksi membentuk ester baru berupa metil ester asam lemak (biodiesel) menggunakan jumlah katalis kecil; sedangkan Proses II (saponifikasi/penyabunan) menghidrolisis trigliserida menggunakan basa kuat NaOH secara stoikiometrik untuk menghasilkan garam natrium karboksilat (sabun) (Buku Siswa hlm. 131–133, Gambar 3.5–3.7, hlm. 136).",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "medium",
+      "source": {
+        "student_book": {
+          "pages": "131-133, 136",
+          "section": "Bab III, Subbab D.5–D.7 (Transesterifikasi & Saponifikasi) serta Subbab E (Gliserol)"
+        },
+        "teacher_guide": {
+          "pages": "110, 114, 132",
+          "section": "Panduan Bab III TP 5: Pembuatan Biodiesel dan Sabun"
+        }
+      },
+      "provenance": "Direct source framework memadukan transesterifikasi (BS hlm. 131), saponifikasi (BS hlm. 132–133), dan nilai guna gliserol (BS hlm. 136) untuk membandingkan dua rute industri oleokimia.",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.05 (KIM12-C03-C): Menganalisis perbedaan proses transesterifikasi (biodiesel) dan saponifikasi (sabun) beserta produk sampingnya",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 131-133 (Gbr 3.5-3.7), 136",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 110, 114, 132"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Direct source integration; menguji perbedaan mekanistik dan produk antara metanolisis (biodiesel) vs hidrolisis basa kuat (sabun) tanpa meminta siswa menjalankan praktikum korosif NaOH pekat."
+      },
+      "bloom_verification": {
+        "prior_level": "C4",
+        "verified_level": "C4",
+        "justification": "Menganalisis dan membandingkan dua jalur pengolahan industri trigliserida minyak nabati (transesterifikasi biodiesel vs saponifikasi sabun) dari segi reagen, produk utama, dan produk samping."
+      }
+    },
+    {
+      "question_id": "KIM12-C03-M12-Q04",
+      "before_question": "Dalam industri kimia dasar, metanol (CH₃OH) diproduksi dari gas sintesis (syn gas) pada suhu 300–400 °C dan tekanan 200–300 atm dengan bantuan katalis, sedangkan etanol (CH₃CH₂OH) industri selain melalui fermentasi biomassa juga diproduksi secara petrokimia dari etena (CH₂=CH₂). Pasangan persamaan reaksi setara dan identitas bahan baku industri yang benar secara stoikiometrik adalah...",
+      "after_question": "Dalam industri kimia dasar, metanol (CH₃OH) diproduksi dari gas sintesis (syn gas) pada suhu 300–400 °C dan tekanan 200–300 atm dengan bantuan katalis, sedangkan etanol (CH₃CH₂OH) industri selain melalui fermentasi biomassa juga diproduksi secara petrokimia dari etena (CH₂=CH₂). Pasangan persamaan reaksi setara dan identitas bahan baku industri yang benar secara stoikiometrik adalah...",
+      "answer": "D",
+      "replacement_options": [
+        {
+          "id": "A",
+          "text": "Metanol diproduksi menurut persamaan CO₂(g) + 2H₂(g) → CH₃OH(g), sedangkan etanol petrokimia berasal dari hidrasi etuna."
+        },
+        {
+          "id": "B",
+          "text": "Metanol diproduksi melalui fermentasi glukosa C₆H₁₂O₆ → 2CH₃OH + 2CO₂, sedangkan etanol industri disintesis langsung dari gas CO dan 2H₂."
+        },
+        {
+          "id": "C",
+          "text": "Metanol diproduksi pada kondisi ruang 25 °C dan 1 atm tanpa katalis dari CO + H₂, sedangkan hidrasi etena menghasilkan dietil eter sebagai produk utama."
+        },
+        {
+          "id": "D",
+          "text": "Metanol diproduksi dari gas sintesis karbon monoksida sesuai persamaan setara CO(g) + 2H₂(g) → CH₃OH(g), sedangkan etanol petrokimia terbentuk lewat hidrasi katalitik etena menurut CH₂=CH₂(g) + H₂O(g) → CH₃CH₂OH(g)."
+        }
+      ],
+      "explanation": "Pada industri metanol dari gas sintesis (syn gas), karbon monoksida direaksikan dengan gas hidrogen pada tekanan tinggi dan katalis mengikuti persamaan setara CO(g) + 2H₂(g) → CH₃OH(g) (1 atom C, 1 atom O, dan 4 atom H di kedua ruas). Persamaan CO₂(g) + 2H₂(g) → CH₃OH(g) yang sempat tercetak keliru di buku teks tidak setara atom oksigen dan hidrogennya (hidrogenasi CO₂ yang setara adalah CO₂ + 3H₂ → CH₃OH + H₂O). Sementara itu, jalur petrokimia pembuatan etanol berlangsung melalui reaksi adisi (hidrasi katalitik) uap air terhadap alkena etena pada ~300 °C sesuai persamaan setara CH₂=CH₂(g) + H₂O(g) → CH₃CH₂OH(g), berbeda dengan fermentasi glukosa yang menghasilkan etanol (2C₂H₅OH + 2CO₂) bukan metanol (Buku Siswa hlm. 135–136; mematuhi koreksi stoikiometri Erratum E-18).",
+      "skill": "analyze",
+      "cognitive_level": "analyze",
+      "difficulty": "hard",
+      "source": {
+        "student_book": {
+          "pages": "135-136",
+          "section": "Bab III, Subbab E.a: Pembuatan Industri Metanol dan Etanol (koreksi Erratum E-18)"
+        },
+        "teacher_guide": {
+          "pages": "110, 132",
+          "section": "Panduan Bab III TP 5: Proses Pembuatan Senyawa Organik Industri"
+        }
+      },
+      "provenance": "Source-based application atas jalur sintesis industri Subbab E BS (hlm. 135–136) dengan penegakan wajib Erratum E-18 agar persamaan gas sintesis setara (CO + 2H₂ → CH₃OH).",
+      "source_basis": {
+        "curriculum_framework": "Kurikulum Merdeka (Fase F - Kelas XII Edisi 2022)",
+        "competency_target": "TP 3.05 (KIM12-C03-C): Menganalisis persamaan reaksi setara dan bahan baku pembuatan metanol serta etanol industri",
+        "concept_reference": {
+          "student_book": "Buku Siswa Kimia Kelas XII hlm. 135-136 (mengoreksi persamaan tak setara CO₂ + 2H₂ pada hlm. 136)",
+          "teacher_guide": "Buku Panduan Guru Kimia Kelas XII hlm. 110, 132"
+        },
+        "support_category": "APPLICATION",
+        "authoring_statement": "Menjadikan koreksi Erratum E-18 sebagai pagar stoikiometri aktif untuk membedakan CO + 2H₂ → CH₃OH dan CH₂=CH₂ + H₂O → CH₃CH₂OH dari persamaan keliru CO₂ + 2H₂ serta fermentasi C1/C2 tertukar."
+      },
+      "bloom_verification": {
+        "prior_level": "C4",
+        "verified_level": "C4",
+        "justification": "Menganalisis ketepatan stoikiometri persamaan reaksi dan perbedaan bahan baku jalur industri pembuatan metanol (gas sintesis) dan etanol (hidrasi etena vs fermentasi) sambil menghindari galat persamaan tak setara BS hlm. 136."
+      }
+    }
+  ]
+}
